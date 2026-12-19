@@ -1,0 +1,45 @@
+# Fármakon
+
+**La dosis hace la diferencia.**
+
+Fármakon es una app de celular que explica el prospecto de un medicamento en palabras simples, para adultos mayores y para quienes los cuidan. Escaneás el código de la caja, se abre el prospecto oficial y la app te lo explica marcando el párrafo de donde sale cada dato. Si la caja no tiene código, le sacás una foto al prospecto en papel.
+
+El nombre viene del griego *phármakon*, que significaba a la vez remedio y veneno: lo que decide entre uno y otro es la dosis.
+
+> Fármakon no reemplaza al médico ni al farmacéutico. No da indicaciones sobre interacciones ni cambios de dosis: en esos casos te ayuda a armar la pregunta para hacérsela a un profesional.
+
+## Qué hay en este repositorio
+
+Este repo guarda la **etapa de diseño** del proyecto, hecha en el track de UI/UX Design de la pasantía de FlyRank. Cada carpeta corresponde a una tarea del track y tiene su propio README con lo que pedía la consigna, lo que hice y el link de la entrega.
+
+La app funcional se va a construir después, en un repositorio aparte.
+
+- **Archivo de Figma:** [Fármakon · Diseño UX (FlyRank)](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy)
+
+## Avance del track
+
+| Tarea | Tema | Carpeta | Estado |
+| --- | --- | --- | --- |
+| UX-01 | Archivo de trabajo, pitch y herramientas de IA | [ux-01-inicio](ux-01-inicio/) | En curso |
+| UX-02 | Investigación con síntesis por IA | | Pendiente |
+| UX-03 | Usuarios, trabajos a resolver y flujos | | Pendiente |
+| UX-04 | Wireframes: IA contra hechos a mano | | Pendiente |
+| UX-05 | Sistema de diseño: tokens y componentes | | Pendiente |
+| UX-06 | Pantallas en alta fidelidad | | Pendiente |
+| UX-07 | La parte de IA: interacción y confianza | | Pendiente |
+| UX-08 | Prototipo navegable | | Pendiente |
+| UX-09 | Prueba con usuarios e iteración | | Pendiente |
+| UX-10 | Accesibilidad y terminaciones | | Pendiente |
+| UX-11 | Caso de estudio | | Pendiente |
+| UX-12 | Entrega para desarrollo | | Pendiente |
+| Extra | Personas y mapa de recorrido | | Pendiente |
+| Extra | Recortar el 40% de una pantalla | | Pendiente |
+| Extra | Ordenar un archivo de Figma desprolijo | | Pendiente |
+| Extra | Matriz de variantes | | Pendiente |
+| Extra | Sprint de sistema de diseño con IA | | Pendiente |
+| Extra | Casos límite | | Pendiente |
+| Capstone | Resumen del proyecto completo | | Pendiente |
+
+## Autor
+
+Braian Wolkowyski, estudiante de Ingeniería en Sistemas de Información en la UTN Facultad Regional Resistencia (Argentina).
