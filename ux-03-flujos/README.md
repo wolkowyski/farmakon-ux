@@ -1,44 +1,35 @@
-# UX-03 · Usuarios, trabajos a resolver y flujos
+# Semana 3 · UX-03 Usuarios, trabajos y flujos
 
-**Semana 3 · Carga estimada: 5 h**
+## Qué pedía
 
-## Qué pedía la consigna
+A partir de la investigación, definir 1 o 2 usuarios principales con una frase de trabajo a resolver ("Cuando..., quiero..., para..."), armar el mapa de la app con todas las pantallas agrupadas y dibujar 3 flujos: la tarea principal, el primer uso y una recuperación (error, estado vacío o deshacer), con cada punto de decisión anotado.
 
-- A partir de la investigación, definir 1 o 2 usuarios principales con una frase de trabajo a resolver cada uno ("Cuando..., quiero..., para...").
-- Armar la arquitectura de información: un mapa del sitio o inventario de pantallas agrupado en secciones.
-- Dibujar 3 flujos en Figma o FigJam: la tarea principal, el primer uso y un flujo de recuperación (error, estado vacío o deshacer). Anotar cada punto de decisión.
-
-**Entregable:** la página IA & Flows con las frases de trabajo, el mapa de la app y los 3 flujos anotados.
-
-**Criterios de evaluación:** las frases salen de hallazgos de UX-02; el mapa cubre todas las pantallas que se van a diseñar y dice por qué se agrupan así; los 3 flujos tienen puntos de decisión y al menos un camino que sale mal; alguien de afuera puede seguir cada flujo sin que se lo expliquen.
+**Cómo se evaluaba:** las frases salen de hallazgos de UX-02; el mapa cubre todas las pantallas y explica el agrupamiento; los 3 flujos tienen puntos de decisión y al menos un camino que sale mal; alguien de afuera puede seguir cada flujo sin explicación.
 
 ## Qué hice
 
-Todo está en la sección *IA & Flows · UX-03* de la página 1 del [archivo de Figma](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy), con el mismo estilo de cuadros que UX-02.
+![Usuarios y trabajos a resolver](img/usuarios.png)
 
-- **Usuarios y trabajos:** 2 usuarios, cada uno con su frase y los hallazgos de UX-02 de los que sale. Detalle en [`usuarios.md`](usuarios.md).
-- **Inventario:** 26 pantallas en 6 grupos, con el porqué de cada grupo. Detalle en [`mapa.md`](mapa.md).
-- **Cómo se organiza la app:** probé 3 formas (escanear primero, tres pestañas y por persona) y elegí la primera. Las otras dos quedan en el mismo cuadro como registro de la decisión.
-- **3 flujos anotados:** tarea principal, primer uso y recuperación, cada decisión con la ley de UX que la respalda. Versión en texto en [`flujos.md`](flujos.md).
-- **Revisión de calidad:** una checklist de estados (carga, vacío, error, éxito), deshacer, acción principal y accesibilidad, con dónde se cumple cada punto.
+Todo está en la sección *IA & Flows · UX-03*, página 1 del [archivo de Figma](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy).
+
+- **Usuarios y trabajos:** la persona mayor que toma varios remedios y quien la cuida, cada una con su frase y los hallazgos de los que sale. Detalle en [`usuarios.md`](usuarios.md).
+- **Inventario y mapa:** 26 pantallas en 6 grupos, con el porqué de cada grupo y desde dónde se llega a cada una. Detalle en [`mapa.md`](mapa.md).
+- **3 flujos anotados:** escanear la caja y entender la dosis, primer uso y cuando algo sale mal. Cada decisión lleva un número y una nota con la ley de UX que la respalda. Versión en texto y en Mermaid en [`flujos.md`](flujos.md).
+- **Revisión de calidad:** dónde se cumple cada punto de la checklist (carga, vacío, error, éxito, deshacer, una acción principal y accesibilidad).
 
 ## Decisiones
 
-- **Escanear primero:** al abrir la app hay una sola decisión y el botón principal es enorme (leyes de Hick y Fitts). Quien cuida a alguien filtra la lista por persona, y ese filtro solo aparece si lo dijo en el primer uso.
-- **Los errores no son una sección:** aparecen donde ocurre el problema y siempre ofrecen una salida.
-- **Deshacer en vez de confirmar:** quitar un remedio se puede deshacer durante 10 segundos.
-- **Cuando la app duda, lo dice:** muestra el párrafo original y sugiere consultar al farmacéutico.
+- **Cómo se organiza la app:** se compararon tres formas. Ganó "escanear primero", con un botón grande y los remedios guardados en la misma pantalla. Se descartaron las tres pestañas (con letra grande la barra ocupa lugar fijo y compite con escanear) y "por persona" (suma un paso a la mayoría, que se cuida a sí misma).
+- **Los errores no son una sección:** aparecen donde ocurre el problema y siempre ofrecen una salida: sacar una foto, buscar por nombre, abrir lo guardado, reintentar o ir al párrafo original.
+- **Deshacer en vez de confirmar:** quitar un remedio se puede deshacer durante 10 segundos, porque una pregunta de confirmación se contesta "sí" sin leer.
+
+## Claves de la tarea
+
+- Cada frase de trabajo nombra el hallazgo de UX-02 del que sale, así ninguna decisión queda sin respaldo.
+- El flujo de recuperación cubre tanto errores (sin conexión, prospecto no encontrado, respuesta dudosa) como el estado vacío y deshacer.
+- Una revisión de contraste posterior llevó todo el texto del archivo a AA, con un mínimo de 5,04:1.
 
 ## Entrega
 
 - Entregada en FlyRank el 20 de diciembre de 2026, con el link a la sección *IA & Flows · UX-03* del Figma.
-
-## Revisión de contraste del archivo
-
-Después de entregar, medí el contraste de todos los textos de las páginas del Figma contra la checklist de calidad (AA: 4.5:1 en texto chico y 3:1 en texto grande):
-
-- El gris de las etiquetas chicas pasó de #777777 a #666666 en los cuadros de UX-01, UX-02 y UX-03, porque sobre crema daba 3.9:1.
-- Las notas de las secciones sobre fondo gris oscuro pasaron a un gris claro.
-- Las opciones descartadas de UX-03 dejaron de estar transparentes y ahora llevan la etiqueta "Descartada".
-
-Ahora el contraste más bajo de la página 1 es 5.04:1. La sección de exploración quedó afuera, porque guarda estilos que no se eligieron.
+- Después de entregar se revisó el contraste de todo el archivo: el gris de las etiquetas chicas pasó de #777777 a #666666, las notas de las secciones pasaron a un gris claro y las opciones descartadas dejaron de estar transparentes. La sección de exploración quedó afuera porque guarda estilos que no se eligieron.

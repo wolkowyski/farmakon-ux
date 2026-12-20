@@ -1,37 +1,20 @@
-# UX-01 · Archivo de trabajo, pitch y herramientas de IA
+# Semana 1 · UX-01 Inicio del proyecto
 
-**Semana 1 · Carga estimada: 3 h**
+## Qué pedía
 
-## Qué pedía la consigna
+Armar el archivo de Figma del proyecto con tres páginas (investigación y flujos, interfaz y prototipo, entrega para desarrollo), presentar la idea en cinco frases (usuario, problema, plataforma, criterio de éxito y por qué yo) y listar las herramientas de IA que se van a usar y para qué. Publicarlo en LinkedIn y empezar el curso Claude 101 eran opcionales.
 
-- Un archivo de Figma con tres páginas: *Research, IA & Flows, Wireframes*; *UI, Design System, Prototype*; y *Hand-off*.
-- Elegir el tema del proyecto y presentarlo en 5 frases: usuario, problema, plataforma, criterio de éxito y por qué yo.
-- Un inventario de herramientas de IA: qué funciones de IA de Figma tengo, Claude para investigar y criticar, y los respaldos.
-- Opcionales: empezar el curso Claude 101 de Anthropic Academy y publicar una presentación en LinkedIn.
-
-**Entregable:** el link del archivo de Figma con acceso de lectura, mostrando la estructura de páginas.
-
-**Criterios de evaluación:** las tres páginas existen y el archivo se abre para cualquiera con el link; el pitch nombra un usuario concreto y un criterio de éxito medible; el inventario tiene al menos tres herramientas con su función.
+**Cómo se evaluaba:** las tres páginas existen y se abren con el link; el pitch nombra un usuario concreto y un criterio de éxito que se puede medir; hay al menos tres herramientas de IA con su función.
 
 ## Qué hice
 
-### Archivo de Figma
+![Portada de Fármakon: el nombre partido entre remedio y veneno](img/portada.png)
 
-[Fármakon · Diseño UX (FlyRank)](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy), con las tres páginas que pide la consigna. Cada página ya tiene una sección por tarea, así el archivo crece ordenado a medida que avanza el track:
+- **Archivo de Figma:** [Fármakon · Diseño UX (FlyRank)](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy), con las tres páginas y una sección por tarea, así el archivo crece ordenado.
+- **Portada:** el nombre partido entre una mitad clara y una oscura, "remedio" de un lado y "veneno" del otro. Es lo que significa *φάρμακον* en griego y es la idea del producto: el mismo remedio ayuda o daña según la dosis.
+- **Pitch y herramientas:** en la ficha del proyecto.
 
-| Página | Secciones |
-| --- | --- |
-| Research, IA & Flows, Wireframes | Portada, ficha del proyecto, Research (UX-02), IA & Flows (UX-03), Wireframes (UX-04) y la exploración de portadas |
-| UI, Design System, Prototype | Design System (UX-05), UI (UX-06 y UX-07), Prototype (UX-08) e ideas para pantallas futuras |
-| Hand-off | Hand-off (UX-12) |
-
-El plan gratis de Figma permite solo tres páginas, así que el resto del contenido (pruebas, accesibilidad, caso de estudio) va como secciones dentro de ellas.
-
-### Portada
-
-Probé ocho portadas y elegí la que parte la pantalla al medio: *Fármakon* escrito en oscuro sobre la mitad clara y en claro sobre la mitad oscura, con "remedio" de un lado y "veneno" del otro. Es lo que significa *φάρμακον* en griego, y es también la idea del producto: el mismo remedio ayuda o daña según la dosis, por eso hay que entender el prospecto.
-
-Dos de las descartadas quedaron guardadas como ideas para más adelante: un blíster con un solo lugar vacío (para el recordatorio de tomas) y el código de la caja con una línea de lectura (para la pantalla de escaneo). Las portadas A, B y C quedaron en el archivo como registro de la exploración.
+![Ficha del proyecto con el pitch en cinco frases](img/ficha.png)
 
 ### Pitch en 5 frases
 
@@ -43,12 +26,24 @@ Dos de las descartadas quedaron guardadas como ideas para más adelante: un blí
 
 ### Herramientas de IA y su función
 
-| Herramienta | Función | Cómo la uso |
+| Herramienta | Función | Cómo se usa |
 | --- | --- | --- |
-| Claude | Investigación y crítica | Sintetiza fuentes y reseñas (UX-02), critica pantallas y textos, reescribe prospectos en lenguaje claro para el prototipo y arma pantallas en Figma desde el navegador. Todo lo reviso y corrijo a mano. |
-| Figma AI | Borradores y orden | Plan Starter: 500 créditos por mes, con tope de 150 por día. Gratis: búsqueda con IA y renombrar capas. Con créditos: el agente de Figma para el borrador por IA que se compara con el hecho a mano (UX-04). |
-| Gemini | Segunda opinión | Le paso el mismo prospecto y la misma pregunta que a Claude y comparo las respuestas. Si las dos no coinciden en un dato de dosis o de advertencia, ese dato se revisa a mano contra el prospecto antes de usarlo. |
-| Plan B | Si algo falla | Sin créditos de Figma sigo a mano con el sistema de diseño. Si una IA da un dato sin citar el párrafo, ese texto no se usa. |
+| Claude | Investigación y crítica | Sintetiza fuentes y reseñas, critica pantallas y textos y reescribe prospectos en lenguaje claro para el prototipo. Todo se revisa contra la fuente. |
+| Figma AI | Borradores | El agente de Figma genera el borrador que se compara con la versión a mano (UX-04). Plan gratis: 500 créditos por mes. |
+| Gemini | Segunda opinión | Recibe el mismo prospecto y la misma pregunta que Claude. Si no coinciden en un dato de dosis o de advertencia, ese dato se revisa a mano. |
+| Plan B | Si algo falla | Sin créditos de Figma se sigue a mano; un texto de IA que no cita su párrafo no se usa. |
+
+## Decisiones
+
+- **Portada:** se probaron ocho. La elegida parte la pantalla entre remedio y veneno. Se descartó la portada A, que parecía la tapa de un diario; el blíster con un lugar vacío y el código escaneado quedaron guardados como ideas para los recordatorios y la pantalla de escaneo.
+- **Criterio de éxito:** se eligió uno que se puede comprobar en la prueba con usuarios (4 de 5 personas, 3 preguntas, menos de 2 minutos), en lugar de uno de satisfacción general.
+- **Segunda opinión:** Gemini en vez de un modelo local, porque es la herramienta que ya se usa.
+
+## Claves de la tarea
+
+- La Disposición ANMAT 2891/2026 cambió la entrada principal: escanear el código de la caja pasó a ser el camino principal y la foto del papel, el plan B.
+- Como el plan gratis de Figma permite solo tres páginas, cada tarea vive como una sección dentro de esas páginas.
+- Las variantes descartadas no se borran: quedan en una sección de exploración para el caso de estudio.
 
 ## Entrega
 

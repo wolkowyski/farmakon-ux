@@ -1,32 +1,40 @@
-# UX-02 · Investigación con síntesis por IA
+# Semana 2 · UX-02 Investigación con síntesis por IA
 
-**Semana 2 · Carga estimada: 5 h**
+## Qué pedía
 
-## Qué pedía la consigna
+Juntar entre 8 y 10 fuentes de investigación de escritorio: al menos 3 productos parecidos con capturas, 2 artículos o informes y 20 reseñas reales. Pasarle las notas a Claude para que saque temas, contradicciones y necesidades, verificar cada afirmación contra las fuentes y cortar lo inventado. Cerrar con un resumen de una página con los 5 hallazgos principales.
 
-- Entre 8 y 10 fuentes: 3 o más productos competidores o análogos (con capturas de sus pantallas clave), 2 o más artículos o informes, y 20 o más reseñas reales de tiendas de apps, Reddit o foros.
-- Pasarle las notas crudas a Claude para que saque temas, contradicciones y necesidades no resueltas; después verificar cada afirmación contra las fuentes y cortar lo que la IA inventó.
-- Un resumen de una página con los 5 hallazgos principales, cada uno atado a una fuente.
-
-**Entregable:** la página de investigación en Figma, con las capturas de las fuentes, la síntesis de Claude con las notas de verificación y el resumen de una página.
-
-**Criterios de evaluación:** al menos 8 fuentes con atribución; cada hallazgo cita una fuente concreta; la síntesis muestra el prompt y al menos una corrección a la IA; el resumen entra en una página y alguien de afuera puede actuar a partir de él.
+**Cómo se evaluaba:** al menos 8 fuentes con atribución; cada hallazgo cita una fuente concreta; la síntesis muestra el prompt y al menos una corrección a la IA; el resumen entra en una página y alguien de afuera puede actuar con él.
 
 ## Qué hice
 
-- **8 fuentes:** 5 estudios y normas (A1 a A5) y 3 productos (AEMPS CIMA, Medisafe y Be My Eyes). Detalle en [`fuentes/articulos.md`](fuentes/articulos.md) y [`fuentes/competidores.md`](fuentes/competidores.md).
-- **30 reseñas reales**, copiadas textuales de Google Play con autor, estrellas y fecha: [`fuentes/`](fuentes/).
-- **Síntesis con IA:** el [prompt](sintesis/prompt.md), la [respuesta de Claude sin editar](sintesis/respuesta-claude.md) y la [verificación](sintesis/verificacion.md), con 9 correcciones (8 afirmaciones corregidas y 1 cortada).
-- **Resumen de una página:** [`resumen.md`](resumen.md).
-- **Figma:** sección *Research · UX-02* en la página 1 de [Fármakon · Diseño UX (FlyRank)](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy), con el resumen, las fuentes, las capturas oficiales de cada app, las reseñas y la síntesis. Los cuadros usan el estilo Cápsula C, que queda como plantilla para el resto de las tareas.
+![Resumen de investigación en una página](img/resumen.png)
 
-## Los 5 hallazgos
+- **8 fuentes:** 5 estudios y normas (A1 a A5) y 3 productos (AEMPS CIMA, Medisafe y Be My Eyes). Detalle en [`fuentes/articulos.md`](fuentes/articulos.md) y [`fuentes/competidores.md`](fuentes/competidores.md).
+- **30 reseñas reales** de Google Play, textuales, con autor, estrellas y fecha: [`fuentes/`](fuentes/).
+- **Síntesis con IA:** el [prompt](sintesis/prompt.md), la [respuesta de Claude sin editar](sintesis/respuesta-claude.md) y la [verificación](sintesis/verificacion.md).
+- **Resumen de una página:** [`resumen.md`](resumen.md).
+- **Figma:** sección *Research · UX-02*, página 1 del [archivo](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy).
+
+### Los 5 hallazgos
 
 1. La dosis es la parte que menos se entiende.
 2. El problema es cómo está escrito, no el concepto.
 3. Escanear la caja ya es posible, pero la app que lo hace en España falla en lo básico.
 4. Escuchar en vez de leer es un pedido concreto.
 5. Se toman varios remedios a la vez, y hay otra persona que ayuda.
+
+## Decisiones
+
+- **Estilo de los cuadros:** se probaron tres estilos (remedio y veneno, tablero nocturno y cápsula) y después tres versiones de la cápsula. Quedó la cápsula partida con el número en ámbar y un ícono por tema, que pasó a ser la plantilla de todas las tareas. El tablero todo negro cansaba y el contraste alternado mareaba.
+- **Capturas de los competidores:** se usaron las imágenes oficiales de Google Play, tal como las publica cada empresa, en lugar de capturas de uso propio.
+- **Síntesis separada:** Claude trabajó solo con las notas crudas, en una corrida aparte, para que la verificación fuera contra algo que no se armó a medida.
+
+## Claves de la tarea
+
+- La verificación encontró 9 problemas en la síntesis de la IA. Entre ellos, juntó dos estudios distintos como si fueran el mismo grupo y presentó una nota propia como cita textual.
+- Un estudio sobre mujeres que cuidan niños se estaba usando como prueba sobre cuidadores de adultos mayores; quedó acotado a lo que realmente dice.
+- El hallazgo de la dosis definió el orden de toda la app: la primera respuesta de cada remedio es "cuánto y cada cuánto".
 
 ## Entrega
 
