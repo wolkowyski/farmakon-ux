@@ -21,11 +21,17 @@
 
 | Página | Secciones |
 | --- | --- |
-| Research, IA & Flows, Wireframes | Portada, ficha del proyecto, Research (UX-02), IA & Flows (UX-03), Wireframes (UX-04) |
-| UI, Design System, Prototype | Design System (UX-05), UI (UX-06 y UX-07), Prototype (UX-08) |
+| Research, IA & Flows, Wireframes | Portada, ficha del proyecto, Research (UX-02), IA & Flows (UX-03), Wireframes (UX-04) y la exploración de portadas |
+| UI, Design System, Prototype | Design System (UX-05), UI (UX-06 y UX-07), Prototype (UX-08) e ideas para pantallas futuras |
 | Hand-off | Hand-off (UX-12) |
 
 El plan gratis de Figma permite solo tres páginas, así que el resto del contenido (pruebas, accesibilidad, caso de estudio) va como secciones dentro de ellas.
+
+### Portada
+
+Probé ocho portadas y elegí la que parte la pantalla al medio: *Fármakon* escrito en oscuro sobre la mitad clara y en claro sobre la mitad oscura, con "remedio" de un lado y "veneno" del otro. Es lo que significa *φάρμακον* en griego, y es también la idea del producto: el mismo remedio ayuda o daña según la dosis, por eso hay que entender el prospecto.
+
+Dos de las descartadas quedaron guardadas como ideas para más adelante: un blíster con un solo lugar vacío (para el recordatorio de tomas) y el código de la caja con una línea de lectura (para la pantalla de escaneo). Las portadas A, B y C quedaron en el archivo como registro de la exploración.
 
 ### Pitch en 5 frases
 
