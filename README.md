@@ -25,7 +25,7 @@ La app funcional se va a construir después, en un repositorio aparte.
 | UX-03 | Usuarios, trabajos a resolver y flujos | [ux-03-flujos](ux-03-flujos/) | Entregada |
 | UX-04 | Wireframes: IA contra hechos a mano | [ux-04-wireframes](ux-04-wireframes/) | Entregada |
 | UX-05 | Sistema de diseño: tokens y componentes | [ux-05-sistema-de-diseno](ux-05-sistema-de-diseno/) | Entregada |
-| UX-06 | Pantallas en alta fidelidad | | Pendiente |
+| UX-06 | Pantallas en alta fidelidad | [ux-06-alta-fidelidad](ux-06-alta-fidelidad/) | Lista, sin entregar |
 | UX-07 | La parte de IA: interacción y confianza | | Pendiente |
 | UX-08 | Prototipo navegable | | Pendiente |
 | UX-09 | Prueba con usuarios e iteración | | Pendiente |
