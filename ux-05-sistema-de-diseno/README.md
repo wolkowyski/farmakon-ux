@@ -30,3 +30,7 @@ Todo está en la sección *Design System · UX-05*, página 2 del [archivo de Fi
 - Primero se eligió la paleta verde y después se cambió a tinta y ámbar. Como los componentes usaban tokens, el cambio fue reemplazar los valores de los primitivos, sin tocar ningún componente.
 - El anillo de foco necesitó un borde de fondo en el medio: sobre un botón negro, un anillo negro pegado no se ve.
 - La cita del prospecto tiene su propio color (ámbar suave) en toda la app, para que se distinga siempre lo que dice el prospecto de lo que explica la app.
+
+## Entrega
+
+- Entregada en FlyRank el 20 de diciembre de 2026, con el link a la sección *Design System · UX-05* del Figma. La nota para los revisores aclara que el tema oscuro es una segunda colección porque el plan gratis de Figma permite un solo modo. Con esta entrega, el portal marca 5 de 5 tareas para el certificado; falta el capstone.
