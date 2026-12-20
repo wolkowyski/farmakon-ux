@@ -18,7 +18,7 @@
 - **30 reseñas reales**, copiadas textuales de Google Play con autor, estrellas y fecha: [`fuentes/`](fuentes/).
 - **Síntesis con IA:** el [prompt](sintesis/prompt.md), la [respuesta de Claude sin editar](sintesis/respuesta-claude.md) y la [verificación](sintesis/verificacion.md), con 9 correcciones (8 afirmaciones corregidas y 1 cortada).
 - **Resumen de una página:** [`resumen.md`](resumen.md).
-- **Figma:** sección *Research · UX-02* en la página 1 de [Fármakon · Diseño UX (FlyRank)](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy), con el resumen, las fuentes, las capturas oficiales de cada app, las reseñas y la síntesis.
+- **Figma:** sección *Research · UX-02* en la página 1 de [Fármakon · Diseño UX (FlyRank)](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy), con el resumen, las fuentes, las capturas oficiales de cada app, las reseñas y la síntesis. Los cuadros usan el estilo Cápsula C, que queda como plantilla para el resto de las tareas.
 
 ## Los 5 hallazgos
 
@@ -30,4 +30,4 @@
 
 ## Entrega
 
-- Entregada en FlyRank: pendiente.
+- Entregada en FlyRank el 20 de diciembre de 2026, con el link a la sección *Research · UX-02* del Figma.
