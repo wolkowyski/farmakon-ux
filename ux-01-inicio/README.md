@@ -41,7 +41,7 @@ El plan gratis de Figma permite solo tres páginas, así que el resto del conten
 | --- | --- | --- |
 | Claude | Investigación y crítica | Sintetiza fuentes y reseñas (UX-02), critica pantallas y textos, reescribe prospectos en lenguaje claro para el prototipo y arma pantallas en Figma desde el navegador. Todo lo reviso y corrijo a mano. |
 | Figma AI | Borradores y orden | Plan Starter: 500 créditos por mes, con tope de 150 por día. Gratis: búsqueda con IA y renombrar capas. Con créditos: el agente de Figma para el borrador por IA que se compara con el hecho a mano (UX-04). |
-| Modelo local con Ollama | Respaldo y banco de pruebas | Corre en mi PC sin internet ni límite de uso. Sirve de respaldo y para probar si un modelo chico inventa dosis al resumir un prospecto, que es el riesgo principal del producto. |
+| Gemini | Segunda opinión | Le paso el mismo prospecto y la misma pregunta que a Claude y comparo las respuestas. Si las dos no coinciden en un dato de dosis o de advertencia, ese dato se revisa a mano contra el prospecto antes de usarlo. |
 | Plan B | Si algo falla | Sin créditos de Figma sigo a mano con el sistema de diseño. Si una IA da un dato sin citar el párrafo, ese texto no se usa. |
 
 ## Entrega
