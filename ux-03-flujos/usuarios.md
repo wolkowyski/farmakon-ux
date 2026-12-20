@@ -5,7 +5,7 @@
 > Cuando abro una caja nueva o me cambian un remedio, quiero saber en palabras simples cuánto tomo, cada cuánto y qué hago si me olvido una toma, para tomarlo bien sin tener que leer la letra chica del prospecto.
 
 - **Sale de:** H1 (la dosis es lo que menos se entiende), H2 (cuesta cómo está escrito) y H4 (prefiere escuchar).
-- **Qué cambia en el diseño:** la primera respuesta de cada remedio es "cuánto y cada cuánto", con "¿y si me olvido?" al lado y el botón Escuchar siempre visible.
+- **Qué cambia en el diseño:** la primera respuesta de cada remedio es "cuánto y cada cuánto", con "¿y si me olvido?" como siguiente pregunta y el botón Escuchar siempre visible.
 
 ## 02 · Quien cuida a otra persona
 
