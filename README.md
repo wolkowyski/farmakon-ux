@@ -20,7 +20,7 @@ La app funcional se va a construir después, en un repositorio aparte.
 
 | Tarea | Tema | Carpeta | Estado |
 | --- | --- | --- | --- |
-| UX-01 | Archivo de trabajo, pitch y herramientas de IA | [ux-01-inicio](ux-01-inicio/) | En curso |
+| UX-01 | Archivo de trabajo, pitch y herramientas de IA | [ux-01-inicio](ux-01-inicio/) | Entregada |
 | UX-02 | Investigación con síntesis por IA | | Pendiente |
 | UX-03 | Usuarios, trabajos a resolver y flujos | | Pendiente |
 | UX-04 | Wireframes: IA contra hechos a mano | | Pendiente |

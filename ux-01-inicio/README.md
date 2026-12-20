@@ -52,5 +52,5 @@ Dos de las descartadas quedaron guardadas como ideas para más adelante: un blí
 
 ## Entrega
 
-- Link entregado en FlyRank: pendiente.
-- Publicación en LinkedIn: pendiente (opcional).
+- Entregada en FlyRank el 20 de diciembre de 2026, con el link del archivo de Figma (cualquiera con el link puede verlo).
+- Publicación en LinkedIn y curso Claude 101: opcionales, sin hacer por ahora.
