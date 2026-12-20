@@ -19,7 +19,8 @@ Todo está en la sección *UI · UX-06 y UX-07*, página 2 del [archivo de Figma
 
 ## Decisiones
 
-- **Inicio con el bloque claro y borde:** se compararon tres estilos del bloque de escanear (tinta, ámbar y claro con borde). Se eligió el claro; para que no se confunda con una tarjeta tiene borde grueso, el ícono sobre un cuadrado en tinta y 300 de alto contra 76 de cada fila. Se descartaron tinta, por ser la superficie más pesada de la app, y ámbar, porque el ámbar marca las citas en el resto de la app.
+- **Inicio con el bloque claro, centrado:** se compararon tres estilos del bloque de escanear (tinta, ámbar y claro con borde) y se eligió el claro, con borde grueso y 300 de alto contra 76 de cada fila. En una segunda vuelta se probaron cuatro arreglos del contenido (centrado, en fila, compacto y fondo partido): quedó el centrado, con el ícono sobre ámbar suave en lugar de tinta, porque el bloque se leía corrido hacia un lado. Se descartaron tinta, por ser la superficie más pesada de la app, y ámbar pleno, porque el ámbar marca las citas.
+- **Bienvenida con halo:** la cápsula del logo quedaba sola sobre el fondo. Se probaron cuatro fondos (halo, tarjeta, franja y anillo) y quedó un halo de ámbar suave detrás de la cápsula, que le da peso sin agregar otra caja. En el aviso, el título y la lista de lo que hace la app se separaron más para que no se lean pegados.
 - **Escuchar sigue siendo la acción principal:** el agente propuso poner "Siguiente pregunta" como botón principal. Se rechazó porque escuchar es lo que más necesita quien lee con dificultad, como mostró UX-04.
 - **La cámara con panel claro:** en el error de escaneo, el mensaje y los botones van en un panel claro sobre la vista oscura, así el botón principal en tinta se sigue viendo.
 
