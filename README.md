@@ -23,7 +23,7 @@ La app funcional se va a construir después, en un repositorio aparte.
 | UX-01 | Archivo de trabajo, pitch y herramientas de IA | [ux-01-inicio](ux-01-inicio/) | Entregada |
 | UX-02 | Investigación con síntesis por IA | [ux-02-investigacion](ux-02-investigacion/) | Entregada |
 | UX-03 | Usuarios, trabajos a resolver y flujos | [ux-03-flujos](ux-03-flujos/) | Entregada |
-| UX-04 | Wireframes: IA contra hechos a mano | [ux-04-wireframes](ux-04-wireframes/) | Lista, sin entregar |
+| UX-04 | Wireframes: IA contra hechos a mano | [ux-04-wireframes](ux-04-wireframes/) | Entregada |
 | UX-05 | Sistema de diseño: tokens y componentes | | Pendiente |
 | UX-06 | Pantallas en alta fidelidad | | Pendiente |
 | UX-07 | La parte de IA: interacción y confianza | | Pendiente |

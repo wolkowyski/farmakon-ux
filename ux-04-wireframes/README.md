@@ -29,3 +29,7 @@ Todo está en la sección *Wireframes · UX-04*, página 1 del [archivo de Figma
 - La IA trajo contenido real y citas que coinciden con el prospecto, pero eligió un prospecto de España y escondió el audio y las respuestas; esas fueron las correcciones principales.
 - Las dos rondas se hicieron con perfiles simulados, marcados así en el Figma. No reemplazan una prueba con personas reales, que llega en UX-09.
 - Varios comentarios fueron de palabras y no de forma: "el código" sin decir cuál, o "la dosis la define tu médico" sin aclarar que el dato falta en el prospecto.
+
+## Entrega
+
+- Entregada en FlyRank el 20 de diciembre de 2026, con el link a la sección *Wireframes · UX-04* del Figma. La nota para los revisores aclara que los perfiles de las rondas son simulados.
