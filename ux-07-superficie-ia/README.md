@@ -34,3 +34,7 @@ Todo está en la sección *UI · UX-06 y UX-07*, página 2 del [archivo de Figma
 - Las dos correcciones de la revisión cambiaron la pantalla principal: sacar elementos y separar pregunta de respuesta, y dejar claro que hay 5 respuestas listas y además se puede preguntar.
 - La auditoría encontró 4 fallas que la pantalla no muestra: no dice que puede equivocarse, no explica qué pasa con la voz, no hay ajustes generales y no avisa si el prospecto cambia.
 - Ninguna pantalla de falla es un aviso de error: cada una dice qué pasó y qué se puede hacer.
+
+## Entrega
+
+- Entregada en FlyRank el 20 de diciembre de 2026, con el link al cuadro *UX-07 · Superficie de IA* del Figma y a esta carpeta. La nota para los revisores resume el modelo elegido y sus alternativas, las vueltas de revisión, las 13 pantallas, los 9 patrones y la auditoría HAX.
