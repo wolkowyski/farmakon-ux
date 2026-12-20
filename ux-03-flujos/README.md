@@ -31,4 +31,14 @@ Todo está en la sección *IA & Flows · UX-03* de la página 1 del [archivo de 
 
 ## Entrega
 
-- Entregada en FlyRank: pendiente.
+- Entregada en FlyRank el 20 de diciembre de 2026, con el link a la sección *IA & Flows · UX-03* del Figma.
+
+## Revisión de contraste del archivo
+
+Después de entregar, medí el contraste de todos los textos de las páginas del Figma contra la checklist de calidad (AA: 4.5:1 en texto chico y 3:1 en texto grande):
+
+- El gris de las etiquetas chicas pasó de #777777 a #666666 en los cuadros de UX-01, UX-02 y UX-03, porque sobre crema daba 3.9:1.
+- Las notas de las secciones sobre fondo gris oscuro pasaron a un gris claro.
+- Las opciones descartadas de UX-03 dejaron de estar transparentes y ahora llevan la etiqueta "Descartada".
+
+Ahora el contraste más bajo de la página 1 es 5.04:1. La sección de exploración quedó afuera, porque guarda estilos que no se eligieron.
