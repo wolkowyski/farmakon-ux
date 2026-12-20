@@ -29,3 +29,7 @@ Todo está en la sección *UI · UX-06 y UX-07*, página 2 del [archivo de Figma
 - Armar todo con instancias obligó a sumar 8 piezas al sistema; ninguna pantalla tiene elementos sueltos.
 - La crítica de otra IA encontró problemas reales que la revisión propia no había visto, como la pista del reproductor con 1,2:1 de contraste y la hoja de guardar con dos remedios.
 - Una sugerencia del agente traía un error de contenido ("foto de la caja" en lugar de "foto del prospecto"): se aceptó la idea y se corrigió el texto.
+
+## Entrega
+
+- Entregada en FlyRank el 20 de diciembre de 2026, con el link a la sección *UI · UX-06 y UX-07* del Figma y a esta carpeta. La nota para los revisores resume las 20 pantallas, los estados, la revisión de calidad y el registro de la crítica de IA.
