@@ -59,6 +59,7 @@ Cada tamaño es 1,25 veces el anterior.
 | Título | Fraunces SemiBold | 28 |
 | Subtítulo | Atkinson Bold | 22 |
 | Cuerpo grande | Atkinson Regular | 22 |
+| Cuerpo grande destacado | Atkinson Bold, subrayado en ámbar | 22 |
 | Cuerpo | Atkinson Regular | 18 |
 | Cuerpo destacado | Atkinson Bold | 18 |
 | Botón | Atkinson Bold | 18 |
