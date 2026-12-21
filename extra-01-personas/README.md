@@ -39,3 +39,8 @@ Todo está en la sección *Personas y recorrido · Extra 1* de la página *Resea
 
 - El borrador de la IA sonaba creíble, pero 9 de 31 rasgos eran inventados (una profesión, una ciudad, una causa de la mala vista) y dejaba afuera la mitad de las entrevistas.
 - Los códigos de respuesta en cada rasgo permiten comprobar cualquier dato de la ficha en segundos, sin releer las entrevistas.
+
+## Entrega
+
+- Entregada en FlyRank el 21 de diciembre de 2026, con dos links: la sección *Personas y recorrido · Extra 1* en Figma y esta carpeta.
+- La nota de la entrega aclara que las entrevistas son simuladas, que el borrador se hizo con Claude en vez de DeepSeek y resume la verificación.
