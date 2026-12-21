@@ -17,9 +17,9 @@
 
 | Tarea | Escenario que se lee | Cuándo cuenta como hecha |
 |---|---|---|
-| T1 · Dosis | "Te dieron una caja de Ibufén 400 en la farmacia y la tenés en la mano. Querés saber cuánto tomar y cada cuántas horas." | Dice la dosis, cada cuánto y el máximo por día. |
+| T1 · Dosis | "Te dieron una caja de Ibupirac 400 en la farmacia y la tenés en la mano. Querés saber cuánto tomar y cada cuántas horas." | Dice la dosis, cada cuánto y el máximo por día. |
 | T2 · Olvido | "Anoche te tocaba una toma y te quedaste dormido. Ahora es de mañana y querés saber qué hacer." | Dice que la tome ahora y que no tome dos juntas. |
-| T3 · Me siento mal | "Hace dos días que tomás Ibufén y te arde el estómago. Querés saber si es para preocuparte." | Encuentra qué señales piden ir al médico o a la guardia. |
+| T3 · Me siento mal | "Hace dos días que tomás Ibupirac y te arde el estómago. Querés saber si es para preocuparte." | Encuentra que, si le duele el estómago, hay que dejarlo y consultar. |
 
 Ninguna tarea nombra botones ni pantallas.
 

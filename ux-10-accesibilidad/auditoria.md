@@ -12,6 +12,6 @@
 | Campos: etiqueta, error y aviso | 3.3.1 · 3.3.2 · 4.1.3 | El botón de teclado no llevaba a ningún lado y no había estado de espera. | Campo suma Estado=Enviando. Pantallas 1.14 a 1.17, conectadas desde los 8 botones de teclado. |
 | Botones de ícono con nombre | 4.1.2 · A | Los 20 botones solo con ícono tienen un nombre que dice qué hacen. | Una capa "Botón de ícono · Ajustes" pasó a "Ajustes". |
 | Movimiento | 2.3.3 · AAA | Solo hay disolver, deslizar y Smart Animate entre las hojas de voz. | Nota para desarrollo: con "reducir movimiento", todo pasa a disolver. |
-| Cita que no parecía tocable (de UX-09) | 2.5.8 · 1.4.1 | 2 de 3 perfiles simulados no tocaron "Sección 3". | A1: chip con borde, flecha y "Ver en el prospecto". |
+| Cita que no parecía tocable (de UX-09) | 2.5.8 · 1.4.1 | 2 de 3 perfiles simulados no tocaron "Cómo se usa". | A1: chip con borde, flecha y "Ver en el prospecto". |
 | Hablar desde el Inicio (de UX-09) | 2.5.1 · uso con voz | El Inicio no tenía cómo preguntar hablando. | B2: el Inicio suma la barra para preguntar. |
 | Foto del prospecto | Claridad | El link competía con escanear y la foto de un papel grande sirve poco. | C2: sale del Inicio y queda en la cámara como "¿La caja no tiene código?". |

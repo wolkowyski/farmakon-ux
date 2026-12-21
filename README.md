@@ -19,6 +19,12 @@ La app funcional se va a construir después, en un repositorio aparte.
 
 Antes del capstone hice una pasada de control de todo el archivo y de este repo. Las pantallas, el prototipo y el Hand-off quedaron al día con las últimas decisiones, y cada carpeta afectada lo dice en su README.
 
+### De dónde salen las respuestas
+
+Todas las pantallas usan un remedio real de Argentina: **ibuprofeno 400 mg**, con el prospecto de **Ibupirac comprimidos** (Pfizer, venta libre). El texto es el que aprobó la [Disposición ANMAT 373/2024](https://boletin.anmat.gob.ar/enero_2024/Dispo_0373-24.pdf) (anexo del prospecto de comprimidos, páginas 7 a 9 del PDF). En pantalla el título es "Ibuprofeno 400 mg" y la marca va chica debajo, como en la caja.
+
+Lo que el prospecto no dice, la app tampoco lo inventa: no habla de qué hacer si te olvidás una toma ni de si da sueño, y en esas preguntas Fármakon lo dice y manda a consultar. Al principio el diseño usaba un prospecto de España (AEMPS); el cambio se hizo en la pasada de control, y lo entregado en FlyRank quedó como estaba.
+
 ## Avance del track
 
 | Tarea | Tema | Carpeta | Estado |

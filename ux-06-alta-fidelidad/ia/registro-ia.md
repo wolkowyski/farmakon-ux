@@ -3,7 +3,7 @@
 ## Qué se hizo con IA
 
 - **Pantallas:** las armó Claude en el archivo de Figma, con instancias de los componentes del sistema.
-- **Contenido:** sin texto de relleno. Las respuestas salen del prospecto de ejemplo de la AEMPS (Ibufén 400 mg), con las citas cotejadas en UX-04.
+- **Contenido:** sin texto de relleno. Las respuestas salen del prospecto de Ibupirac 400 mg aprobado por ANMAT (Disposición 373/2024), con las citas cotejadas. Al principio salían de uno de la AEMPS; el cambio se hizo en la pasada de control.
 - **Imágenes:** no se generaron. La app no usa fotos y los íconos son del juego propio.
 - **Crítica:** se la pidió al agente de Figma (otra IA, no la que armó las pantallas) sobre el grupo "Tarea principal". La consigna fue no tocar el archivo y devolver 8 críticas con pantalla, problema y cambio. Respondió en 35 segundos y no modificó nada.
 
