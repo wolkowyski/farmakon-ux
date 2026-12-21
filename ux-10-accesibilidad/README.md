@@ -43,3 +43,8 @@ Todo está en la sección *Accesibilidad · UX-10* de la página Hand-off del [a
 - La auditoría por pantallas daba todo bien; los problemas estaban en los tokens que todavía no se usaban, como el texto sobre ámbar en el tema oscuro.
 - Un botón que no lleva a ningún lado también es un problema de accesibilidad: el de teclado estaba en 8 pantallas.
 - Lo que quedó pendiente de la prueba de UX-09 se resolvió acá con variantes elegidas.
+
+## Entrega
+
+- Entregada en FlyRank el 21 de diciembre de 2026, con el link de la auditoría en Figma, el del prototipo y el de esta carpeta.
+- Queda anotado para más adelante: en la cámara, "¿La caja no tiene código?" todavía no lleva a ninguna pantalla.
