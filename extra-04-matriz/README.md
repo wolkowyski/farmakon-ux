@@ -35,3 +35,8 @@ Tomar tres componentes base (Botón, Campo y Tarjeta), definir sus ejes (por eje
 
 - Pasar el micrófono de opción suelta a tipo hizo que la matriz sea completa sin dejar variantes escondidas detrás de un interruptor.
 - Ver las 88 variantes en grilla dejó a la vista un error que en las pantallas pasaba desapercibido: el foco que no se veía.
+
+## Entrega
+
+- Entregada en FlyRank el 21 de diciembre de 2026, con dos links: la sección *Matriz de variantes · Extra 4* en Figma y esta carpeta.
+- La nota de la entrega aclara que la tabla se hizo con Claude en vez de DeepSeek y menciona el arreglo del anillo de foco.
