@@ -4,7 +4,7 @@
 
 Tomar tres componentes base (Botón, Campo y Tarjeta), definir sus ejes (por ejemplo Tamaño × Jerarquía × Estado), pedirle a una IA la tabla con todas las combinaciones y construir cada variante en Figma. Además, escribir una convención de nombres para que los programadores sepan cómo llamar cada componente en código, como `btn-primary-lg`.
 
-**Cómo se evaluaba:** que la biblioteca tenga todas las variantes de los tres componentes, sin estados olvidados, y una convención de nombres documentada.
+**Cómo se evaluaba:** la consigna no trae criterios aparte. Lo que pide es la biblioteca con todas las variantes de los tres componentes y la convención de nombres documentada.
 
 ## Qué hice
 
