@@ -65,3 +65,8 @@ Todo está en la sección [Casos límite · Extra 6](https://www.figma.com/desig
 - Llevar un nombre real de remedio larguísimo a la Fila mostró un problema del componente que en las pantallas no se veía: el texto no se cortaba.
 - La mitad de los casos ya tenía una salida parecida en el sistema; lo que cambió fue decir en palabras qué pasó y qué hacer.
 - Un estado bien diseñado en la pantalla equivocada no sirve: los avisos de guardar tenían sentido recién cuando el flujo de escanear, revisar y guardar quedó en orden.
+
+## Entrega
+
+- Entregada en FlyRank el 21 de diciembre de 2026, con dos links: la sección Casos límite en Figma y esta carpeta.
+- La nota de la entrega resume los 6 estados, los otros 4 casos, el flujo de guardado rehecho y cómo se usó Claude en la tarea.
