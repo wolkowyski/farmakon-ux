@@ -15,3 +15,8 @@ Pautas de Amershi y otros, "Guidelines for Human-AI Interaction" (CHI 2019), tal
 | G16 · Avisar qué pasa al actuar | Falla | "Preguntar hablando" no dice qué pasa con la voz: si se graba o se envía. | En el permiso de micrófono, decir que la voz se pasa a texto y no se guarda. Comprobarlo con usuarios en UX-09. |
 | G17 · Controles generales | Falla | No hay un ajuste para ver siempre el texto original ni para apagar la voz. | Sumar en Ajustes "Mostrar siempre el párrafo del prospecto" y "Preguntar hablando: sí o no". |
 | G18 · Avisar cambios | Falla | Si se actualiza el prospecto oficial de un remedio guardado, la app no avisa. | Marcar el remedio en Mis remedios con "El prospecto cambió" y mostrar qué sección. |
+
+## Qué cambió después
+
+- **G16:** el aviso del primer uso dice que los remedios quedan guardados solo en el teléfono. Falta la parte de la voz, que va en el permiso de micrófono.
+- **G18:** el índice muestra la fecha del prospecto y, si cambió, qué pregunta hay que volver a leer.

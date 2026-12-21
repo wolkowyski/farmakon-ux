@@ -23,6 +23,7 @@ Todo está en la sección *Hand-off · UX-12* de la página Hand-off del [archiv
 
 - **Al día con la pasada de control:** el índice de componentes tenía los números de UX-12 y ahora cuenta las variantes de las extras (Botón 40, Campo 36, Tarjeta 12, Ventana 6, Barra superior 9 y Fila de remedio 8, con el estado Nuevo). El encabezado del Inicio pasó a ser una instancia de la Barra superior en todas las pantallas, como el resto.
 - **Notas corregidas:** nueve notas describían comportamientos que habían cambiado después: el guardado al salir del índice, los segundos de espera de la cámara, el permiso de cámara negado, el micrófono del campo, el movimiento reducido y el foco, entre otras. Ahora dicen lo que hace el diseño vigente, y los usos de cada componente se volvieron a contar.
+- **Estados sumados después:** el aviso de que la persona ya tiene un remedio con el mismo principio activo, que aparece al guardar, y el índice cuando el prospecto cambió.
 
 ![Recursos exportados](img/recursos.png)
 
