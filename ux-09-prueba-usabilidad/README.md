@@ -39,3 +39,7 @@ Todo está en la sección *Prueba de usabilidad · UX-09*, página 1 del [archiv
 - La tarea que falló en los 3 perfiles era la más importante para la salud, y el prototipo de UX-08 la había dejado afuera.
 - "No más de 3 por día" parecía claro en el diseño y dejó a los 3 perfiles con la misma duda.
 - Un nombre de botón pensado para la app ("Algo no está bien") se lee distinto cuando la persona se siente mal.
+
+## Entrega
+
+- Entregada en FlyRank el 21 de diciembre de 2026, con el link de esta sección de Figma, el del prototipo y el de esta carpeta. La nota de la entrega aclara que las sesiones son simuladas.
