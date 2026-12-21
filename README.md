@@ -29,7 +29,7 @@ La app funcional se va a construir después, en un repositorio aparte.
 | UX-07 | La parte de IA: interacción y confianza | [ux-07-superficie-ia](ux-07-superficie-ia/) | Entregada |
 | UX-08 | Prototipo navegable | [ux-08-prototipo](ux-08-prototipo/) | Entregada |
 | UX-09 | Prueba con usuarios e iteración (sesiones simuladas) | [ux-09-prueba-usabilidad](ux-09-prueba-usabilidad/) | Entregada |
-| UX-10 | Accesibilidad y terminaciones | | Pendiente |
+| UX-10 | Accesibilidad y terminaciones | [ux-10-accesibilidad](ux-10-accesibilidad/) | Lista, sin entregar |
 | UX-11 | Caso de estudio | | Pendiente |
 | UX-12 | Entrega para desarrollo | | Pendiente |
 | Extra | Personas y mapa de recorrido | | Pendiente |
