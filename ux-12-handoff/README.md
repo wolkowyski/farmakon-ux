@@ -1,0 +1,40 @@
+# Semana 8 · UX-12 Entrega para desarrollo
+
+## Qué pedía
+
+Armar la página de hand-off para que alguien pueda programar la app sin preguntar: pantallas clave anotadas con medidas, comportamiento y casos borde, recursos exportados y un índice de componentes. Sin Dev Mode (plan gratuito), las anotaciones se hacen a mano con el mismo detalle. Además, una última revisión del prototipo y la entrega final con cuatro links: archivo de Figma, prototipo, caso de estudio y registro de horas del portal.
+
+**Cómo se evaluaba:** las notas cubren comportamiento y casos borde, no solo medidas; los recursos están en el formato y la escala correctos; los cuatro links abren sin sesión donde se puede; el registro de horas está completo y coincide con las fechas de entrega.
+
+## Qué hice
+
+![Inicio y cámara anotados](img/pantallas-anotadas.png)
+
+Todo está en la sección *Hand-off · UX-12* de la página Hand-off del [archivo de Figma](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=1-192):
+
+- **[Pantallas anotadas](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=77-13054):** 7 pantallas (Inicio, cámara, índice, respuesta de la dosis, párrafo citado, buscar por nombre y elegir la dosis). Cada número sobre la pantalla tiene su nota: medida con su token, qué hace y qué pasa en el caso borde.
+- **[Estados y casos borde](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=77-13634):** carga, sin conexión, permiso de cámara, búsqueda sin resultado, error de campo, enviando, voz no entendida y reporte de lectura, más las reglas que valen para todas las pantallas (letra grande, movimiento reducido, foco, lector de pantalla, contraste).
+- **[Índice de componentes](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=77-13910):** los 23 componentes con sus propiedades, cuántas veces se usan y en qué pantallas.
+- **[Recursos exportados](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=77-14173):** están en [recursos](recursos/). 16 íconos en SVG con `currentColor` y en PNG a 1x, 2x y 3x; logotipo y símbolo en SVG y PNG a 1x, 2x y 3x; ícono de la app en 1024, 512, 192, 180 y 120. Cada pieza también tiene su configuración de exportación en Figma.
+- **Pantalla nueva para cajas sin código:** "¿La caja no tiene código?" en la cámara llevaba a ninguna parte desde UX-10. Ahora abre *Buscar por nombre* (1.18), con micrófono dentro del campo para dictar, después *Elegir la dosis* (1.19) y un estado de error si el nombre no aparece (1.20). El campo sumó la propiedad "Con micrófono" en el sistema de diseño.
+- **[Revisión final del prototipo](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=77-14276):** 34 pantallas y hojas, 118 conexiones, 5 flujos con nombre, ninguna pantalla sin salida y ningún link roto.
+
+![Recursos exportados](img/recursos.png)
+
+## Decisiones
+
+- **Notas con pines numerados (N1):** se eligió sobre *N2 · Medidas y globos* (líneas rojas con globos: más técnica, pero tapa la pantalla) y *N3 · Ficha en tabla* (cómoda para copiar a un ticket, pero se separa de la pantalla).
+
+![Variantes de notas](img/variantes-notas-N.png)
+
+- **Buscar por nombre y después elegir la dosis, con micrófono (S2 + micrófono):** se eligió sobre *S1 · Lista mientras escribís* (rápida, pero mezcla dosis parecidas) y *S3 · Decirlo en voz alta* como acción principal. Del S3 quedó el micrófono como opción dentro del campo. Elegir la dosis es un paso más, pero evita abrir el prospecto de otra dosis.
+
+![Variantes de buscar por nombre](img/variantes-buscar-S.png)
+
+- **Lo que se corrigió en la revisión:** el permiso de cámara todavía ofrecía "uso una foto", que se había sacado en UX-10; la cámara leía sola a los 2 s y no daba tiempo a tocar "¿La caja no tiene código?" (ahora 4 s); había 4 puntos de inicio repetidos sin nombre; las opciones de elección y el interruptor no cambiaban al tocarlos.
+- **Fuera del alcance del prototipo, a propósito:** el segundo remedio del Inicio, "Ver los 3 remedios", "Leer el aviso completo" y el control de tamaño de letra no llevan a ninguna pantalla.
+
+## Claves de la tarea
+
+- Anotar a mano obligó a escribir decisiones que no estaban en ninguna pantalla, como qué pasa si la cámara no lee el código en 10 segundos o si un remedio tiene una sola dosis.
+- La revisión final encontró dos restos de tareas anteriores (la foto del prospecto y un tiempo de cámara muy corto) que solo se veían recorriendo el prototipo entero.

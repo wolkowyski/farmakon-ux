@@ -31,7 +31,7 @@ La app funcional se va a construir después, en un repositorio aparte.
 | UX-09 | Prueba con usuarios e iteración (sesiones simuladas) | [ux-09-prueba-usabilidad](ux-09-prueba-usabilidad/) | Entregada |
 | UX-10 | Accesibilidad y terminaciones | [ux-10-accesibilidad](ux-10-accesibilidad/) | Entregada |
 | UX-11 | Caso de estudio | [ux-11-caso-de-estudio](ux-11-caso-de-estudio/) | Entregada |
-| UX-12 | Entrega para desarrollo | | Pendiente |
+| UX-12 | Entrega para desarrollo | [ux-12-handoff](ux-12-handoff/) | Lista, sin entregar |
 | Extra | Personas y mapa de recorrido | | Pendiente |
 | Extra | Recortar el 40% de una pantalla | | Pendiente |
 | Extra | Ordenar un archivo de Figma desprolijo | | Pendiente |
