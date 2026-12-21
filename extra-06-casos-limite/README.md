@@ -57,6 +57,8 @@ Todo está en la sección [Casos límite · Extra 6](https://www.figma.com/desig
 
 ![Variantes del aviso de error](img/variantes-aviso.png)
 
+*Esta imagen es anterior al cambio de prospecto: muestra las opciones que se compararon, no la dosis vigente.*
+
 ![Variantes del 404](img/variantes-404.png)
 
 ![Variantes del ícono del 404](img/variantes-icono.png)

@@ -22,6 +22,7 @@ Todo está en la sección *Hand-off · UX-12* de la página Hand-off del [archiv
 ![Estados sumados en la pasada de control](img/estados-nuevos.png)
 
 - **Al día con la pasada de control:** el índice de componentes tenía los números de UX-12 y ahora cuenta las variantes de las extras (Botón 40, Campo 36, Tarjeta 12, Ventana 6, Barra superior 9 y Fila de remedio 8, con el estado Nuevo). El encabezado del Inicio pasó a ser una instancia de la Barra superior en todas las pantallas, como el resto.
+- **Notas corregidas:** nueve notas describían comportamientos que habían cambiado después: el guardado al salir del índice, los segundos de espera de la cámara, el permiso de cámara negado, el micrófono del campo, el movimiento reducido y el foco, entre otras. Ahora dicen lo que hace el diseño vigente, y los usos de cada componente se volvieron a contar.
 
 ![Recursos exportados](img/recursos.png)
 
@@ -30,6 +31,8 @@ Todo está en la sección *Hand-off · UX-12* de la página Hand-off del [archiv
 - **Notas con pines numerados (N1):** se eligió sobre *N2 · Medidas y globos* (líneas rojas con globos: más técnica, pero tapa la pantalla) y *N3 · Ficha en tabla* (cómoda para copiar a un ticket, pero se separa de la pantalla).
 
 ![Variantes de notas](img/variantes-notas-N.png)
+
+*Esta imagen es anterior al cambio de prospecto: muestra las opciones que se compararon, no la dosis vigente.*
 
 - **Buscar por nombre y después elegir la dosis, con micrófono (S2 + micrófono):** se eligió sobre *S1 · Lista mientras escribís* (rápida, pero mezcla dosis parecidas) y *S3 · Decirlo en voz alta* como acción principal. Del S3 quedó el micrófono como opción dentro del campo. Elegir la dosis es un paso más, pero evita abrir el prospecto de otra dosis.
 
