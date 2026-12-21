@@ -37,7 +37,7 @@ La app funcional se va a construir después, en un repositorio aparte.
 | Extra | Ordenar un archivo de Figma desprolijo | [extra-03-orden](extra-03-orden/) | Entregada |
 | Extra | Matriz de variantes | [extra-04-matriz](extra-04-matriz/) | Entregada |
 | Extra | Sprint de sistema de diseño con IA | [extra-05-sistema-ia](extra-05-sistema-ia/) | Entregada |
-| Extra | Casos límite | | Pendiente |
+| Extra | Casos límite | [extra-06-casos-limite](extra-06-casos-limite/) | En curso |
 | Capstone | Resumen del proyecto completo | | Pendiente |
 
 ## Autor
