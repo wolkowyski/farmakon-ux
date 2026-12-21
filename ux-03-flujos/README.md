@@ -16,11 +16,14 @@ Todo está en la sección *IA & Flows · UX-03*, página 1 del [archivo de Figma
 - **Inventario y mapa:** 26 pantallas en 6 grupos, con el porqué de cada grupo y desde dónde se llega a cada una. Detalle en [`mapa.md`](mapa.md).
 - **3 flujos anotados:** escanear la caja y entender la dosis, primer uso y cuando algo sale mal. Cada decisión lleva un número y una nota con la ley de UX que la respalda. Versión en texto y en Mermaid en [`flujos.md`](flujos.md).
 - **Revisión de calidad:** dónde se cumple cada punto de la checklist (carga, vacío, error, éxito, deshacer, una acción principal y accesibilidad).
+- **Al día con lo que vino después:** en la pasada de control antes del capstone, el flujo 1 quedó como el prototipo final: después de escanear aparece la ficha "¿Es este remedio?", ahí se guarda, y las respuestas se abren desde el Inicio. La foto del prospecto salió (UX-10): si la caja no tiene código o no se lee, se busca el remedio por su nombre. El inventario, el mapa y los textos de error dicen lo mismo.
+
+![Flujo 1 al día: ficha y guardado antes de las respuestas, buscar por nombre en lugar de la foto](img/flujo-1.png)
 
 ## Decisiones
 
 - **Cómo se organiza la app:** se compararon tres formas. Ganó "escanear primero", con un botón grande y los remedios guardados en la misma pantalla. Se descartaron las tres pestañas (con letra grande la barra ocupa lugar fijo y compite con escanear) y "por persona" (suma un paso a la mayoría, que se cuida a sí misma).
-- **Los errores no son una sección:** aparecen donde ocurre el problema y siempre ofrecen una salida: sacar una foto, buscar por nombre, abrir lo guardado, reintentar o ir al párrafo original.
+- **Los errores no son una sección:** aparecen donde ocurre el problema y siempre ofrecen una salida: buscar por nombre, abrir lo guardado, reintentar o ir al párrafo original.
 - **Deshacer en vez de confirmar:** quitar un remedio se puede deshacer durante 10 segundos, porque una pregunta de confirmación se contesta "sí" sin leer.
 
 ## Claves de la tarea

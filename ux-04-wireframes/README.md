@@ -17,6 +17,9 @@ Todo está en la sección *Wireframes · UX-04*, página 1 del [archivo de Figma
 - **Las 15 pantallas:** primer uso (5), tarea principal (7) y cuando algo sale mal (3). Cada una lleva la referencia a su flujo y su nota de UX-03, y una línea con el porqué.
 - **Dos rondas de revisión:** con tres perfiles simulados (una persona mayor, una hija que cuida a su mamá y un revisor de accesibilidad). La ronda 1 dejó 5 cambios y la ronda 2, 3 más. Detalle en [`revision.md`](revision.md).
 - **Revisión de calidad:** estados de carga, vacío, error, éxito y duda; todos los toques miden 48 o más; el texto pasa AA con un mínimo de 4,88:1.
+- **Al día con lo que vino después:** en la pasada de control antes del capstone, la tarea principal sigue el flujo final. La hoja de guardar que aparecía al final (R5) pasó a ser la ficha "¿Es este remedio?", justo después de la carga (E2), con Guardar y "Solo ver, sin guardar". El Inicio ya no ofrece sacar una foto, la cámara dice "¿La caja no tiene código?" y X1 ofrece buscar por nombre. Las copias de la IA quedan como estaban, porque son el registro de la comparación.
+
+![Inicio, cámara, ficha cargando y ficha con Guardar](img/ficha.png)
 
 ## Decisiones
 

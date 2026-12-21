@@ -19,7 +19,7 @@ flowchart TD
 | Grupo | Pantallas | Por qué van juntas |
 | --- | --- | --- |
 | P · Primer uso | P1 Bienvenida, P2 Aviso: no es consejo médico, P3 Tamaño de letra y voz, P4 ¿Para vos o cuidás a alguien?, P5 Permiso de cámara | Se ven una sola vez y dejan todo listo antes de escanear |
-| E · Escanear | E1 Cámara con guía, E2 Leyendo y cargando, E3 Foto del prospecto en papel, E4 Buscar por nombre | Todas las formas de llegar a un prospecto |
+| E · Escanear | E1 Cámara con guía, E2 ¿Es este remedio? (ficha que carga), E3 Elegir la presentación de la caja, E4 Buscar por nombre | Todas las formas de llegar a un prospecto |
 | R · Remedio | R1 Respuestas por pregunta, R2 Respuesta con su párrafo citado, R3 Prospecto original, R4 Escuchar, R5 Guardar y elegir para quién | Todo lo que explica un solo remedio, ordenado por preguntas |
 | L · Mis remedios | L1 Lista, L2 Lista vacía, L3 Personas que cuido, L4 Quitar con deshacer | Lo que ya se guardó; se abre sin conexión |
 | A · Ayuda y ajustes | A1 Ajustes, A2 Cómo funciona, A3 Aviso legal | Se visitan poco y quedan a un toque |

@@ -1,6 +1,6 @@
 # Flujos
 
-Versión en texto de los 3 flujos del Figma. Los números entre paréntesis remiten a las notas de cada flujo.
+Versión en texto de los 3 flujos del Figma, al día con el flujo final de guardado (ficha "¿Es este remedio?" y Guardar antes de las respuestas) y sin la foto del prospecto, que salió en UX-10. Los números entre paréntesis remiten a las notas de cada flujo.
 
 ## Flujo 1 · Escanear la caja y entender la dosis
 
@@ -8,28 +8,28 @@ Versión en texto de los 3 flujos del Figma. Los números entre paréntesis remi
 flowchart LR
     S([Inicio: toca Escanear la caja]) --> E1[E1 Cámara con guía]
     E1 --> D1{¿Se lee el código en 8 s? 1}
-    D1 -- Sí --> E2[E2 Cargando el prospecto 2]
+    D1 -- Sí --> E2[E2 · R5 ¿Es este remedio? Ficha que carga y se guarda 2 5]
     D1 -- No --> X1[X1 El código no se lee]
-    X1 -- Saca una foto --> E3[E3 Foto del prospecto]
-    E1 -. La caja no tiene código .-> E3
-    E3 -- Lee la foto --> E2
+    X1 -- Busca por nombre --> E4[E4 Buscar por nombre]
+    E1 -. La caja no tiene código .-> E4
+    E4 -- Elige la presentación --> E2
     E2 --> D2{¿Cargó?}
     D2 -- No --> X4[X3 · X4 sigue en el flujo 3]
-    D2 -- Sí --> R1[R1 Respuestas, la dosis primero 3]
+    D2 -- Sí --> R1[R1 Respuestas, se abre desde el Inicio 3]
     R1 --> D3{¿Le alcanza? 4}
     D3 -- Prefiere oírlo --> R4[R4 Escuchar]
     D3 -- Ver de dónde sale --> R2[R2 Párrafo citado]
     R2 -- Vuelve --> R1
-    R4 -- Sigue --> R5
-    D3 -- Sí --> R5[R5 Guardar 5]
-    R5 --> F([Remedio guardado, se abre sin conexión])
+    R4 -- Sigue --> L1
+    D3 -- Sí --> L1[L1 Vuelve al Inicio]
+    L1 --> F([Remedio guardado, se abre sin conexión])
 ```
 
-1. **Ley de Postel:** acepta código, foto del papel o nombre. Si en 8 segundos no lee, ofrece la foto.
-2. **Umbral de Doherty:** la carga muestra progreso desde el primer momento.
+1. **Ley de Postel:** acepta el código o el nombre. Si en 8 segundos no lee, ofrece buscar por nombre.
+2. **Umbral de Doherty:** la ficha muestra lo que sabe desde el primer momento, con esqueleto de carga.
 3. **Efecto de posición serial:** la dosis va primero porque es lo que menos se entiende (H1).
 4. **Ley de Hick:** después de la respuesta hay solo dos caminos extra, Escuchar o Ver de dónde sale.
-5. **Ley de Tesler:** la app recuerda para quién es y solo pregunta si en el primer uso dijeron que cuidan a alguien.
+5. **Ley de Tesler:** la ficha ya trae el nombre y la presentación, y solo pregunta para quién si en el primer uso dijeron que cuidan a alguien.
 
 ## Flujo 2 · Primer uso
 
@@ -49,7 +49,7 @@ flowchart LR
     L3 --> P5
     D3 -- Es para mí --> P5[P5 Permiso de cámara, paso 3 de 3 5]
     P5 --> D4{¿Permite la cámara?}
-    D4 -- No --> X5[Inicio sin cámara: foto o buscar por nombre]
+    D4 -- No --> X5[Inicio sin cámara: buscar por nombre]
     X5 --> F
     D4 -- Sí --> F([Inicio listo para escanear 6])
 ```
@@ -72,7 +72,7 @@ flowchart LR
     X3 -- Reintentar --> S
     G -- Muestra lo guardado --> R1
     D1 -- Sí --> D2{¿Se encontró el prospecto?}
-    D2 -- No --> X4[X4 Buscar por nombre o sacar foto 2]
+    D2 -- No --> X4[X4 Buscar por nombre o probar de nuevo 2]
     D2 -- Sí --> D3{¿Está segura de la respuesta? 3}
     D3 -- No --> X5[X5 No estoy segura: párrafo original]
     D3 -- Sí --> R1[R1 Respuestas]
