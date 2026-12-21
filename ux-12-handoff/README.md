@@ -38,3 +38,8 @@ Todo está en la sección *Hand-off · UX-12* de la página Hand-off del [archiv
 
 - Anotar a mano obligó a escribir decisiones que no estaban en ninguna pantalla, como qué pasa si la cámara no lee el código en 10 segundos o si un remedio tiene una sola dosis.
 - La revisión final encontró dos restos de tareas anteriores (la foto del prospecto y un tiempo de cámara muy corto) que solo se veían recorriendo el prototipo entero.
+
+## Entrega
+
+- Entregada en FlyRank el 21 de diciembre de 2026, con cinco links: la sección de hand-off en Figma, el prototipo, el caso de estudio en Vercel, el registro de horas del portal y esta carpeta.
+- El registro de horas solo se abre con sesión en el portal de FlyRank; la nota de la entrega lo aclara.
