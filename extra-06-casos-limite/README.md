@@ -16,14 +16,15 @@ Tomar las pantallas propias en alta fidelidad y hacer una lista de 10 situacione
 Todo está en la sección [Casos límite · Extra 6](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=96-6292) de la página *Hand-off* del archivo de Figma. El plan gratis de Figma no deja agregar una página nueva, así que va como sección.
 
 - **[Los 10 casos y sus pantallas](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=98-6904):** una tabla con cada caso, qué hace la app y dónde se ve, y una pantalla para cada uno. Todas usan los componentes y tokens del sistema y las pantallas actuales, posteriores a UX-10.
+- **[Las variantes](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=96-6293):** una fila por decisión (vacío, aviso de error, 404, ícono, flujo de guardado, marca del remedio nuevo y error al guardar), con la elegida marcada.
 - **Los 6 estados obligatorios:**
   1. **Estado vacío:** Mis remedios vacío con tres pasos para empezar. La acción sigue siendo escanear la caja de arriba, sin sumar un segundo botón negro.
-  2. **Esqueleto de carga:** bloques grises con la forma exacta de la respuesta (título, progreso, pregunta, respuesta y cita) y el texto "Abriendo el prospecto oficial…". La barra de arriba y la de preguntar ya funcionan.
-  3. **Aviso de error:** abajo, cerca de donde se tocó Guardar. Dice "No se pudo guardar Ibufén", qué hacer y "Reintentar", y queda hasta que se cierra.
-  4. **Confirmación de éxito:** aviso verde en el mismo lugar, que dice dónde quedó el remedio y lleva ahí.
+  2. **Esqueleto de carga:** después de escanear, la ficha "¿Es este remedio?" ya muestra lo que se sabe: la pregunta, para quién es y Guardar apagado. Solo la tarjeta del remedio tiene bloques grises en el lugar del nombre y los datos, y una frase dice "Buscando el prospecto oficial de la caja."
+  3. **Aviso de error:** si se corta la conexión al tocar Guardar, la persona sigue en la ficha. Arriba un aviso dice "No se pudo guardar" y qué hacer, y el botón pasa a "Probar de nuevo". No pierde lo que estaba revisando.
+  4. **Confirmación de éxito:** Guardar vuelve al Inicio con un aviso verde. El remedio nuevo tiene la etiqueta NUEVO y un halo ámbar que late dos veces y se apaga; tocándolo se abre lo esencial.
   5. **Prospecto no encontrado (404):** el código se leyó pero el prospecto no está en la base oficial. Lleva el ícono de escanear con un signo de pregunta sobre ámbar suave, explica la causa sin culpar a nadie y ofrece sacarle una foto al prospecto de papel.
   6. **Menú de más opciones:** una hoja con 4 acciones en filas de 56 px. "Quitar de Mis remedios" va última y en rojo.
-- **Los otros 4 casos:** nombre de remedio larguísimo, 30 remedios guardados (lista con buscador), pregunta hablada que no se entendió y un QR que no es de un remedio.
+- **Los otros 4 casos:** nombre de remedio larguísimo, 30 remedios guardados (lista con buscador), pregunta hablada que no se entendió (la misma hoja "No te entendí" del prototipo, sobre la pantalla del remedio) y un QR que no es de un remedio.
 - **Un arreglo en el sistema:** la Fila de remedio no cortaba el texto, y un nombre largo se salía de la tarjeta. Ahora el nombre ocupa hasta 2 líneas y termina en puntos suspensivos, en las 6 variantes del componente.
 
 ![Estados 1 a 4](img/estados-1-a-4.png)
@@ -35,11 +36,21 @@ Todo está en la sección [Casos límite · Extra 6](https://www.figma.com/desig
 ## Decisiones
 
 - **Vacío E3, tres pasos:** se eligió sobre *E1 · Texto que señala arriba* (el que sugería yo, más corto) y *E2 · Ejemplo de cómo se verá* (una fila marcada EJEMPLO; alguien podía creer que ya tenía ese remedio guardado). Braian prefirió explicar cómo se usa la app la primera vez.
-- **Aviso de error T2, abajo y se cierra a mano:** se descartó *T1* (arriba, lejos del pulgar y tapando el título) y *T3* (se va solo a los 8 segundos; alguien que lee despacio puede no llegar a leerlo).
+- **Aviso de error T2, abajo y se cierra a mano:** se descartó *T1* (arriba, lejos del pulgar y tapando el título) y *T3* (se va solo a los 8 segundos; alguien que lee despacio puede no llegar a leerlo). T2 sigue para los avisos que flotan sobre una pantalla. El error de guardar ya no flota: con R2 queda dentro de la ficha y la acción para reintentar es el botón de abajo.
+- **El flujo de guardado se rehízo:** en la primera versión los avisos de guardar salían sobre la pantalla de una pregunta, donde no se guarda nada. Braian lo marcó y propuso el orden: escanear, ver el remedio para confirmar que es el de la caja, guardar y recién después preguntar. De tres formas (*F1 · Confirmar y guardar*, *F2 · Confirmar, con guardar opcional* y *F3 · Como el prototipo*) se eligió F2 con un cambio suyo: Guardar no abre lo esencial, vuelve al Inicio con el aviso y lo esencial se abre tocando el remedio. Se descartó F3 porque nadie revisa que sea el remedio correcto antes de leer.
+- **"Solo ver, sin guardar" se queda:** es un link chico debajo de Guardar para consultar algo de una vez, como un remedio prestado, sin llenar Mis remedios. Sin él, quien solo quiere la dosis tendría que guardar y después borrar.
+- **Marca del remedio nuevo M3, un pulso corto:** un halo ámbar que late dos veces, en menos de un segundo, y deja solo la etiqueta NUEVO. Se eligió sobre *M1 · Fondo ámbar y etiqueta* (la que sugería yo, sin movimiento) y *M2 · Borde de tinta y etiqueta* (se nota menos). No se usó un titileo que se repita, porque choca con "reducir movimiento" y puede molestar a un adulto mayor; con esa opción activada, M3 no late.
+- **Error al guardar R2, en la ficha:** se descartó *R1 · Vuelve al Inicio con el error*, porque se pierde la ficha y para reintentar hay que volver a escanear. R2 usa el mismo patrón que la Ventana con error del sistema.
 - **404 P1, la foto como salida:** se descartó *P2* (volver a escanear como acción principal, que casi nunca sirve porque el código ya se leyó) y *P3* (sumaba el número del código y "Avisar que falta", más texto para la misma salida).
 - **Ícono I3 para el 404:** Braian pidió un ícono sobre ámbar suave como el de escanear del Inicio. Se eligió el escaneo con un signo de pregunta sobre *I1 · Prospecto con pregunta* y *I2 · Lupa sin resultado*, porque une el error con lo que la persona acaba de hacer.
 - **El éxito se va solo y el error no:** la confirmación desaparece a los 8 segundos porque lo guardado sigue en Mis remedios. El error queda porque pide una acción.
 - **Quitar pide confirmación:** desde el menú, Quitar abre la Ventana de confirmación del sistema y se puede deshacer durante 10 segundos.
+
+![Variantes del flujo de guardado](img/variantes-flujo.png)
+
+![Variantes de la marca del remedio nuevo](img/variantes-marca.png)
+
+![Variantes del error al guardar](img/variantes-error-guardado.png)
 
 ![Variantes del vacío](img/variantes-vacio.png)
 
@@ -53,3 +64,4 @@ Todo está en la sección [Casos límite · Extra 6](https://www.figma.com/desig
 
 - Llevar un nombre real de remedio larguísimo a la Fila mostró un problema del componente que en las pantallas no se veía: el texto no se cortaba.
 - La mitad de los casos ya tenía una salida parecida en el sistema; lo que cambió fue decir en palabras qué pasó y qué hacer.
+- Un estado bien diseñado en la pantalla equivocada no sirve: los avisos de guardar tenían sentido recién cuando el flujo de escanear, revisar y guardar quedó en orden.
