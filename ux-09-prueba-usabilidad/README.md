@@ -20,7 +20,7 @@ Todo está en la sección *Prueba de usabilidad · UX-09*, página 1 del [archiv
 - **[Hallazgos](hallazgos.md):** 7 problemas ordenados con la escala de Nielsen de 0 a 4, con el porqué de cada nota.
 - **3 arreglos en el prototipo:**
   1. Las 5 preguntas del índice responden. Hay 3 respuestas nuevas (con qué no mezclarlo, qué efectos vigilar y cuándo consultar al médico) y 2 párrafos citados nuevos, y "Siguiente" lleva a la pregunta que nombra.
-  2. La dosis máxima va aparte y clara: "Máximo 3 al día, aunque sea cada 6 horas". La cita del prospecto ahora incluye el máximo.
+  2. La dosis máxima va aparte y con la unidad: "Máximo 3 comprimidos al día". La cita del prospecto ahora incluye el máximo.
   3. "Algo no está bien" pasó a ser "Avisar que se leyó mal", y la hoja empieza con un aviso que lleva a "Cuándo consultar al médico" para quien se siente mal.
 - **El prototipo ahora:** 26 marcos y 76 conexiones.
 
@@ -30,7 +30,7 @@ Todo está en la sección *Prueba de usabilidad · UX-09*, página 1 del [archiv
 
 - **Sesiones simuladas en vez de reales:** se descartaron las 3 sesiones en vivo y la prueba por link a conocidos. Se eligió simular para no molestar a nadie, sabiendo que no cumple el punto de sesiones reales. Cada perfil y cada nota están marcados como simulados.
 - **Arreglar respuestas y no solo enlaces:** la opción más corta era que las 3 preguntas sin respuesta llevaran a una pantalla de "próximamente". Se descartó porque la tarea que fallaba era justamente la de saber cuándo ir al médico.
-- **El máximo aparte, en la respuesta y en la cita:** se descartó agregar una tabla de horarios con las tomas del día. Decir "aunque sea cada 6 horas" alcanza, y la cita del prospecto confirma el número.
+- **El máximo aparte, en la respuesta y en la cita:** se descartó agregar una tabla de horarios con las tomas del día. Decir el máximo con la unidad alcanza, y la cita del prospecto confirma el número.
 - **Separar "la app se equivocó" de "me siento mal":** se descartó sacar el botón. Se renombró y se sumó un aviso para quien busca ayuda por un síntoma.
 - **Lo que queda para UX-10:** preguntar hablando desde el Inicio, que "Cómo se usa" se note tocable y revisar el tamaño de la letra de las respuestas.
 

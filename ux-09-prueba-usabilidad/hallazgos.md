@@ -15,7 +15,7 @@
 ## Los 3 arreglos
 
 1. **Las 5 preguntas responden.** Pantallas nuevas 1.9 (con qué no lo mezclo), 1.10 (efectos a vigilar) y 1.11 (cuándo consultar), más los párrafos citados 1.12 (cuidados antes de tomarlo) y 1.13 (cuidados mientras lo tomás). "Siguiente" lleva a la pregunta que nombra.
-2. **El máximo por día, aparte.** 1.5 dice "Máximo 3 al día, aunque sea cada 6 horas" y la cita de 1.7 suma "sin exceder la dosis máxima de 3 comprimidos por día (1200 mg/día)".
+2. **El máximo por día, con la unidad.** 1.5 dice "Máximo 3 comprimidos al día" y la cita de 1.7 suma "sin exceder la dosis máxima de 3 comprimidos por día (1200 mg/día)".
 3. **"La app se equivocó" separado de "me siento mal".** El botón de 1.7 dice "Avisar que se leyó mal", la hoja pregunta "¿Qué se leyó mal?" y arriba de las opciones un aviso lleva a 1.11 (cuándo consultar).
 
 Las respuestas salen del prospecto de Ibupirac 400 mg comprimidos (Pfizer), aprobado por la Disposición ANMAT 373/2024.
