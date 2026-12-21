@@ -22,7 +22,8 @@ Todo está en la sección *Prueba de usabilidad · UX-09*, página 1 del [archiv
   1. Las 5 preguntas del índice responden. Hay 3 respuestas nuevas (con qué no mezclarlo, qué efectos vigilar y cuándo consultar al médico) y 2 párrafos citados nuevos, y "Siguiente" lleva a la pregunta que nombra.
   2. La dosis máxima va aparte y con la unidad: "Máximo 3 comprimidos al día". La cita del prospecto ahora incluye el máximo.
   3. "Algo no está bien" pasó a ser "Avisar que se leyó mal", y la hoja empieza con un aviso que lleva a "Cuándo consultar al médico" para quien se siente mal.
-- **El prototipo ahora:** 26 marcos y 76 conexiones.
+- **El prototipo al entregar:** 26 marcos y 76 conexiones.
+- **Qué cambió después:** la entrega usaba un prospecto de España. En la pasada de control se pasó al de Ibupirac, y con él cambiaron el hallazgo 2, las notas de la tarea 1 y las pantallas del antes y el después. Más tarde se corrigieron las respuestas del "después" contra el texto de ANMAT.
 
 ![Tabla de hallazgos ordenada por gravedad](img/hallazgos.png)
 
