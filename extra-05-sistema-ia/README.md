@@ -23,7 +23,7 @@ Completé el sistema de Fármakon que empezó en UX-05, en vez de hacer uno nuev
   - **Barra superior:** de 3 a 9 variantes, con Normal, Presionado y Foco. En la cámara el anillo de foco es blanco.
   - **Botón, Campo y Tarjeta:** ya tenían sus estados desde el Extra 4 (40, 36 y 12 variantes).
 - **Grilla:** 4 columnas, márgenes de 24 y medianil de 16, con las variables `grilla/columnas`, `grilla/margen` y `grilla/medianil` y el estilo "Grilla/Teléfono 4 columnas" conectado a ellas.
-- **Colores:** revisé 36 pares en los dos temas y cumplen 35 ([resultados](scripts/contraste-resultados.json)). El que no cumple es el ámbar de la barra de progreso en el tema claro, que quedó documentado como excepción en el bloque de Color.
+- **Colores:** los 36 pares revisados en los dos temas cumplen AA ([resultados](scripts/contraste-resultados.json)). En el bloque de Color quedó una nota sobre el ámbar como forma: siempre con borde de tinta en el tema claro.
 - **[Guía de uso](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=92-3460):** 10 reglas numeradas, cada una con un Sí y un No hechos con los componentes reales. Arriba tiene un recuadro "Cómo leer este archivo en 5 minutos".
 - **[DESIGN.md](DESIGN.md):** filosofía, decisiones con su porqué, cómo usarlo, cómo extenderlo y la guía de prompts.
 - **[Opciones comparadas](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=88-8681):** la sección *Sistema completo · Extra 5* guarda las 15 opciones de las 5 decisiones, con la elegida en verde.
@@ -34,7 +34,7 @@ Completé el sistema de Fármakon que empezó en UX-05, en vez de hacer uno nuev
 
 ![Grilla en el Design System](img/grilla.png)
 
-![Excepción del ámbar en el bloque de Color](img/excepcion-ambar.png)
+![Nota del ámbar en el bloque de Color](img/ambar-con-borde.png)
 
 ![Cómo leer el archivo](img/como-leer.png)
 
@@ -48,7 +48,7 @@ Completé el sistema de Fármakon que empezó en UX-05, en vez de hacer uno nuev
 - **Ventana V2, con error:** se descartó V1 (sin error, que quedaba suelto en la pantalla) y V3 (sumaba un tipo Peligro, pero hoy ninguna acción borra sin poder deshacer).
 - **Barra superior N2, foco y presionado:** se descartó N1 (solo foco, sin respuesta al toque) y N3 (sumaba una línea al desplazar, que no resolvía ningún problema visto).
 - **Grilla G1, 4 columnas:** se descartó G2 (6 columnas, más angostas que un toque de 48) y G3 (una sola columna, que no sirve para dos tarjetas por fila).
-- **Ámbar A1, se mantiene con una regla:** se descartó A2 (un ámbar más oscuro, `#A86B0C`, que pasaba el 3 a 1) y A3 (tinta). Braian prefirió conservar el ámbar de la marca. El segmento no cumple el 3 a 1 de WCAG 1.4.11 en el tema claro, y eso está escrito en Figma, en la crítica y en el DESIGN.md. Lo compensan el largo del segmento y el texto "1 de 5".
+- **Ámbar A1, se mantiene:** se descartó A2 (un ámbar más oscuro, `#A86B0C`) y A3 (tinta). Las tres opciones salieron de una medición mía incompleta: tomé el relleno ámbar (1,86 a 1) sin el borde de tinta de 1,5 px que ya tenía el segmento (17,4 a 1). Con el borde, la forma cumple el 3 a 1 de WCAG 1.4.11, así que se quedó el ámbar, que es el que prefería Braian. Llegué a pasar la barra a tinta y al hacerlo vi el borde.
 - **Guía U2, por regla:** se descartó U1 (por componente, que obliga a saltar entre tarjetas para revisar una pantalla) y U3 (lista sin imágenes, que no muestra cómo se ve el error).
 - **Guía como sección y no como página:** el plan Starter de Figma no deja agregar páginas.
 - **Un arreglo del Extra 4:** al armar las muestras apareció que 28 variantes del Botón no tenían el texto ni el ícono conectados a sus propiedades. Quedaron conectadas.
@@ -57,4 +57,4 @@ Completé el sistema de Fármakon que empezó en UX-05, en vez de hacer uno nuev
 ## Claves de la tarea
 
 - La primera vuelta de cada prompt fue genérica y en color afirmó cumplir AA sin hacerlo. Lo que mejoró las respuestas fue darle el público, la marca y lo que ya existía.
-- Verificar con un script y no con la palabra de la IA hizo aparecer un problema que nadie había visto: el ámbar de la barra de progreso.
+- Verificar con un script y no con la palabra de la IA hizo aparecer los errores de la IA, y también uno mío: medir el relleno de una forma sin su borde da un resultado falso.

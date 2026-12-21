@@ -13,7 +13,7 @@ La respuesta la dio Claude. Cada punto lo comprobé en el archivo de Figma antes
 | La Ventana no tiene estado Enviando | Si alguien toca dos veces "Quitar" no hay nada que lo frene ni que diga que se está haciendo | Hecho: estado Enviando con el principal en Cargando y el secundario deshabilitado |
 | La Ventana no tiene estado Error | Si se corta la conexión al guardar, no hay mensaje diseñado | Hecho: estado Error con el mensaje arriba de los botones y "Probar de nuevo" |
 | La Barra superior no tiene foco visible | Quien navega con teclado o lector de pantalla no ve dónde está | Hecho: estado Foco con el doble anillo; en la cámara, anillo blanco |
-| El ámbar de la barra de progreso da 1,86 a 1 sobre superficie clara | WCAG 1.4.11 pide 3 a 1 para formas que informan | Decidido por Braian (A1): se mantiene y queda documentado como excepción. Lo compensan el largo del segmento y el texto "1 de 5". No cumple 1.4.11 en el tema claro |
+| El ámbar de la barra de progreso da 1,86 a 1 sobre superficie clara | WCAG 1.4.11 pide 3 a 1 para formas que informan | Era un error de medición: medí solo el relleno. El segmento tiene borde de tinta de 1,5 px (17,4 a 1), así que cumple. Se mantiene el ámbar (A1) y queda escrita la regla: en claro, una forma ámbar que informa lleva borde de tinta |
 | 28 variantes del Botón no tenían el texto ni el ícono conectados | En una pantalla nueva no se podía cambiar el texto de esos botones | Hecho: conectadas a las propiedades Texto y Con ícono. Lo encontré al armar las muestras de la Ventana |
 
 ## Debería

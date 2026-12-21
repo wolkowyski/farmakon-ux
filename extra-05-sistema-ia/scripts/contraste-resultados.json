@@ -154,12 +154,12 @@
  },
  {
   "tema": "Claro",
-  "uso": "Ámbar como forma sobre superficie",
-  "texto": "#f2b33d",
+  "uso": "Contorno del segmento actual de la barra de progreso (borde) sobre superficie",
+  "texto": "#1a1a1a",
   "fondo": "#ffffff",
-  "ratio": 1.86,
+  "ratio": 17.4,
   "minimo": 3,
-  "ok": false
+  "ok": true
  },
  {
   "tema": "Oscuro",
@@ -316,7 +316,7 @@
  },
  {
   "tema": "Oscuro",
-  "uso": "Ámbar como forma sobre superficie",
+  "uso": "Contorno del segmento actual de la barra de progreso (borde) sobre superficie",
   "texto": "#f2b33d",
   "fondo": "#1e1c19",
   "ratio": 9.14,

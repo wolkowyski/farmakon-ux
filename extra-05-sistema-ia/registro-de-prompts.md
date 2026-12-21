@@ -32,13 +32,15 @@ Cómo leer cada entrada: el prompt tal cual, un resumen de la respuesta con los 
 
 **Respuesta (resumen):** tokens semánticos con primitivos crema, piedra, tinta, carbón y ámbar. Claro: fondo `#F7F5F0`, texto `#1A1A1A`, secundario `#57534C`, deshabilitado `#5F5A53`, acción tinta con texto blanco, acento `#F2B33D`, error `#B3261E`, éxito `#1E7A46`. Oscuro: fondo `#141311`, acción ámbar `#F2B33D` con texto tinta, error `#FF8A80`, éxito `#7FD3A1`. Sugería usar el ámbar también para la barra de progreso y los indicadores.
 
-**Verificación:** de 36 pares revisados en los dos temas, cumplen 35 (el texto más bajo es éxito sobre éxito suave en claro, 4,58). El que no cumple es el ámbar como forma sobre superficie clara: da 1,86:1, debajo del 3:1 que pide WCAG 1.4.11 para formas que informan. La barra de progreso usa justo eso en 25 pantallas.
+**Verificación:** los 36 pares revisados en los dos temas cumplen (el texto más bajo es éxito sobre éxito suave en claro, 4,58). Primero había contado una falla: el relleno ámbar del segmento actual de la barra de progreso da 1,86:1 sobre superficie clara, debajo del 3:1 que pide WCAG 1.4.11 para formas que informan. Pero medí solo el relleno. El segmento tiene un borde de tinta de 1,5 px que da 17,4:1, así que la forma cumple. Lo noté recién al cambiar el color en Figma.
 
-**Qué hice:** me quedé con los tokens, que coinciden con los que el sistema ya tenía desde UX-05 y UX-10. Modifiqué la sugerencia del ámbar en la barra de progreso: pasó a la crítica como "Debe" (ver [critica.md](critica.md)).
+**Qué hice:** me quedé con los tokens, que coinciden con los que el sistema ya tenía desde UX-05 y UX-10. Rechacé usar el ámbar sin borde en formas que informan: en claro el ámbar siempre lleva borde de tinta (ver [critica.md](critica.md)).
 
 ### v3
 
 > El ámbar `#F2B33D` da 1,86:1 sobre blanco y lo uso en el segmento actual de una barra de progreso. Proponé un ámbar más oscuro que dé 3:1 sobre `#FFFFFF`, `#F7F5F0` y `#FBE9C2`, que siga leyéndose como ámbar y no como marrón.
+
+Este prompt salió de una medición mía incompleta: medí el relleno sin el borde de tinta que ya tenía el segmento.
 
 **Respuesta (resumen):** cinco candidatos entre `#9A6A0A` y `#C2851A`, con la advertencia de que debajo de `#9A6A0A` se lee marrón.
 
@@ -51,7 +53,7 @@ Cómo leer cada entrada: el prompt tal cual, un resumen de la respuesta con los 
 | `#A86B0C` | 4,40 | 4,04 | 3,67 |
 | `#9A6A0A` | 4,73 | 4,34 | 3,95 |
 
-**Qué hice:** descarté `#C2851A` porque falla sobre crema. `#A86B0C` es el primero que pasa en los tres fondos con margen y quedó como opción A2. Braian eligió A1: el segmento sigue en `#F2B33D` y queda documentado como excepción (ver [critica.md](critica.md) y [DESIGN.md](DESIGN.md)).
+**Qué hice:** descarté `#C2851A` porque falla sobre crema. `#A86B0C` es el primero que pasa en los tres fondos con margen y quedó como opción A2. Al final no hizo falta: con el borde de tinta el segmento ya cumplía, y Braian prefirió el ámbar de la marca (A1). El segmento sigue en `#F2B33D` con su borde.
 
 ## 2. Escala tipográfica
 

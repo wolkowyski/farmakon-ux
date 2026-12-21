@@ -18,7 +18,7 @@ Que se pueda leer con el teléfono a distancia de lectura y con la mano que tiem
 | Grilla de 4 columnas, márgenes 24, medianil 16 | Coincide con las 189 pantallas ya hechas |
 | Ventana con Enviando y Error | Nadie toca dos veces ni queda sin saber qué pasó |
 
-**Excepción de contraste:** el segmento actual de la barra de progreso usa `acento/base` (#F2B33D). Sobre superficie clara da 1,86 a 1 y no cumple el 3 a 1 de WCAG 1.4.11. Se dejó así por la marca, con dos compensaciones: el segmento es el doble de largo y la barra dice "1 de 5" en texto que sí cumple. En el tema oscuro da 9,14 a 1.
+**Ámbar como forma:** en el tema claro el ámbar solo da 1,86 a 1 sobre superficie, así que una forma ámbar que informa (como el segmento actual de la barra de progreso) siempre lleva borde de tinta de 1,5 px, que da 17,4 a 1. En el tema oscuro el ámbar da 9,14 a 1 por sí solo.
 
 ## Cómo usarlo
 
@@ -47,4 +47,4 @@ Lo que funcionó para pedirle cosas a la IA en este sistema (el registro complet
 | Estados | Plataforma (sin hover), estados que ya existen, quién lo usa | "Solo celular; estados existentes: Normal, Presionado, Foco..." |
 | Guía de uso | Reglas comprobables, un ejemplo real, los problemas que ya pasaron | "Pares Sí y No que se comprueben mirando la pantalla" |
 
-**Siempre:** verificar los números que da la IA. En la primera vuelta de color dijo que todo cumplía AA y fallaban 6 de 11 pares.
+**Siempre:** verificar los números que da la IA, y medir las formas con su borde. En la primera vuelta de color la IA dijo que todo cumplía AA y fallaban 6 de 11 pares.
