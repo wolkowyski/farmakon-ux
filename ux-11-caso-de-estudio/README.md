@@ -11,14 +11,16 @@ Escribir el caso de estudio del proyecto completo: problema y usuario, investiga
 ![Inicio, índice del remedio, respuesta de la dosis y párrafo citado](img/pantallas-finales.webp)
 
 - **Dos versiones enlazadas entre sí, en inglés:**
-  - Página web: https://claude.ai/artifact/9Reqqq9Fb71JpB5dYgJrrF
+  - Página web: https://farmakon-case-study.vercel.app, publicada en Vercel desde el repo `farmakon-case-study`.
   - Página en Figma: sección *Case study · UX-11* de la página Hand-off del [archivo](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=72-8031), armada con los cuadros reales de cada tarea.
 - **9 secciones:** problema y usuario, investigación, organización y flujos, sistema y pantallas, patrones de IA, prueba (aclarada como simulada), accesibilidad, cómo se usó la IA, y la decisión que defendería junto con lo que haría distinto.
-- **Post de LinkedIn:** texto e imagen listos para que Braian lo publique.
+- **Post de LinkedIn:** queda para cuando la app esté terminada, así muestra el producto y no solo el diseño.
 
 ## Decisiones
 
 - **Dónde publicarlo:** en una página web y en Figma a la vez, enlazadas entre sí, y más adelante desde el portfolio. Se descartó publicarlo solo en el portfolio, porque eso se hace en otro momento.
+- **Vercel en vez de una página de Claude:** para que el caso viva en un dominio propio y se actualice solo con cada push al repo.
+- **La web no nombra herramientas de IA:** habla de "un asistente de IA" y del "agente de IA de Figma". La versión en Figma y esta carpeta sí las nombran, porque FlyRank pide decir cuáles se usaron.
 - **En inglés:** porque FlyRank y quienes revisan portfolios lo leen en inglés.
 - **La prueba, aclarada:** el caso dice en un recuadro propio que las sesiones de UX-09 fueron simuladas, y que por eso no prueban el criterio de éxito.
 - **Decisión que defendería:** respuestas guiadas con cita en vez de un chat. **Lo que haría distinto:** probar con personas reales antes, y cuestionar antes la foto del prospecto.
