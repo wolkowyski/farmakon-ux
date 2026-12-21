@@ -16,4 +16,4 @@ How this file is organized, so anyone can find anything in 5 seconds.
 | Icon | Icon / name / px | Icon / calendar-plus / 24 |
 | Layer | Role · first label | Row · Order Date |
 
-Left for a next pass: duplicated icon components inside screens (check ×4, eye ×3, times ×3) should be merged into one library; 93 icons come from an external library and keep its names.
+Left for a next pass: duplicated icon components inside screens (check ×4, eye ×3, times ×3) should be merged into one library; 93 icon instances come from an external library and keep its names.

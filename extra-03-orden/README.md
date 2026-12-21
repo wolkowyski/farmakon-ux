@@ -17,7 +17,7 @@ Dupliqué el archivo a mis borradores, como indica el foro, y lo limpié con scr
 | Páginas | 9 (con 3 divisores vacíos, un mood board vacío y una copia "backup") | 4: 00_Cover, 01_HiFi, 02_Components, 99_Archive |
 | Capas | 25.966 | 24.423 |
 | Capas ocultas | unas 990 | 306, todas dentro de instancias (se quedan porque son cambios hechos sobre un componente) |
-| Nombres genéricos ("Frame 2121453130", "Rectangle 272", "Component 7") | unas 8.800 | 11, todos dentro de íconos de una biblioteca externa |
+| Nombres genéricos ("Frame 2121453130", "Rectangle 272", "Component 7") | unas 8.800 | 11, todos dentro de instancias de componentes |
 | Pantallas con el mismo nombre | 9 "Import List", 3 "My Store", 3 "Orders - Filter" y otras | 0 |
 | Títulos como texto suelto sobre las pantallas | 27 | 0: ahora son 13 secciones numeradas |
 
