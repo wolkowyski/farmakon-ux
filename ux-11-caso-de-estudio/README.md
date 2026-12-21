@@ -29,3 +29,8 @@ Escribir el caso de estudio del proyecto completo: problema y usuario, investiga
 
 - El caso se armó con lo que cada tarea ya había dejado (capturas, decisiones y variantes descartadas), así que se escribió en poco tiempo.
 - La sección de IA cuenta también lo que falló y cómo se corrigió.
+
+## Entrega
+
+- Entregada en FlyRank el 21 de diciembre de 2026, con el link de la web en Vercel, el de la página del caso en Figma y el de esta carpeta.
+- El post de LinkedIn queda para cuando la app esté terminada.
