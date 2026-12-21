@@ -34,7 +34,8 @@
 
 - **Quién es:** maneja los remedios de su mamá o su papá, de 4 a 7 remedios (C3, J1), y arma el pastillero (C1). Usa el celular para todo: alarmas, notas y fotos de los prospectos (C5, J2).
 - **Metas:** saber si los remedios se pueden mezclar (C3). Resolver la duda rápido (C2, C5). Ver el párrafo exacto de donde sale la respuesta (C6, J6).
-- **Frustraciones:** cada prospecto habla de su remedio y ninguno de los otros (C3). En la farmacia hay cola para preguntar (C4). Buscar en Google la asusta más (C4). El médico contesta en dos o tres días (J4). El prospecto no aclara si la pastilla se puede partir (J3).
+- **Frustraciones:** lee el prospecto en diagonal porque no tiene tiempo (C2). Cada prospecto habla de su remedio y ninguno de los otros (C3). En la farmacia hay cola para preguntar (C4). Buscar en Google la asusta más (C4). El médico contesta en dos o tres días (J4). El prospecto no aclara si la pastilla se puede partir (J3).
+- **Cómo pide ayuda:** a la farmacéutica cuando compra, pero hay cola y no da para preguntar todo (C4). Al neurólogo por mail, que contesta en dos o tres días; a la guardia si es urgente (J4).
 - **Confía si:** muestra de dónde sale lo que dice (C6, J6).
 
 ## Mapa emocional · Empezar un remedio nuevo
@@ -55,5 +56,5 @@
 2. **Elsa es la prueba de lectura:** si ella no lo entiende con la letra grande, no está terminado.
 3. **Néstor es la prueba de voz y de confianza:** todo tiene que poder hacerse hablando, sin cuenta, y la app tiene que poder decir "no lo sé".
 4. **Paula es la prueba de velocidad:** la respuesta tiene que llegar en segundos y mostrar el párrafo del prospecto.
-5. **El peor momento del mapa es leer el prospecto (4) y el siguiente es la espera (5).** Ahí está el valor de Fármakon; lo que no los mejore, puede esperar.
+5. **Cuidá los momentos más bajos del recorrido.** Leer el prospecto (4) es el peor, y le sigue la espera para que alguien confirme (5 y 6). Ahí está el valor de Fármakon; lo que no los mejore puede esperar.
 6. **Son personas simuladas.** Antes de decisiones grandes, hay que confirmarlas con entrevistas reales.

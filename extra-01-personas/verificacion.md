@@ -10,7 +10,7 @@
 | Sostenidos tal cual | 13 |
 | Cambiados | 9 |
 | Borrados por inventados | 9 |
-| Agregados porque faltaban | 6 |
+| Agregados porque faltaban | 7 |
 
 ## El error más grande: el borrador ignoró la mitad de las entrevistas
 
@@ -64,6 +64,7 @@ Las 3 personas del borrador son Marta, Hugo y Carla con otro título: la IA copi
 | Frustración: Google la asusta más | Sostenido | C4. |
 | Frustración: la farmacéutica está siempre ocupada | Cambiado | Dice que en la farmacia "hay cola" (C4), no que la farmacéutica esté ocupada. |
 | (faltaba) Quiere ver el párrafo exacto de donde sale la respuesta | Agregado | C6, J6. |
+| (faltaba) A quién le pide ayuda | Agregado al armar la ficha | A la farmacéutica, aunque hay cola (C4), y al neurólogo por mail (J4). |
 
 ## Mapa emocional
 
