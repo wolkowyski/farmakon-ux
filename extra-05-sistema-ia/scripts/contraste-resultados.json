@@ -1,0 +1,326 @@
+[
+ {
+  "tema": "Claro",
+  "uso": "Texto principal sobre fondo",
+  "texto": "#1a1a1a",
+  "fondo": "#f7f5f0",
+  "ratio": 15.97,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Claro",
+  "uso": "Texto principal sobre superficie",
+  "texto": "#1a1a1a",
+  "fondo": "#ffffff",
+  "ratio": 17.4,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Claro",
+  "uso": "Texto secundario sobre fondo",
+  "texto": "#57534c",
+  "fondo": "#f7f5f0",
+  "ratio": 7.02,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Claro",
+  "uso": "Texto secundario sobre superficie",
+  "texto": "#57534c",
+  "fondo": "#ffffff",
+  "ratio": 7.64,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Claro",
+  "uso": "Texto secundario sobre superficie sutil",
+  "texto": "#57534c",
+  "fondo": "#eeeae2",
+  "ratio": 6.37,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Claro",
+  "uso": "Texto deshabilitado sobre botón deshabilitado",
+  "texto": "#5f5a53",
+  "fondo": "#e2ddd3",
+  "ratio": 5.05,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Claro",
+  "uso": "Texto deshabilitado sobre fondo",
+  "texto": "#5f5a53",
+  "fondo": "#f7f5f0",
+  "ratio": 6.27,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Claro",
+  "uso": "Texto del botón principal",
+  "texto": "#ffffff",
+  "fondo": "#1a1a1a",
+  "ratio": 17.4,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Claro",
+  "uso": "Texto del botón presionado",
+  "texto": "#ffffff",
+  "fondo": "#3a3630",
+  "ratio": 12.0,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Claro",
+  "uso": "Texto sobre ámbar suave",
+  "texto": "#1a1a1a",
+  "fondo": "#fbe9c2",
+  "ratio": 14.53,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Claro",
+  "uso": "Texto sobre ámbar fuerte",
+  "texto": "#1a1a1a",
+  "fondo": "#f2b33d",
+  "ratio": 9.36,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Claro",
+  "uso": "Texto de error sobre superficie",
+  "texto": "#b3261e",
+  "fondo": "#ffffff",
+  "ratio": 6.54,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Claro",
+  "uso": "Texto de error sobre fondo de error",
+  "texto": "#b3261e",
+  "fondo": "#fbe4e1",
+  "ratio": 5.38,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Claro",
+  "uso": "Texto de éxito sobre superficie",
+  "texto": "#1e7a46",
+  "fondo": "#ffffff",
+  "ratio": 5.35,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Claro",
+  "uso": "Texto de éxito sobre fondo de éxito",
+  "texto": "#1e7a46",
+  "fondo": "#e3f1e6",
+  "ratio": 4.58,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Claro",
+  "uso": "Borde de campo sobre superficie",
+  "texto": "#807a70",
+  "fondo": "#ffffff",
+  "ratio": 4.25,
+  "minimo": 3,
+  "ok": true
+ },
+ {
+  "tema": "Claro",
+  "uso": "Anillo de foco sobre fondo",
+  "texto": "#1a1a1a",
+  "fondo": "#f7f5f0",
+  "ratio": 15.97,
+  "minimo": 3,
+  "ok": true
+ },
+ {
+  "tema": "Claro",
+  "uso": "Ámbar como forma sobre superficie",
+  "texto": "#f2b33d",
+  "fondo": "#ffffff",
+  "ratio": 1.86,
+  "minimo": 3,
+  "ok": false
+ },
+ {
+  "tema": "Oscuro",
+  "uso": "Texto principal sobre fondo",
+  "texto": "#f2efe8",
+  "fondo": "#141311",
+  "ratio": 16.17,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Oscuro",
+  "uso": "Texto principal sobre superficie",
+  "texto": "#f2efe8",
+  "fondo": "#1e1c19",
+  "ratio": 14.8,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Oscuro",
+  "uso": "Texto secundario sobre fondo",
+  "texto": "#b9b2a6",
+  "fondo": "#141311",
+  "ratio": 8.83,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Oscuro",
+  "uso": "Texto secundario sobre superficie",
+  "texto": "#b9b2a6",
+  "fondo": "#1e1c19",
+  "ratio": 8.08,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Oscuro",
+  "uso": "Texto secundario sobre superficie sutil",
+  "texto": "#b9b2a6",
+  "fondo": "#29261f",
+  "ratio": 7.17,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Oscuro",
+  "uso": "Texto deshabilitado sobre botón deshabilitado",
+  "texto": "#a19a8e",
+  "fondo": "#33302a",
+  "ratio": 4.71,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Oscuro",
+  "uso": "Texto deshabilitado sobre fondo",
+  "texto": "#a19a8e",
+  "fondo": "#141311",
+  "ratio": 6.66,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Oscuro",
+  "uso": "Texto del botón principal",
+  "texto": "#1a1a1a",
+  "fondo": "#f2b33d",
+  "ratio": 9.36,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Oscuro",
+  "uso": "Texto del botón presionado",
+  "texto": "#1a1a1a",
+  "fondo": "#f6c565",
+  "ratio": 10.85,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Oscuro",
+  "uso": "Texto sobre ámbar suave",
+  "texto": "#f7e3b5",
+  "fondo": "#3b3117",
+  "ratio": 10.14,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Oscuro",
+  "uso": "Texto sobre ámbar fuerte",
+  "texto": "#141311",
+  "fondo": "#f2b33d",
+  "ratio": 9.98,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Oscuro",
+  "uso": "Texto de error sobre superficie",
+  "texto": "#ff8a80",
+  "fondo": "#1e1c19",
+  "ratio": 7.45,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Oscuro",
+  "uso": "Texto de error sobre fondo de error",
+  "texto": "#ff8a80",
+  "fondo": "#3a1b18",
+  "ratio": 6.81,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Oscuro",
+  "uso": "Texto de éxito sobre superficie",
+  "texto": "#7fd3a1",
+  "fondo": "#1e1c19",
+  "ratio": 9.5,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Oscuro",
+  "uso": "Texto de éxito sobre fondo de éxito",
+  "texto": "#7fd3a1",
+  "fondo": "#173226",
+  "ratio": 7.72,
+  "minimo": 4.5,
+  "ok": true
+ },
+ {
+  "tema": "Oscuro",
+  "uso": "Borde de campo sobre superficie",
+  "texto": "#8a8378",
+  "fondo": "#1e1c19",
+  "ratio": 4.53,
+  "minimo": 3,
+  "ok": true
+ },
+ {
+  "tema": "Oscuro",
+  "uso": "Anillo de foco sobre fondo",
+  "texto": "#f2b33d",
+  "fondo": "#141311",
+  "ratio": 9.98,
+  "minimo": 3,
+  "ok": true
+ },
+ {
+  "tema": "Oscuro",
+  "uso": "Ámbar como forma sobre superficie",
+  "texto": "#f2b33d",
+  "fondo": "#1e1c19",
+  "ratio": 9.14,
+  "minimo": 3,
+  "ok": true
+ }
+]

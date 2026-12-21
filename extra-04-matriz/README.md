@@ -40,3 +40,4 @@ Tomar tres componentes base (Botón, Campo y Tarjeta), definir sus ejes (por eje
 
 - Entregada en FlyRank el 21 de diciembre de 2026, con dos links: la sección *Matriz de variantes · Extra 4* en Figma y esta carpeta.
 - La nota de la entrega aclara que la tabla se hizo con Claude en vez de DeepSeek y menciona el arreglo del anillo de foco.
+- **Corrección posterior (Extra 5):** 28 variantes nuevas del Botón no tenían el texto ni el ícono conectados a sus propiedades. Se conectaron en el mismo archivo, así que el link entregado ya muestra la versión corregida.

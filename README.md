@@ -32,11 +32,11 @@ La app funcional se va a construir después, en un repositorio aparte.
 | UX-10 | Accesibilidad y terminaciones | [ux-10-accesibilidad](ux-10-accesibilidad/) | Entregada |
 | UX-11 | Caso de estudio | [ux-11-caso-de-estudio](ux-11-caso-de-estudio/) | Entregada |
 | UX-12 | Entrega para desarrollo | [ux-12-handoff](ux-12-handoff/) | Entregada |
-| Extra | Personas y mapa de recorrido | | Pendiente |
-| Extra | Recortar el 40% de una pantalla | | Pendiente |
-| Extra | Ordenar un archivo de Figma desprolijo | | Pendiente |
-| Extra | Matriz de variantes | | Pendiente |
-| Extra | Sprint de sistema de diseño con IA | | Pendiente |
+| Extra | Personas y mapa de recorrido | [extra-01-personas](extra-01-personas/) | Entregada |
+| Extra | Recortar el 40% de una pantalla | [extra-02-recorte](extra-02-recorte/) | Entregada |
+| Extra | Ordenar un archivo de Figma desprolijo | [extra-03-orden](extra-03-orden/) | Entregada |
+| Extra | Matriz de variantes | [extra-04-matriz](extra-04-matriz/) | Entregada |
+| Extra | Sprint de sistema de diseño con IA | [extra-05-sistema-ia](extra-05-sistema-ia/) | En curso |
 | Extra | Casos límite | | Pendiente |
 | Capstone | Resumen del proyecto completo | | Pendiente |
 
