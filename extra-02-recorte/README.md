@@ -37,3 +37,8 @@ Todo está en la sección *Recorte · Extra 2* de la página *Research, IA & Flo
 
 - Con códigos por elemento, el recorte se puede contar (17 de 40) y cada corte se puede rastrear en el registro.
 - Varios cortes no se sienten como pérdidas porque otra cosa ya cubría la misma necesidad: la guía del visor reemplaza la ayuda, guardar es automático y la voz queda en cada respuesta.
+
+## Entrega
+
+- Entregada en FlyRank el 21 de diciembre de 2026, con dos links: la sección *Recorte · Extra 2* en Figma y esta carpeta.
+- La nota de la entrega aclara que se usó el flujo de Fármakon en vez del ejemplo de supermercado y resume el recorte.
