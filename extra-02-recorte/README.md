@@ -36,7 +36,7 @@ Todo está en la sección *Recorte · Extra 2* de la página *Research, IA & Flo
 ## Claves de la tarea
 
 - Con códigos por elemento, el recorte se puede contar (17 de 40) y cada corte se puede rastrear en el registro.
-- Varios cortes no se sienten como pérdidas porque otra cosa ya cubría la misma necesidad: la guía del visor reemplaza la ayuda, guardar es automático y la voz queda en cada respuesta.
+- Varios cortes no se sienten como pérdidas porque otra cosa ya cubría la misma necesidad: la guía del visor reemplaza la ayuda, guardar pasa a la ficha "¿Es este remedio?", antes del índice y la voz queda en cada respuesta.
 
 ## Entrega
 

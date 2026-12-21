@@ -13,11 +13,15 @@ Armar la página de hand-off para que alguien pueda programar la app sin pregunt
 Todo está en la sección *Hand-off · UX-12* de la página Hand-off del [archivo de Figma](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=1-192):
 
 - **[Pantallas anotadas](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=77-13054):** 7 pantallas (Inicio, cámara, índice, respuesta de la dosis, párrafo citado, buscar por nombre y elegir la dosis). Cada número sobre la pantalla tiene su nota: medida con su token, qué hace y qué pasa en el caso borde.
-- **[Estados y casos borde](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=77-13634):** carga, sin conexión, permiso de cámara, búsqueda sin resultado, error de campo, enviando, voz no entendida y reporte de lectura, más las reglas que valen para todas las pantallas (letra grande, movimiento reducido, foco, lector de pantalla, contraste).
+- **[Estados y casos borde](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=77-13634):** carga, sin conexión, permiso de cámara, búsqueda sin resultado, error de campo, enviando, voz no entendida y reporte de lectura, más las reglas que valen para todas las pantallas (letra grande, movimiento reducido, foco, lector de pantalla, contraste). En la pasada de control se sumaron la ficha "¿Es este remedio?", el Inicio recién guardado, el error al guardar, la lista vacía, el prospecto no encontrado y el código que no es de un remedio.
 - **[Índice de componentes](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=77-13910):** los 23 componentes con sus propiedades, cuántas veces se usan y en qué pantallas.
 - **[Recursos exportados](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=77-14173):** están en [recursos](recursos/). 16 íconos en SVG con `currentColor` y en PNG a 1x, 2x y 3x; logotipo y símbolo en SVG y PNG a 1x, 2x y 3x; ícono de la app en 1024, 512, 192, 180 y 120. Cada pieza también tiene su configuración de exportación en Figma.
 - **Pantalla nueva para cajas sin código:** "¿La caja no tiene código?" en la cámara llevaba a ninguna parte desde UX-10. Ahora abre *Buscar por nombre* (1.18), con micrófono dentro del campo para dictar, después *Elegir la dosis* (1.19) y un estado de error si el nombre no aparece (1.20). El campo sumó la propiedad "Con micrófono" en el sistema de diseño.
 - **[Revisión final del prototipo](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=77-14276):** 34 pantallas y hojas, 118 conexiones, 5 flujos con nombre, ninguna pantalla sin salida y ningún link roto.
+
+![Estados sumados en la pasada de control](img/estados-nuevos.png)
+
+- **Al día con la pasada de control:** el índice de componentes tenía los números de UX-12 y ahora cuenta las variantes de las extras (Botón 40, Campo 36, Tarjeta 12, Ventana 6, Barra superior 9 y Fila de remedio 8, con el estado Nuevo). El encabezado del Inicio pasó a ser una instancia de la Barra superior en todas las pantallas, como el resto.
 
 ![Recursos exportados](img/recursos.png)
 

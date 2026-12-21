@@ -2,7 +2,7 @@
 
 **La dosis hace la diferencia.**
 
-Fármakon es una app de celular que explica el prospecto de un medicamento en palabras simples, para adultos mayores y para quienes los cuidan. Escaneás el código de la caja, se abre el prospecto oficial y la app te lo explica marcando el párrafo de donde sale cada dato. Si la caja no tiene código, le sacás una foto al prospecto en papel.
+Fármakon es una app de celular que explica el prospecto de un medicamento en palabras simples, para adultos mayores y para quienes los cuidan. Escaneás el código de la caja, se abre el prospecto oficial y la app te lo explica marcando el párrafo de donde sale cada dato. Si la caja no tiene código, buscás el remedio por su nombre.
 
 El nombre viene del griego *phármakon*, que significaba a la vez remedio y veneno: lo que decide entre uno y otro es la dosis.
 
@@ -15,6 +15,9 @@ Este repo guarda la **etapa de diseño** del proyecto, hecha en el track de UI/U
 La app funcional se va a construir después, en un repositorio aparte.
 
 - **Archivo de Figma:** [Fármakon · Diseño UX (FlyRank)](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy)
+- **Caso de estudio:** [farmakon-case-study.vercel.app](https://farmakon-case-study.vercel.app), en inglés.
+
+Antes del capstone hice una pasada de control de todo el archivo y de este repo. Las pantallas, el prototipo y el Hand-off quedaron al día con las últimas decisiones, y cada carpeta afectada lo dice en su README.
 
 ## Avance del track
 

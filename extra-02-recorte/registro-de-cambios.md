@@ -9,7 +9,7 @@ Se sacaron 17 de 40 elementos, el 42%. Cada corte pasó por la misma pregunta: �
 | Código | Elemento | Pantalla | Por qué se puede sacar | Entrevista |
 |---|---|---|---|---|
 | I1 | Saludo con el nombre | Inicio | No acerca a nadie a la dosis y obliga a pedir un nombre. Néstor no quiere dar datos ni registrarse. | R5, R6 |
-| I5 | Ver todos los remedios | Inicio | Los últimos 3 remedios en el Inicio alcanzan para Elsa y Néstor. Si Paula necesita otro, escanea su caja de nuevo. | C3, J1 |
+| I5 | Ver todos los remedios | Inicio | Los últimos 3 remedios en el Inicio alcanzan para Elsa y Néstor. Volvió en la Extra 6 como "Ver los remedios", con buscador, porque con 30 remedios guardados la lista del Inicio no alcanza. | C3, J1 |
 | I6 | Próxima toma | Inicio | Es otra función: recordatorios. Paula ya tiene alarmas en el celular para los remedios de su mamá. | C5 |
 | I7 | Compartir con la familia | Inicio | Elsa lo quiere para que la hija la ayude, pero no hace falta para saber la dosis: la hija puede escanear la misma caja. Es lo primero que vuelve. | E6 |
 | I9 | Menú y perfil | Inicio | Sin cuenta no hay perfil, y una cuenta es justo lo que hace dudar a Néstor. | R5 |
@@ -18,7 +18,7 @@ Se sacaron 17 de 40 elementos, el 42%. Cada corte pasó por la misma pregunta: �
 | C6 | Ayuda: dónde está el código | Cámara | La guía de encuadre del visor ya muestra dónde apuntar. | - |
 | C7 | Historial de escaneos | Cámara | Mis remedios, en el Inicio, ya guarda lo último que se escaneó. | - |
 | X2 | Foto de la caja | Índice | El nombre, la dosis y el laboratorio ya identifican el remedio. La foto no agrega datos. | - |
-| X9 | Guardar en mis remedios | Índice | El remedio se guarda solo al escanearlo: es un botón que nadie tendría que tocar. | H6 |
+| X9 | Guardar en mis remedios | Índice | Se guarda en la ficha "¿Es este remedio?", antes de abrir el índice (flujo de la Extra 6), así que el índice no necesita este botón. | H6 |
 | X10 | Comparar con la caja anterior | Índice | Néstor no toma una caja nueva hasta confirmar que es lo mismo, pero el nombre y la dosis en X1 ya le dejan ver si coincide. La comparación lado a lado vuelve en la V2. | R3 |
 | X11 | Escuchar todo en voz alta | Índice | La voz para Néstor queda en cada respuesta (R5) y en preguntar hablando (X8). Leer el índice entero en voz alta es largo y no responde nada. | H6 |
 | X12 | Compartir | Índice | Igual que I7: vuelve junto con compartir con la familia. | E6 |

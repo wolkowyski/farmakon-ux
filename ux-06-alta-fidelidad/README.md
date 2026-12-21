@@ -8,11 +8,12 @@ Llevar las pantallas clave a su versión final usando solo los componentes y tok
 
 ## Qué hice
 
-![Inicio, cámara, abriendo el prospecto y respuestas](img/tarea-principal.png)
+![Inicio, cámara, ficha del remedio, guardado, índice, respuesta y párrafo citado](img/tarea-principal.png)
 
 Todo está en la sección *UI · UX-06 y UX-07*, página 2 del [archivo de Figma](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=1-188).
 
-- **20 pantallas:** primer uso (5), tarea principal (7) y estados de las tres pantallas clave: Inicio (vacío, carga y sin conexión), Escaneo (cámara apagada, abriendo el prospecto y código que no se lee) y Respuestas (duda, carga y error).
+- **21 pantallas:** primer uso (5), tarea principal (8) y estados de las tres pantallas clave: Inicio (vacío, carga y sin conexión), Escaneo (cámara apagada, ficha cargando y código que no se lee) y Respuestas (no está en el prospecto, tarda y error).
+- **Al día con lo que vino después:** en la pasada de control antes del capstone, estas pantallas se cambiaron por las vigentes: el Inicio de UX-10 (sin la foto del prospecto y con la barra para preguntar), las respuestas de UX-07, la ficha "¿Es este remedio?" con su guardado de la Extra 6 y "Buscar por nombre" como salida cuando el código no sirve.
 - **Sistema extendido:** 8 componentes nuevos (barra superior, botón de ícono, bloque de escanear, esqueleto de carga, opción de elección, punto de lista, control de tamaño y marco de cámara) y 4 tokens nuevos (fondo y texto de la cámara, velo y borde grueso). Quedaron documentados en el cuadro del sistema de UX-05, que pasó a tener 17 componentes.
 - **Crítica con IA:** el agente de Figma revisó la tarea principal y devolvió 8 críticas: 4 aceptadas, 3 en parte y 1 rechazada en parte. Detalle en [`ia/registro-ia.md`](ia/registro-ia.md).
 - **Revisión de calidad:** los 450 colores de las pantallas salen de variables, todos los textos usan un estilo, no hay nada despegado, los espacios son iguales en todas y el texto más bajo tiene 6,37:1.

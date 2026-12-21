@@ -13,11 +13,14 @@ Conectar las pantallas de alta fidelidad en un prototipo de Figma que se pueda r
 El prototipo está en la sección *Prototype · UX-08*, página 2 del [archivo de Figma](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=1-190). Se prueba desde el [link del prototipo](https://www.figma.com/proto/OXyT5jvDEa2y368cwPCgvy/?page-id=1%3A2&node-id=59-5922&starting-point-node-id=59%3A5922&scaling=scale-down&show-proto-sidebar=1), que abre con el panel de flujos a la izquierda.
 
 - **3 recorridos con el nombre de los flujos de UX-03:**
-  - *Flujo 1 · Escanear la caja y entender la dosis:* Inicio, cámara, abriendo el prospecto, índice de 5 preguntas, respuesta, siguiente pregunta, párrafo citado y preguntar hablando. Volver del índice ofrece guardar el remedio.
+  - *Flujo 1 · Escanear la caja y entender la dosis:* Inicio, cámara, la ficha "¿Es este remedio?" (primero cargando y después para revisar y elegir para quién), Guardar, el Inicio con el remedio nuevo marcado, índice de 5 preguntas, respuesta, siguiente pregunta, párrafo citado y preguntar hablando. "Solo ver, sin guardar" va directo al índice.
   - *Flujo 2 · Primer uso:* bienvenida, aviso, letra y voz, para quién es y permiso de cámara, hasta el Inicio.
   - *Flujo 3 · Cuando algo sale mal:* sin conexión se abre el remedio guardado. Desde el párrafo citado, "Algo no está bien" cambia la respuesta por el texto del prospecto. Hablar dos veces seguidas lleva a "No te entendí".
-- **21 marcos y 54 conexiones:** 15 pantallas y 6 hojas. Ninguna pantalla queda sin salida.
-- **Interacciones avanzadas:** las hojas de voz, guardar y "Algo no está bien" se abren como ventanas superpuestas sobre la pantalla, y se cierran tocando afuera o con Cancelar. El paso de "Te escucho…" a "¿Preguntaste esto?" usa Smart Animate, y la cámara y la carga avanzan solas a los 2 segundos.
+- **36 marcos:** 30 pantallas y 6 hojas, con los flujos 4 y 5 que se sumaron en UX-12 (la caja sin código y el nombre que no aparece). Ninguna pantalla queda sin salida.
+- **Al día con la pasada de control:** el guardado era una hoja que se abría al volver del índice. Ahora sigue el flujo de la Extra 6, y el Inicio recién guardado pasa al estado sin halo con Smart Animate, así el remedio late una vez.
+
+![La ficha del remedio y el Inicio con el remedio recién guardado](img/guardado.png)
+- **Interacciones avanzadas:** las hojas de voz y "Algo no está bien" se abren como ventanas superpuestas sobre la pantalla, y se cierran tocando afuera o con Cancelar. El paso de "Te escucho…" a "¿Preguntaste esto?" usa Smart Animate, y la cámara y la carga avanzan solas a los 2 segundos.
 - **Prueba:** recorrí los tres flujos en el modo presentación, con el dispositivo configurado como iPhone 14 (390 × 844, el tamaño de las pantallas). Faltaba la vuelta atrás en "Abriendo el prospecto" y se agregó. En la revisión, la barra de progreso no dejaba ver en cuál de las 5 preguntas se estaba: ahora la actual es más larga y va en ámbar con borde de tinta, y el componente suma los pasos 2 y 4. El archivo está compartido como "cualquier persona con el link puede ver".
 
 ## Decisiones
