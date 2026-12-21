@@ -49,3 +49,8 @@ Dupliqué el archivo a mis borradores, como indica el foro, y lo limpié con scr
 
 - El archivo "parecía ordenado" porque los marcos de afuera tenían nombre; el desorden estaba adentro: 8.800 capas genéricas y nombres que no coincidían con la pantalla.
 - Pasar los títulos sueltos a secciones hizo que el archivo se ordene solo en el panel de capas, sin depender de dónde esté cada cosa en el lienzo.
+
+## Entrega
+
+- Entregada en FlyRank el 21 de diciembre de 2026, con dos links: el archivo ordenado en Figma (cualquiera con el link puede verlo) y esta carpeta.
+- Sin el video de Loom; la nota de la entrega lo aclara y remite a este README.
