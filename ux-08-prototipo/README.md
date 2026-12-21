@@ -18,7 +18,7 @@ El prototipo está en la sección *Prototype · UX-08*, página 2 del [archivo d
   - *Flujo 3 · Cuando algo sale mal:* sin conexión se abre el remedio guardado. Desde el párrafo citado, "Algo no está bien" cambia la respuesta por el texto del prospecto. Hablar dos veces seguidas lleva a "No te entendí".
 - **21 marcos y 54 conexiones:** 15 pantallas y 6 hojas. Ninguna pantalla queda sin salida.
 - **Interacciones avanzadas:** las hojas de voz, guardar y "Algo no está bien" se abren como ventanas superpuestas sobre la pantalla, y se cierran tocando afuera o con Cancelar. El paso de "Te escucho…" a "¿Preguntaste esto?" usa Smart Animate, y la cámara y la carga avanzan solas a los 2 segundos.
-- **Prueba:** recorrí los tres flujos en el modo presentación, con el dispositivo configurado como iPhone 14 (390 × 844, el tamaño de las pantallas). Faltaba la vuelta atrás en "Abriendo el prospecto" y se agregó. El archivo está compartido como "cualquier persona con el link puede ver".
+- **Prueba:** recorrí los tres flujos en el modo presentación, con el dispositivo configurado como iPhone 14 (390 × 844, el tamaño de las pantallas). Faltaba la vuelta atrás en "Abriendo el prospecto" y se agregó. En la revisión, la barra de progreso no dejaba ver en cuál de las 5 preguntas se estaba: ahora la actual es más larga y va en ámbar con borde de tinta, y el componente suma los pasos 2 y 4. El archivo está compartido como "cualquier persona con el link puede ver".
 
 ## Decisiones
 
@@ -31,3 +31,7 @@ El prototipo está en la sección *Prototype · UX-08*, página 2 del [archivo d
 - Recorrerlo de punta a punta encontró una pantalla sin salida que en el archivo no se notaba.
 - Los nombres de los recorridos son los de UX-03, así quien revisa compara el diagrama con lo que toca.
 - El prototipo queda listo para la prueba con personas de UX-09.
+
+## Entrega
+
+- Entregada en FlyRank el 21 de diciembre de 2026, con el link del prototipo (panel de flujos abierto) y el de esta carpeta.

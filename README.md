@@ -27,7 +27,7 @@ La app funcional se va a construir después, en un repositorio aparte.
 | UX-05 | Sistema de diseño: tokens y componentes | [ux-05-sistema-de-diseno](ux-05-sistema-de-diseno/) | Entregada |
 | UX-06 | Pantallas en alta fidelidad | [ux-06-alta-fidelidad](ux-06-alta-fidelidad/) | Entregada |
 | UX-07 | La parte de IA: interacción y confianza | [ux-07-superficie-ia](ux-07-superficie-ia/) | Entregada |
-| UX-08 | Prototipo navegable | [ux-08-prototipo](ux-08-prototipo/) | Lista, sin entregar |
+| UX-08 | Prototipo navegable | [ux-08-prototipo](ux-08-prototipo/) | Entregada |
 | UX-09 | Prueba con usuarios e iteración | | Pendiente |
 | UX-10 | Accesibilidad y terminaciones | | Pendiente |
 | UX-11 | Caso de estudio | | Pendiente |
