@@ -58,3 +58,8 @@ Completé el sistema de Fármakon que empezó en UX-05, en vez de hacer uno nuev
 
 - La primera vuelta de cada prompt fue genérica y en color afirmó cumplir AA sin hacerlo. Lo que mejoró las respuestas fue darle el público, la marca y lo que ya existía.
 - Verificar con un script y no con la palabra de la IA hizo aparecer los errores de la IA, y también uno mío: medir el relleno de una forma sin su borde da un resultado falso.
+
+## Entrega
+
+- Entregada en FlyRank el 21 de diciembre de 2026, con tres links: la Guía de uso en Figma, esta carpeta y el DESIGN.md.
+- La nota de la entrega aclara que los prompts los respondió Claude en vez de DeepSeek, que los 36 pares de color cumplen AA, el error de medición del ámbar y el arreglo de los 28 botones del Extra 4.
