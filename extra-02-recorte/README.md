@@ -4,7 +4,7 @@
 
 Nueva condición: el programador tiene la mitad del tiempo que se pensaba. Hay que sacar el 40% de los elementos de la interfaz sin romper lo que la persona vino a hacer, y justificar cada corte por escrito. Se entrega una V1.0 (recortada) al lado de la V2.0 (soñada) y un registro de cambios con qué se sacó y por qué era seguro sacarlo.
 
-**Cómo se evaluaba:** que el recorte sea de verdad (no cosmético), que lo central siga funcionando y que cada corte tenga una razón defendible.
+**Cómo se evaluaba:** la consigna no trae criterios aparte. Lo que pide es que lo central siga funcionando y que cada corte tenga su razón escrita.
 
 ## Qué hice
 
