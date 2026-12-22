@@ -19,7 +19,7 @@ Todo está en la sección *UI · UX-06 y UX-07*, página 2 del [archivo de Figma
 
 ![Tarda, no te entendí, no está en el prospecto y necesito un dato](img/fallas.png)
 
-- **Auditoría HAX:** 11 pautas: 6 pasan, 1 a medias y 4 fallan, cada falla con su arreglo. Está en [hax.md](hax.md).
+- **Auditoría HAX:** 11 pautas: 6 pasan, 1 a medias y 4 fallan, cada falla con su arreglo. Está en [hax.md](hax.md), con lo que se fue resolviendo después: ya no queda ninguna de las cinco sin arreglar.
 - **Sistema extendido:** 6 componentes nuevos (botón de voz, botón redondo, bloque de pregunta, bloque de respuesta, fila de pregunta y barra para preguntar), documentados en el cuadro del sistema de UX-05, que pasa a tener 23. Los botones y la fila tienen estado de foco.
 - **Revisión de calidad:** los colores de las 13 pantallas salen de variables (el único fijo es el contorno del teléfono, que no es parte de la app), todos los textos usan un estilo, el texto más bajo tiene 6,37:1 de contraste y todo lo que se toca mide 48 o más.
 

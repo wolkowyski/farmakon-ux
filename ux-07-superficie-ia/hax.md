@@ -18,6 +18,8 @@ Pautas de Amershi y otros, "Guidelines for Human-AI Interaction" (CHI 2019), tal
 
 ## Qué cambió después
 
+- **G15:** al terminar de escuchar una respuesta, la misma hoja pregunta "¿Te sirvió?", con Sí y No. Pregunta una sola vez por respuesta, y nunca en "Tomé de más" ni cuando el dato no está en el prospecto. Si toca No, se abre "¿Qué se leyó mal?" con "No la entendí" marcado.
 - **G2:** el aviso completo tiene una parte, "Puede equivocarse", que manda a comparar con el prospecto.
 - **G16:** el aviso del primer uso dice que los remedios quedan guardados solo en el teléfono, y el permiso de micrófono dice que la voz se pasa a texto y no se guarda.
+- **G17:** en Ajustes se puede ver siempre el párrafo del prospecto debajo de cada respuesta y apagar "Preguntar hablando". Con la voz apagada queda un solo botón, para escribir, y el micrófono sale también de "Buscar por nombre".
 - **G18:** el índice muestra la fecha del prospecto y, si cambió, qué pregunta hay que volver a leer.

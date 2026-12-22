@@ -1,6 +1,6 @@
 # Tokens de Fármakon
 
-Copiados de las variables del archivo de Figma (colecciones *Primitivos*, *Tema claro*, *Tema oscuro*, *Espacio y forma* y *Tipografía*) el 21 de diciembre de 2026. Son 24 colores, 20 medidas y 6 tamaños de texto.
+Copiados de las variables del archivo de Figma (colecciones *Primitivos*, *Tema claro*, *Tema oscuro*, *Espacio y forma* y *Tipografía*) el 22 de diciembre de 2026. Son 24 colores, 20 medidas y 6 tamaños de texto.
 
 ## Color
 
@@ -15,8 +15,8 @@ Copiados de las variables del archivo de Figma (colecciones *Primitivos*, *Tema 
 | `color/texto/deshabilitado` | piedra/650 `#5F5A53` | carbon/400 `#A19A8E` |
 | `color/texto/sobre-acento-suave` | tinta/900 `#1A1A1A` | ambar/200 `#F7E3B5` |
 | `color/texto/sobre-acento` | tinta/900 `#1A1A1A` | carbon/950 `#141311` |
-| `color/accion/principal` | tinta/900 `#1A1A1A` | ambar/400 `#F2B33D` |
-| `color/accion/presionada` | tinta/700 `#3A3630` | ambar/300 `#F6C565` |
+| `color/accion/principal` | tinta/900 `#1A1A1A` | carbon/50 `#F2EFE8` |
+| `color/accion/presionada` | tinta/700 `#3A3630` | carbon/300 `#B9B2A6` |
 | `color/accion/deshabilitada` | crema/200 `#E2DDD3` | carbon/800 `#33302A` |
 | `color/borde/suave` | crema/300 `#D9D4CA` | carbon/700 `#3A3631` |
 | `color/borde/fuerte` | piedra/500 `#807A70` | carbon/500 `#8A8378` |

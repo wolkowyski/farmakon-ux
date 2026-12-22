@@ -23,7 +23,7 @@ Todo está en la sección *Design System · UX-05*, página 2 del [archivo de Fi
 - **Paleta tinta y ámbar:** fondo crema, botones en tinta y el ámbar para lo que viene del prospecto (las citas) y lo que se está leyendo. Se descartaron el verde de farmacia, que con el ámbar podía leerse como semáforo, y el azul clínico, el color más visto en apps de salud.
 - **Títulos en Fraunces, texto en Atkinson:** la marca aparece en cada pantalla y el texto largo usa una letra hecha para baja visión. Se descartaron la escala toda en Atkinson (sin marca) y la de cuerpo 20 (entraba poco texto y obligaba a bajar).
 - **Logo con la cápsula inclinada:** ámbar de un lado y tinta del otro, como remedio y veneno. Se descartaron la cápsula recta de la bienvenida, sin color propio, y la F hecha con la cápsula, que se pegaba en tamaño chico.
-- **Oscuro como segunda colección:** el plan gratis de Figma permite un solo modo por colección, así que el tema oscuro es una colección aparte con los mismos nombres. En oscuro, el botón principal pasa a ámbar con texto en tinta.
+- **Oscuro como segunda colección:** el plan gratis de Figma permite un solo modo por colección, así que el tema oscuro es una colección aparte con los mismos nombres. En la entrega, el botón principal en oscuro era ámbar con texto en tinta. Después pasó a crema (*O2*): así el ámbar queda para lo que dice el prospecto y lo destacado, igual que en el tema claro. Se descartaron *O1 · Los colores de hoy*, porque el ámbar decía dos cosas a la vez, y *O3 · Negro y más contraste*, que era un tema más para mantener. Hay 6 pantallas en oscuro en el [Hand-off](../ux-12-handoff/README.md).
 
 ## Claves de la tarea
 

@@ -51,6 +51,7 @@ Completé el sistema de Fármakon que empezó en UX-05, en vez de hacer uno nuev
 - **Ámbar A1, se mantiene:** se descartó A2 (un ámbar más oscuro, `#A86B0C`) y A3 (tinta). Las tres opciones salieron de una medición mía incompleta: tomé el relleno ámbar (1,86 a 1) sin el borde de tinta de 1,5 px que ya tenía el segmento (17,4 a 1). Con el borde, la forma cumple el 3 a 1 de WCAG 1.4.11, así que se quedó el ámbar, que es el que prefería Braian. Llegué a pasar la barra a tinta y al hacerlo vi el borde.
 - **Guía U2, por regla:** se descartó U1 (por componente, que obliga a saltar entre tarjetas para revisar una pantalla) y U3 (lista sin imágenes, que no muestra cómo se ve el error).
 - **Guía como sección y no como página:** el plan Starter de Figma no deja agregar páginas.
+- **Qué cambió después:** el botón principal del tema oscuro pasó de ámbar a crema (está en [UX-05](../ux-05-sistema-de-diseno/README.md)). El script se corrió de nuevo y los 36 pares siguen cumpliendo AA. La Ventana sumó la variante Aviso, que flota: hoy son 7.
 - **Un arreglo del Extra 4:** al armar las muestras apareció que 28 variantes del Botón no tenían el texto ni el ícono conectados a sus propiedades. Quedaron conectadas.
 - **Herramienta:** la consigna sugería DeepSeek; se usó Claude.
 

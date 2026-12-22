@@ -228,8 +228,8 @@
   "tema": "Oscuro",
   "uso": "Texto del botón principal",
   "texto": "#1a1a1a",
-  "fondo": "#f2b33d",
-  "ratio": 9.36,
+  "fondo": "#f2efe8",
+  "ratio": 15.16,
   "minimo": 4.5,
   "ok": true
  },
@@ -237,8 +237,8 @@
   "tema": "Oscuro",
   "uso": "Texto del botón presionado",
   "texto": "#1a1a1a",
-  "fondo": "#f6c565",
-  "ratio": 10.85,
+  "fondo": "#b9b2a6",
+  "ratio": 8.27,
   "minimo": 4.5,
   "ok": true
  },
@@ -317,9 +317,9 @@
  {
   "tema": "Oscuro",
   "uso": "Contorno del segmento actual de la barra de progreso (borde) sobre superficie",
-  "texto": "#f2b33d",
+  "texto": "#f2efe8",
   "fondo": "#1e1c19",
-  "ratio": 9.14,
+  "ratio": 14.8,
   "minimo": 3,
   "ok": true
  }

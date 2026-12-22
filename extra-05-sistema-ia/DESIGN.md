@@ -20,6 +20,8 @@ Que se pueda leer con el teléfono a distancia de lectura y con la mano que tiem
 
 **Ámbar como forma:** en el tema claro el ámbar solo da 1,86 a 1 sobre superficie, así que una forma ámbar que informa (como el segmento actual de la barra de progreso) siempre lleva borde de tinta de 1,5 px, que da 17,4 a 1. En el tema oscuro el ámbar da 9,14 a 1 por sí solo.
 
+**Ámbar solo para el prospecto:** en los dos temas el ámbar marca lo que dice el prospecto y lo destacado. El botón principal es tinta en claro y crema en oscuro, nunca ámbar.
+
 ## Cómo usarlo
 
 1. Usá solo tokens, nunca colores sueltos: `color/texto/principal`, `color/accion/principal`, `espacio/4`.
