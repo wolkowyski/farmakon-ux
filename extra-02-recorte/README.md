@@ -32,6 +32,7 @@ Todo está en la sección *Recorte · Extra 2* de la página *Research, IA & Flo
 
 - **Lo social y los recordatorios se van enteros, no a medias:** compartir aparecía en tres pantallas (I7, X12, R11) y los recordatorios en tres (I6, R10, I10). Sacar una función completa ahorra más trabajo que sacar botones sueltos, y es más fácil de devolver en la V2.
 - **El aviso de que manda el médico (R8) no se recorta:** es lo que hace que una app de prospectos no se tome como consejo médico.
+- **Qué pasó después con la V1.0:** la linterna (C3) está en la cámara, con su palabra. El tamaño de letra (I8) pasó del Inicio a Ajustes. "Anterior" (R7) quedó afuera, porque desde cualquier respuesta se vuelve al índice.
 
 ## Claves de la tarea
 

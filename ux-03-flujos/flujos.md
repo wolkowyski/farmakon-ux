@@ -56,7 +56,7 @@ flowchart LR
 1. **Paradoja del usuario activo:** el aviso es una pantalla de tres líneas con un solo botón.
 2. **Ley de Postel:** la persona ve una dosis real con su letra y su voz antes de seguir.
 3. **Efecto del gradiente de meta:** cada pantalla dice cuánto falta.
-4. **Ley de Tesler:** se pregunta una sola vez si cuida a alguien.
+4. **Ley de Tesler:** se pregunta una sola vez si cuida a alguien. Si no cuida a nadie, la ficha no pregunta para quién es.
 5. **Modelo mental:** antes del pedido del sistema se explica que la cámara solo lee el código de la caja.
 6. **Efecto pico-final:** el primer uso termina con la persona lista para escanear o, sin cámara, para buscar su remedio por el nombre.
 

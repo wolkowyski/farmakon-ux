@@ -21,11 +21,11 @@ Todo está en la sección [Casos límite · Extra 6](https://www.figma.com/desig
   1. **Estado vacío:** Mis remedios vacío con tres pasos para empezar. La acción sigue siendo escanear la caja de arriba, sin sumar un segundo botón negro.
   2. **Esqueleto de carga:** después de escanear, la ficha "¿Es este remedio?" ya muestra lo que se sabe: la pregunta, para quién es y Guardar apagado. Solo la tarjeta del remedio tiene bloques grises en el lugar del nombre y los datos, y una frase dice "Buscando el prospecto oficial de la caja."
   3. **Aviso de error:** si se corta la conexión al tocar Guardar, la persona sigue en la ficha. Arriba un aviso dice "No se pudo guardar" y qué hacer, y el botón pasa a "Probar de nuevo". No pierde lo que estaba revisando.
-  4. **Confirmación de éxito:** Guardar vuelve al Inicio con un aviso verde. El remedio nuevo tiene la etiqueta NUEVO y un halo ámbar que late dos veces y se apaga; tocándolo se abre lo esencial.
+  4. **Confirmación de éxito:** Guardar vuelve al Inicio con un aviso verde, en el lugar de "Ver los 3 remedios", que al tocarlo abre el remedio. El remedio nuevo tiene la etiqueta NUEVO y un halo ámbar que late dos veces y se apaga; tocándolo se abre lo esencial.
   5. **Prospecto no encontrado (404):** el código se leyó pero la app no tiene ese prospecto. Lleva el ícono de escanear con un signo de pregunta sobre ámbar suave, explica la causa sin culpar a nadie y ofrece buscar el remedio por su nombre.
   6. **Menú de más opciones:** una hoja con 4 acciones en filas de 56 px. "Quitar de Mis remedios" va última y en rojo.
 - **Los otros 4 casos:** nombre de remedio larguísimo, 30 remedios guardados (lista con buscador), pregunta hablada que no se entendió (la misma hoja "No te entendí" del prototipo, sobre la pantalla del remedio) y un QR que no es de un remedio.
-- **Un arreglo en el sistema:** la Fila de remedio no cortaba el texto, y un nombre largo se salía de la tarjeta. Ahora el nombre ocupa hasta 2 líneas y termina en puntos suspensivos, en las 6 variantes del componente.
+- **Un arreglo en el sistema:** la Fila de remedio no cortaba el texto, y un nombre largo se salía de la tarjeta. Ahora el nombre ocupa hasta 2 líneas y la dosis va abajo, con para quién es, y no se corta nunca: es lo que distingue dos cajas parecidas. En la entrega iba con el nombre y se perdía el final ("875 mg / 1…").
 
 ![Estados 1 a 4](img/estados-1-a-4.png)
 
@@ -44,7 +44,7 @@ Todo está en la sección [Casos límite · Extra 6](https://www.figma.com/desig
 - **404 P1, con una salida principal clara:** se descartó *P2* (volver a escanear como acción principal, que casi nunca sirve porque el código ya se leyó) y *P3* (sumaba el número del código y "Avisar que falta", más texto para la misma salida).
 - **La salida pasó a "Buscar por nombre":** en la entrega, el 404 y el QR que no es un remedio ofrecían sacarle una foto al prospecto. La pasada de control antes del capstone encontró que la foto se había sacado en UX-10 y que la salida vigente, desde UX-12, es buscar por nombre. Braian eligió *F1 · Buscar por nombre* sobre *F2 · Dejar la foto* y *F3 · Buscar por nombre y avisar que falta*. Si el nombre tampoco aparece, sigue la pantalla "No lo encontramos" (1.20).
 - **Ícono I3 para el 404:** Braian pidió un ícono sobre ámbar suave como el de escanear del Inicio. Se eligió el escaneo con un signo de pregunta sobre *I1 · Prospecto con pregunta* y *I2 · Lupa sin resultado*, porque une el error con lo que la persona acaba de hacer.
-- **El éxito se va solo y el error no:** la confirmación desaparece a los 8 segundos porque lo guardado sigue en Mis remedios. El error queda porque pide una acción.
+- **El éxito queda hasta salir del Inicio:** en la entrega desaparecía a los 8 segundos. Ahora el aviso abre el remedio y ocupa el lugar de un botón: si cambiara solo, alguien podría tocar otra cosa sin querer. El error también queda, porque pide una acción.
 - **Quitar no pide confirmación:** en la entrega abría la Ventana y además se podía deshacer durante 10 segundos. Contradecía a UX-03, que descartaba preguntar porque se contesta "sí" sin leer. Ahora se quita directo y en el Inicio queda un aviso con "Deshacer" hasta que la persona sale. El menú se abre desde adentro del remedio.
 
 ![Variantes del flujo de guardado](img/variantes-flujo.png)
