@@ -53,7 +53,7 @@ Antes de programar hay que escanear 10 cajas reales y anotar a dónde lleva cada
 | Extra | Matriz de variantes | [extra-04-matriz](extra-04-matriz/) | Entregada |
 | Extra | Sprint de sistema de diseño con IA | [extra-05-sistema-ia](extra-05-sistema-ia/) | Entregada |
 | Extra | Casos límite | [extra-06-casos-limite](extra-06-casos-limite/) | Entregada |
-| Capstone | Resumen del proyecto completo | | Pendiente |
+| Capstone | Resumen del proyecto completo | | Entregada el 22 de diciembre de 2026, esperando aprobación |
 
 ## Autor
 

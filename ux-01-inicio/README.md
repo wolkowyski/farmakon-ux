@@ -34,6 +34,8 @@ Armar el archivo de Figma del proyecto con tres páginas (investigación y flujo
 | Gemini | Segunda opinión | Recibe el mismo prospecto y la misma pregunta que Claude. Si no coinciden en un dato de dosis o de advertencia, ese dato se revisa a mano. |
 | Plan B | Si algo falla | Sin créditos de Figma se sigue a mano; un texto de IA que no cita su párrafo no se usa. |
 
+Gemini quedó en el plan como segunda opinión, pero al final no se usó.
+
 ## Decisiones
 
 - **Portada:** se probaron ocho. La elegida parte la pantalla entre remedio y veneno. Se descartó la portada A, que parecía la tapa de un diario; el blíster con un lugar vacío y el código escaneado quedaron guardados como ideas para los recordatorios y la pantalla de escaneo.
