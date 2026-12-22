@@ -18,5 +18,6 @@ Pautas de Amershi y otros, "Guidelines for Human-AI Interaction" (CHI 2019), tal
 
 ## Qué cambió después
 
-- **G16:** el aviso del primer uso dice que los remedios quedan guardados solo en el teléfono. Falta la parte de la voz, que va en el permiso de micrófono.
+- **G2:** el aviso completo tiene una parte, "Puede equivocarse", que manda a comparar con el prospecto.
+- **G16:** el aviso del primer uso dice que los remedios quedan guardados solo en el teléfono, y el permiso de micrófono dice que la voz se pasa a texto y no se guarda.
 - **G18:** el índice muestra la fecha del prospecto y, si cambió, qué pregunta hay que volver a leer.

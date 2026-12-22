@@ -19,11 +19,15 @@ Todo está en la sección *Hand-off · UX-12* de la página Hand-off del [archiv
 - **Pantalla nueva para cajas sin código:** "¿La caja no tiene código?" en la cámara llevaba a ninguna parte desde UX-10. Ahora abre *Buscar por nombre* (1.18), con micrófono dentro del campo para dictar, después *Elegir la dosis* (1.19) y un estado de error si el nombre no aparece (1.20). El campo sumó la propiedad "Con micrófono" en el sistema de diseño.
 - **[Revisión final del prototipo](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=77-14276):** 34 pantallas y hojas, 118 conexiones, 5 flujos con nombre, ninguna pantalla sin salida y ningún link roto.
 
-![Estados sumados en la pasada de control](img/estados-nuevos.png)
+![Estados sumados en la pasada de control y en la auditoría](img/estados-nuevos.png)
 
 - **Al día con la pasada de control:** el índice de componentes tenía los números de UX-12 y ahora cuenta las variantes de las extras (Botón 40, Campo 36, Tarjeta 12, Ventana 6, Barra superior 9 y Fila de remedio 8, con el estado Nuevo). El encabezado del Inicio pasó a ser una instancia de la Barra superior en todas las pantallas, como el resto.
 - **Notas corregidas:** nueve notas describían comportamientos que habían cambiado después: el guardado al salir del índice, los segundos de espera de la cámara, el permiso de cámara negado, el micrófono del campo, el movimiento reducido y el foco, entre otras. Ahora dicen lo que hace el diseño vigente, y los usos de cada componente se volvieron a contar.
-- **Estados sumados después:** el aviso de que la persona ya tiene un remedio con el mismo principio activo, que aparece al guardar, y el índice cuando el prospecto cambió.
+- **Estados sumados después:** el aviso de que la persona ya tiene un remedio con el mismo principio activo, que aparece al guardar, y el índice cuando el prospecto cambió. También el permiso de micrófono, el micrófono apagado y el remedio que todavía no está explicado, que muestra solo el prospecto original.
+- **[Letra muy grande](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=149-8426):** Inicio, ficha, índice y respuesta con la letra al 200 %. En el Inicio, el bloque de escanear pasa a una fila y queda un solo botón para preguntar: así se ven los remedios guardados sin deslizar.
+
+![Cuatro pantallas con la letra al 200 %](img/letra-muy-grande.png)
+
 
 ![Recursos exportados](img/recursos.png)
 

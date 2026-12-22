@@ -8,15 +8,15 @@ Conectar las pantallas de alta fidelidad en un prototipo de Figma que se pueda r
 
 ## Qué hice
 
-![Las pantallas del prototipo con sus conexiones y los tres puntos de inicio](img/conexiones.png)
+![Las pantallas y las hojas del prototipo, ordenadas por flujo](img/conexiones.png)
 
 El prototipo está en la sección *Prototype · UX-08*, página 2 del [archivo de Figma](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=1-190). Se prueba desde el [link del prototipo](https://www.figma.com/proto/OXyT5jvDEa2y368cwPCgvy/?page-id=1%3A2&node-id=59-5922&starting-point-node-id=59%3A5922&scaling=scale-down&show-proto-sidebar=1), que abre con el panel de flujos a la izquierda.
 
 - **3 recorridos con el nombre de los flujos de UX-03:**
   - *Flujo 1 · Escanear la caja y entender la dosis:* Inicio, cámara, la ficha "¿Es este remedio?" (primero cargando y después para revisar y elegir para quién), Guardar, el Inicio con el remedio nuevo marcado, índice con "¿Puedo tomarlo?" y las 5 preguntas, respuesta, siguiente pregunta, párrafo citado y preguntar hablando. "Solo ver, sin guardar" va directo al índice.
   - *Flujo 2 · Primer uso:* bienvenida, aviso, letra y voz, para quién es y permiso de cámara, hasta el Inicio.
-  - *Flujo 3 · Cuando algo sale mal:* sin conexión se abre el remedio guardado. Desde el párrafo citado, "Algo no está bien" cambia la respuesta por el texto del prospecto. Hablar dos veces seguidas lleva a "No te entendí".
-- **44 marcos:** 35 pantallas y 9 hojas, con los flujos 4 y 5 que se sumaron en UX-12 (la caja sin código y el nombre que no aparece), el párrafo citado de los efectos (1.21) "¿Puedo tomarlo?" con su párrafo (1.22 y 1.23), "Tomé de más" con el suyo (1.24 y 1.25), la hoja que se ve mientras lee en voz alta y las de elegir el remedio. Son 181 conexiones y ninguna pantalla queda sin salida.
+  - *Flujo 3 · Cuando algo sale mal:* sin conexión se abre el remedio guardado. Desde el párrafo citado, "Avisar que se leyó mal" cambia la respuesta por el texto del prospecto. Hablar dos veces seguidas lleva a "No te entendí".
+- **53 marcos:** 43 pantallas y 10 hojas, con los flujos 4 y 5 que se sumaron en UX-12 (la caja sin código y el nombre que no aparece), el párrafo citado de los efectos (1.21), "¿Puedo tomarlo?" con su párrafo (1.22 y 1.23), "Tomé de más" con el suyo (1.24 y 1.25), la hoja que se ve mientras lee en voz alta las de elegir el remedio y las pantallas que faltaban (están abajo). Son 221 conexiones y ninguna pantalla queda sin salida.
 - **Al día con la pasada de control:** el guardado era una hoja que se abría al volver del índice. Ahora sigue el flujo de la Extra 6, y el Inicio recién guardado pasa al estado sin halo con Smart Animate, así el remedio late una vez.
 - **Respuestas corregidas contra el prospecto:** al comparar cada respuesta con el texto de ANMAT aparecieron advertencias que se habían perdido al acortarlas. La dosis ahora avisa a los mayores de 65 y dice el máximo en comprimidos; "¿Con qué no lo mezclo?" nombra los anticoagulantes; "¿Qué efectos vigilar?", las señales de alergia, y "¿Cuándo consulto al médico?", las cuatro señales de guardia y los 2 o 3 días. Las citas muestran las oraciones completas y se deslizan.
 - **"¿Puedo tomarlo?" (1.22):** el prospecto tiene una sección de personas que no pueden recibir este remedio y la app no la mostraba. Ahora es la primera fila del índice, arriba de la dosis, y responde con una lista para revisar de a un punto. No cuenta en el "1 de 5". Se eligió la lista sobre una sola frase, que dejaba afuera la coagulación y el embarazo, y sobre dos tarjetas, que escondían parte abajo.
@@ -30,10 +30,15 @@ El prototipo está en la sección *Prototype · UX-08*, página 2 del [archivo d
 - **Sobre qué remedio se pregunta:** desde el Inicio, la app daba por hecho que era Ibupirac. Ahora "¿Preguntaste esto?" muestra el remedio y se puede cambiar, y al escribir hay un "Cambiar de remedio". Se descartó elegirlo siempre primero, porque suma un paso.
 - **La fecha del prospecto:** va debajo del nombre, en el índice. Si el prospecto cambia, la pregunta afectada lo avisa.
 - **Los datos:** el aviso del primer uso dice que los remedios quedan guardados solo en el teléfono. Es una condición para programar la app, no solo un texto.
+- **Pantallas que faltaban:** varios botones prometían pantallas que nadie había dibujado.
+  - *Prospecto completo* (1.26): el texto de la ANMAT entero, con una lista arriba para saltar a cada sección. Las secciones van en otro orden que en el papel, con lo más importante primero. Se abre cuando el prospecto no responde una pregunta.
+  - *Aviso completo* (2.6): qué hace la app y qué no, que puede equivocarse y qué pasa con los datos y con la voz.
+  - *Ajustes* (4.1): letra, voz, las personas que cuidás y borrar todos los datos. Borrar es lo único que pide confirmación, porque no se puede deshacer.
+  - *Agregar una persona* (4.2) y, en el primer uso, "Para otra persona" con cómo le decís (2.4b y 2.4c). Antes "Mamá" aparecía sin que nadie la cargara.
 
 ![La ficha del remedio y el Inicio con el remedio recién guardado](img/guardado.png)
 
-- **Interacciones avanzadas:** las hojas de voz y "Algo no está bien" se abren como ventanas superpuestas sobre la pantalla, y se cierran tocando afuera o con Cancelar. El paso de "Te escucho…" a "¿Preguntaste esto?" usa Smart Animate, y la cámara y la carga avanzan solas a los 2 segundos.
+- **Interacciones avanzadas:** las hojas de voz y "¿Qué se leyó mal?" se abren como ventanas superpuestas sobre la pantalla, y se cierran tocando afuera o con Cancelar. El paso de "Te escucho…" a "¿Preguntaste esto?" usa Smart Animate, y la cámara y la carga avanzan solas a los 2 segundos.
 - **Prueba:** recorrí los tres flujos en el modo presentación, con el dispositivo configurado como iPhone 14 (390 × 844, el tamaño de las pantallas). Faltaba la vuelta atrás en "Abriendo el prospecto" y se agregó. En la revisión, la barra de progreso no dejaba ver en cuál de las 5 preguntas se estaba: ahora la actual es más larga y va en ámbar con borde de tinta, y el componente suma los pasos 2 y 4. El archivo está compartido como "cualquier persona con el link puede ver".
 
 ## Decisiones
