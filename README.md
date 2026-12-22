@@ -17,7 +17,7 @@ La app funcional se va a construir después, en un repositorio aparte.
 - **Archivo de Figma:** [Fármakon · Diseño UX (FlyRank)](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy)
 - **Caso de estudio:** [farmakon-case-study.vercel.app](https://farmakon-case-study.vercel.app), en inglés.
 
-Antes del capstone hice una pasada de control de todo el archivo y de este repo, y después una auditoría que comparó cada respuesta con el prospecto. Las pantallas, el prototipo y el Hand-off quedaron al día con las últimas decisiones, y cada carpeta afectada lo dice en su README.
+Antes del capstone hice una pasada de control de todo el archivo y de este repo, después una auditoría que comparó cada respuesta con el prospecto y, al final, una revisión del prototipo entero. Las pantallas, el prototipo y el Hand-off quedaron al día con las últimas decisiones, y cada carpeta afectada lo dice en su README.
 
 ### De dónde salen las respuestas
 

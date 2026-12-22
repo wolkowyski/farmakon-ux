@@ -14,9 +14,9 @@ El prototipo está en la sección *Prototype · UX-08*, página 2 del [archivo d
 
 - **3 recorridos con el nombre de los flujos de UX-03:**
   - *Flujo 1 · Escanear la caja y entender la dosis:* Inicio, cámara, la ficha "¿Es este remedio?" (primero cargando y después para revisar y elegir para quién es), Guardar, el Inicio con el remedio nuevo marcado, índice con "¿Puedo tomarlo?" y las 5 preguntas, respuesta, siguiente pregunta, párrafo citado y preguntar hablando. "No es este" ofrece volver a escanear o buscar por nombre, y "Solo ver, sin guardar" va directo al índice.
-  - *Flujo 2 · Primer uso:* bienvenida, aviso, letra y voz, para quién es y permiso de cámara, hasta el Inicio.
-  - *Flujo 3 · Cuando algo sale mal:* sin conexión se abre el remedio guardado, con escanear y preguntar apagados. Desde el párrafo citado, "Avisar que se leyó mal" cambia la respuesta por el texto del prospecto. Hablar dos veces seguidas lleva a "No te entendí".
-- **63 marcos:** 49 pantallas y 14 hojas, con los flujos 4 y 5 que se sumaron en UX-12 (la caja sin código y el nombre que no aparece), el párrafo citado de los efectos (1.21), "¿Puedo tomarlo?" con su párrafo (1.22 y 1.23), "Tomé de más" con el suyo (1.24 y 1.25), la hoja que se ve mientras lee en voz alta, las de elegir el remedio y las pantallas que faltaban (están abajo). Son 284 conexiones y ninguna pantalla queda sin salida.
+  - *Flujo 2 · Primer uso:* bienvenida, aviso, letra y voz, para quién es y permiso de cámara, hasta el Inicio sin remedios (1.1a), con los tres pasos para empezar.
+  - *Flujo 3 · Cuando algo sale mal:* sin conexión se abre el remedio guardado, con escanear y preguntar apagados en todas las pantallas. Desde el párrafo citado, "Avisar que se leyó mal" cambia la respuesta por su párrafo del prospecto. Hablar dos veces seguidas lleva a "No te entendí".
+- **71 marcos:** 54 pantallas y 17 hojas, con los flujos 4 y 5 que se sumaron en UX-12 (la caja sin código y el nombre que no aparece), el párrafo citado de los efectos (1.21), "¿Puedo tomarlo?" con su párrafo (1.22 y 1.23), "Tomé de más" con el suyo (1.24 y 1.25), la hoja que se ve mientras lee en voz alta, las de elegir el remedio, las pantallas que faltaban y las de la revisión final (están abajo). Son 341 conexiones y ninguna pantalla queda sin salida.
 - **Al día con la pasada de control:** el guardado era una hoja que se abría al volver del índice. Ahora sigue el flujo de la Extra 6, y el Inicio recién guardado pasa al estado sin halo con Smart Animate, así el remedio late una vez. En la app late dos: es un límite del prototipo.
 - **Respuestas corregidas contra el prospecto:** al comparar cada respuesta con el texto de ANMAT aparecieron advertencias que se habían perdido al acortarlas. La dosis ahora avisa a los mayores de 65 y dice el máximo en comprimidos; "¿Con qué no lo mezclo?" nombra los anticoagulantes; "¿Qué efectos vigilar?", las señales de alergia, y "¿Cuándo consulto al médico?", las cuatro señales de guardia y los 2 o 3 días. Las citas muestran las oraciones completas y se deslizan.
 - **"¿Puedo tomarlo?" (1.22):** el prospecto tiene una sección de personas que no pueden recibir este remedio y la app no la mostraba. Ahora es la primera fila del índice, arriba de la dosis, y responde con una lista para revisar de a un punto. No cuenta en el "1 de 5". Se eligió la lista sobre una sola frase, que dejaba afuera la coagulación y el embarazo, y sobre dos tarjetas, que escondían parte abajo.
@@ -46,6 +46,15 @@ El prototipo está en la sección *Prototype · UX-08*, página 2 del [archivo d
 - **Dictar el nombre:** lo que se oyó vuelve al campo para revisarlo (1.18b). Si el nombre no aparece, la app ofrece los parecidos (1.20).
 - **Sin conexión (3.1 y 3.2):** siguen a la vista los remedios de las dos personas. Escanear y preguntar se apagan y dicen que hace falta internet, y "Reintentar" prueba de nuevo. Se descartó guardar la pregunta para responderla después: una duda de salud no espera.
 - **Linterna (1.2):** un botón con la palabra, debajo del recuadro.
+- **El prototipo recuerda lo que se elige (revisión final):** cada pantalla era una foto fija y, según el camino, se contradecían. Ahora los datos salen de variables de Figma, en la colección *Estado del prototipo*.
+  - El remedio queda guardado para quien se eligió, y lo dicen el Inicio, la lista, el menú y Ajustes. Antes quedaba siempre "Para mí".
+  - Con "Solo ver, sin guardar" no aparece en Mis remedios, y su menú ofrece guardarlo en vez de quitarlo.
+  - Sin internet, la barra para preguntar también se apaga en las respuestas, y "Inicio" vuelve al Inicio sin conexión.
+  - En el primer uso, si la persona no cuida a nadie, la ficha no pregunta para quién es.
+  - "Avisar que se leyó mal" muestra el párrafo de esa respuesta. Antes mostraba siempre el de la dosis.
+  - Al preguntar desde el Inicio, el botón de volver dice "Inicio" y vuelve ahí. Si el remedio todavía no está guardado, la pregunta lo nombra.
+- **Pantallas nuevas de la revisión final:** el Inicio de la primera vez (1.1a), la lista completa que abre "Ver los 3 remedios" (1.27), los remedios de una persona desde Ajustes (4.3), quitar sin conexión (3.1b) y el campo de búsqueda vacío, con Buscar apagado (1.18).
+- **Un solo prospecto cargado:** los otros remedios abren una hoja que lo aclara. Es una nota del prototipo, no una pantalla de la app.
 
 ![La ficha sin nadie elegido, ya elegida y el Inicio con el remedio recién guardado](img/guardado.png)
 

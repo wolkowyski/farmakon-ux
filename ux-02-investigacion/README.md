@@ -12,7 +12,7 @@ Juntar entre 8 y 10 fuentes de investigación de escritorio: al menos 3 producto
 
 - **8 fuentes:** 5 estudios y normas (A1 a A5) y 3 productos (AEMPS CIMA, Medisafe y Be My Eyes). Detalle en [`fuentes/articulos.md`](fuentes/articulos.md) y [`fuentes/competidores.md`](fuentes/competidores.md).
 - **30 reseñas reales** de Google Play, textuales, con autor, estrellas y fecha: [`fuentes/`](fuentes/).
-- **Síntesis con IA:** el [prompt](sintesis/prompt.md), la [respuesta de Claude sin editar](sintesis/respuesta-claude.md) y la [verificación](sintesis/verificacion.md).
+- **Síntesis con IA:** el [prompt](sintesis/prompt.md), las [notas crudas](notas-crudas.md) que leyó, la [respuesta de Claude sin editar](sintesis/respuesta-claude.md) y la [verificación](sintesis/verificacion.md).
 - **Resumen de una página:** [`resumen.md`](resumen.md).
 - **Figma:** sección *Research · UX-02*, página 1 del [archivo](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=1-180).
 

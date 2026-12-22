@@ -13,7 +13,7 @@ rows=[]
 for tema,t in (('Claro',claro),('Oscuro',oscuro)):
     for a,b,m,u in pares:
         r=cr(t[a],t[b]); rows.append(dict(tema=tema,uso=u,texto=t[a],fondo=t[b],ratio=round(r,2),minimo=m,ok=r>=m))
-json.dump(rows,open('contraste-resultados.json','w'),ensure_ascii=False,indent=1)
+json.dump(rows,open('contraste-resultados.json','w',encoding='utf8'),ensure_ascii=False,indent=1)
 # Solo informativo: el relleno ambar del segmento, sin su borde
 print('Relleno ambar del segmento sobre superficie clara (sin borde):',round(cr(claro['acento'],claro['superficie']),2))
 for r in rows: print(r['tema'],r['uso'],r['ratio'],'OK' if r['ok'] else 'FALLA')

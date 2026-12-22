@@ -10,6 +10,8 @@ Revisar todas las pantallas clave: el contraste de cada texto y cada elemento qu
 
 ![Tabla de auditoría](img/auditoria.png)
 
+La misma tabla, en texto: [auditoria.md](auditoria.md).
+
 Todo está en la sección *Accesibilidad · UX-10* de la página Hand-off del [archivo de Figma](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=67-5692). Los cambios ya están en el [prototipo](https://www.figma.com/proto/OXyT5jvDEa2y368cwPCgvy/?page-id=1%3A2&node-id=59-5922&starting-point-node-id=59%3A5922&scaling=scale-down&show-proto-sidebar=1).
 
 - **Contraste:** revisé 889 textos en 92 pantallas (el más bajo da 5,05 a 1) y 31 pares de tokens en cada tema. Fallaban el texto deshabilitado en los dos temas y, en el oscuro, el texto claro sobre el ámbar fuerte.
@@ -58,4 +60,4 @@ Todo está en la sección *Accesibilidad · UX-10* de la página Hand-off del [a
 ## Entrega
 
 - Entregada en FlyRank el 21 de diciembre de 2026, con el link de la auditoría en Figma, el del prototipo y el de esta carpeta.
-- Queda anotado para más adelante: en la cámara, "¿La caja no tiene código?" todavía no lleva a ninguna pantalla.
+- Quedó anotado que "¿La caja no tiene código?", en la cámara, no llevaba a ninguna pantalla. Se resolvió en UX-12: abre *Buscar por nombre*.
