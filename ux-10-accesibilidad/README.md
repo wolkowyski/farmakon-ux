@@ -35,6 +35,17 @@ Todo está en la sección *Accesibilidad · UX-10* de la página Hand-off del [a
 - **Cita (A):** se eligió A1, chip con borde y flecha. Se descartaron A2, enlace subrayado (texto chico y menos tocable), y A3, botón con borde (pesaba más que la respuesta).
 - **Hablar desde el Inicio (B):** se eligió B2, la misma barra que el resto de la app. Se descartaron B1, micrófono arriba (competía con escanear), y B3, botón debajo de escanear (era el que más le gustaba a Braian, pero B2 se parece a las otras pantallas).
 - **Foto del prospecto (C):** se eligió C2. Se descartaron C1, dejarla como estaba (competía con escanear y la foto de un papel grande con letra chica sirve poco), y C3, cambiarla por buscar por nombre.
+
+![Variantes de la cita](img/variantes-a.png)
+
+![Variantes para hablar desde el Inicio](img/variantes-b.png)
+
+![Segunda ronda: dónde va el micrófono](img/ronda2-b2-b3.png)
+
+![Segunda ronda: la foto del prospecto](img/ronda2-foto.png)
+
+*Estas imágenes son anteriores al cambio de prospecto: muestran las opciones que se compararon, no la dosis vigente.*
+
 - **Arreglar en el token y no en la pantalla:** un token nuevo para el texto sobre ámbar en vez de cambiar colores a mano. Así el tema oscuro queda bien en todos lados.
 - **Movimiento:** queda una nota para desarrollo. Con "reducir movimiento" activado, todas las transiciones pasan a disolver.
 

@@ -10,9 +10,10 @@ Armar el archivo de Figma del proyecto con tres páginas (investigación y flujo
 
 ![Portada de Fármakon: el nombre partido entre remedio y veneno](img/portada.png)
 
-- **Archivo de Figma:** [Fármakon · Diseño UX (FlyRank)](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy), con las tres páginas y una sección por tarea, así el archivo crece ordenado.
+- **Archivo de Figma:** [Fármakon · Diseño UX (FlyRank)](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=1-132), con las tres páginas y una sección por tarea, así el archivo crece ordenado.
 - **Portada:** el nombre partido entre una mitad clara y una oscura, "remedio" de un lado y "veneno" del otro. Es lo que significa *φάρμακον* en griego y es la idea del producto: el mismo remedio ayuda o daña según la dosis.
 - **Pitch y herramientas:** en la ficha del proyecto.
+- **Al día con lo que vino después:** en la entrega, el plan B para una caja sin código era sacarle una foto al prospecto. Se sacó en UX-10 y desde UX-12 se busca el remedio por su nombre.
 
 ![Ficha del proyecto con el pitch en cinco frases](img/ficha.png)
 
@@ -20,7 +21,7 @@ Armar el archivo de Figma del proyecto con tres páginas (investigación y flujo
 
 1. **Usuario:** Fármakon es para adultos mayores de Argentina que toman varios remedios por día y para los familiares que los cuidan.
 2. **Problema:** El prospecto viene en letra chica y lenguaje técnico, así que cuesta leerlo entero y las advertencias que importan quedan perdidas entre párrafos.
-3. **Plataforma:** Es una app de celular: escaneás el código de la caja, que por la Disposición ANMAT 2891/2026 abre el prospecto oficial, y la app lo explica marcando el párrafo de donde sale cada dato (si la caja no tiene código, le sacás una foto al papel).
+3. **Plataforma:** Es una app de celular: escaneás el código de la caja, que por la Disposición ANMAT 2891/2026 abre el prospecto oficial, y la app lo explica marcando el párrafo de donde sale cada dato (si la caja no tiene código, buscás el remedio por su nombre).
 4. **Criterio de éxito:** Funciona si en la prueba con usuarios al menos 4 de cada 5 personas responden bien tres preguntas sobre su remedio (cuánto tomar, qué evitar y cuándo consultar) en menos de 2 minutos.
 5. **Por qué yo:** Estudio Ingeniería en Sistemas en la UTN FRRe, me interesa la tecnología aplicada a la salud y en mi beca en los laboratorios de la facultad explicar lo técnico en palabras simples es parte de todos los días.
 
@@ -41,7 +42,7 @@ Armar el archivo de Figma del proyecto con tres páginas (investigación y flujo
 
 ## Claves de la tarea
 
-- La Disposición ANMAT 2891/2026 cambió la entrada principal: escanear el código de la caja pasó a ser el camino principal y la foto del papel, el plan B.
+- La Disposición ANMAT 2891/2026 cambió la entrada principal: escanear el código de la caja pasó a ser el camino principal.
 - Como el plan gratis de Figma permite solo tres páginas, cada tarea vive como una sección dentro de esas páginas.
 - Las variantes descartadas no se borran: quedan en una sección de exploración para el caso de estudio.
 

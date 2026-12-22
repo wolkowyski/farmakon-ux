@@ -15,7 +15,7 @@ Que se pueda leer con el teléfono a distancia de lectura y con la mano que tiem
 | Texto deshabilitado también en 4,5 a 1 | WCAG lo exime, pero quien lo lee tiene baja visión |
 | Toques de 48 px o más (`toque/minimo`) | Menos errores al tocar |
 | Foco con doble anillo de 3 y 6 px | Se ve sobre cualquier fondo |
-| Grilla de 4 columnas, márgenes 24, medianil 16 | Coincide con las 189 pantallas ya hechas |
+| Grilla de 4 columnas, márgenes 24, medianil 16 | Coincide con el margen de 24 que ya usaban 102 de las 189 pantallas; ninguna usaba 16 |
 | Ventana con Enviando y Error | Nadie toca dos veces ni queda sin saber qué pasó |
 
 **Ámbar como forma:** en el tema claro el ámbar solo da 1,86 a 1 sobre superficie, así que una forma ámbar que informa (como el segmento actual de la barra de progreso) siempre lleva borde de tinta de 1,5 px, que da 17,4 a 1. En el tema oscuro el ámbar da 9,14 a 1 por sí solo.

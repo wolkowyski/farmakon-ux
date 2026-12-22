@@ -10,7 +10,7 @@ A partir de la investigación, definir 1 o 2 usuarios principales con una frase 
 
 ![Usuarios y trabajos a resolver](img/usuarios.png)
 
-Todo está en la sección *IA & Flows · UX-03*, página 1 del [archivo de Figma](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy).
+Todo está en la sección *IA & Flows · UX-03*, página 1 del [archivo de Figma](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=1-182).
 
 - **Usuarios y trabajos:** la persona mayor que toma varios remedios y quien la cuida, cada una con su frase y los hallazgos de los que sale. Detalle en [`usuarios.md`](usuarios.md).
 - **Inventario y mapa:** 26 pantallas en 6 grupos, con el porqué de cada grupo y desde dónde se llega a cada una. Detalle en [`mapa.md`](mapa.md).
@@ -24,7 +24,7 @@ Todo está en la sección *IA & Flows · UX-03*, página 1 del [archivo de Figma
 
 - **Cómo se organiza la app:** se compararon tres formas. Ganó "escanear primero", con un botón grande y los remedios guardados en la misma pantalla. Se descartaron las tres pestañas (con letra grande la barra ocupa lugar fijo y compite con escanear) y "por persona" (suma un paso a la mayoría, que se cuida a sí misma).
 - **Los errores no son una sección:** aparecen donde ocurre el problema y siempre ofrecen una salida: buscar por nombre, abrir lo guardado, reintentar o ir al párrafo original.
-- **Deshacer en vez de confirmar:** quitar un remedio se puede deshacer durante 10 segundos, porque una pregunta de confirmación se contesta "sí" sin leer.
+- **Deshacer en vez de confirmar:** quitar un remedio no pregunta antes, porque una confirmación se contesta "sí" sin leer. En el Inicio queda un aviso con "Deshacer" hasta que la persona sale. Al principio duraba 10 segundos, que es poco para quien lee despacio.
 
 ## Claves de la tarea
 

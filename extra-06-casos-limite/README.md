@@ -45,7 +45,7 @@ Todo está en la sección [Casos límite · Extra 6](https://www.figma.com/desig
 - **La salida pasó a "Buscar por nombre":** en la entrega, el 404 y el QR que no es un remedio ofrecían sacarle una foto al prospecto. La pasada de control antes del capstone encontró que la foto se había sacado en UX-10 y que la salida vigente, desde UX-12, es buscar por nombre. Braian eligió *F1 · Buscar por nombre* sobre *F2 · Dejar la foto* y *F3 · Buscar por nombre y avisar que falta*. Si el nombre tampoco aparece, sigue la pantalla "No lo encontramos" (1.20).
 - **Ícono I3 para el 404:** Braian pidió un ícono sobre ámbar suave como el de escanear del Inicio. Se eligió el escaneo con un signo de pregunta sobre *I1 · Prospecto con pregunta* y *I2 · Lupa sin resultado*, porque une el error con lo que la persona acaba de hacer.
 - **El éxito se va solo y el error no:** la confirmación desaparece a los 8 segundos porque lo guardado sigue en Mis remedios. El error queda porque pide una acción.
-- **Quitar pide confirmación:** desde el menú, Quitar abre la Ventana de confirmación del sistema y se puede deshacer durante 10 segundos.
+- **Quitar no pide confirmación:** en la entrega abría la Ventana y además se podía deshacer durante 10 segundos. Contradecía a UX-03, que descartaba preguntar porque se contesta "sí" sin leer. Ahora se quita directo y en el Inicio queda un aviso con "Deshacer" hasta que la persona sale. El menú se abre desde adentro del remedio.
 
 ![Variantes del flujo de guardado](img/variantes-flujo.png)
 

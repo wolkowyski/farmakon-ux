@@ -1,6 +1,6 @@
 # Tokens de Fármakon
 
-Copiados de las variables del archivo de Figma (colecciones *Primitivos*, *Tema claro*, *Tema oscuro*, *Espacio y forma* y *Tipografía*).
+Copiados de las variables del archivo de Figma (colecciones *Primitivos*, *Tema claro*, *Tema oscuro*, *Espacio y forma* y *Tipografía*) el 21 de diciembre de 2026. Son 24 colores, 20 medidas y 6 tamaños de texto.
 
 ## Color
 
@@ -12,8 +12,9 @@ Copiados de las variables del archivo de Figma (colecciones *Primitivos*, *Tema 
 | `color/texto/principal` | tinta/900 `#1A1A1A` | carbon/50 `#F2EFE8` |
 | `color/texto/secundario` | piedra/600 `#57534C` | carbon/300 `#B9B2A6` |
 | `color/texto/sobre-accion` | blanco `#FFFFFF` | tinta/900 `#1A1A1A` |
-| `color/texto/deshabilitado` | piedra/550 `#6A655D` | carbon/450 `#8F887C` |
+| `color/texto/deshabilitado` | piedra/650 `#5F5A53` | carbon/400 `#A19A8E` |
 | `color/texto/sobre-acento-suave` | tinta/900 `#1A1A1A` | ambar/200 `#F7E3B5` |
+| `color/texto/sobre-acento` | tinta/900 `#1A1A1A` | carbon/950 `#141311` |
 | `color/accion/principal` | tinta/900 `#1A1A1A` | ambar/400 `#F2B33D` |
 | `color/accion/presionada` | tinta/700 `#3A3630` | ambar/300 `#F6C565` |
 | `color/accion/deshabilitada` | crema/200 `#E2DDD3` | carbon/800 `#33302A` |
@@ -26,6 +27,9 @@ Copiados de las variables del archivo de Figma (colecciones *Primitivos*, *Tema 
 | `color/estado/error-suave` | rojo/50 `#FBE4E1` | rojo/950 `#3A1B18` |
 | `color/estado/exito` | exito/700 `#1E7A46` | exito/300 `#7FD3A1` |
 | `color/estado/exito-suave` | exito/50 `#E3F1E6` | exito/950 `#173226` |
+| `color/camara/fondo` | tinta/900 `#1A1A1A` | tinta/900 `#1A1A1A` |
+| `color/camara/texto` | blanco `#FFFFFF` | blanco `#FFFFFF` |
+| `color/velo` | tinta/900 `#1A1A1A` | tinta/900 `#1A1A1A` |
 
 ## Espacio y forma
 
@@ -46,7 +50,11 @@ Copiados de las variables del archivo de Figma (colecciones *Primitivos*, *Tema 
 | `radio/pildora` | 999 |
 | `toque/minimo` | 48 |
 | `borde/grosor` | 2 |
+| `borde/grosor-fuerte` | 3 |
 | `foco/grosor` | 3 |
+| `grilla/columnas` | 4 |
+| `grilla/margen` | 24 |
+| `grilla/medianil` | 16 |
 
 ## Texto
 

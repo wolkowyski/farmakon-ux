@@ -14,7 +14,7 @@ Juntar entre 8 y 10 fuentes de investigación de escritorio: al menos 3 producto
 - **30 reseñas reales** de Google Play, textuales, con autor, estrellas y fecha: [`fuentes/`](fuentes/).
 - **Síntesis con IA:** el [prompt](sintesis/prompt.md), la [respuesta de Claude sin editar](sintesis/respuesta-claude.md) y la [verificación](sintesis/verificacion.md).
 - **Resumen de una página:** [`resumen.md`](resumen.md).
-- **Figma:** sección *Research · UX-02*, página 1 del [archivo](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy).
+- **Figma:** sección *Research · UX-02*, página 1 del [archivo](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=1-180).
 
 ### Los 5 hallazgos
 

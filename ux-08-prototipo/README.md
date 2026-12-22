@@ -16,8 +16,8 @@ El prototipo está en la sección *Prototype · UX-08*, página 2 del [archivo d
   - *Flujo 1 · Escanear la caja y entender la dosis:* Inicio, cámara, la ficha "¿Es este remedio?" (primero cargando y después para revisar y elegir para quién), Guardar, el Inicio con el remedio nuevo marcado, índice con "¿Puedo tomarlo?" y las 5 preguntas, respuesta, siguiente pregunta, párrafo citado y preguntar hablando. "Solo ver, sin guardar" va directo al índice.
   - *Flujo 2 · Primer uso:* bienvenida, aviso, letra y voz, para quién es y permiso de cámara, hasta el Inicio.
   - *Flujo 3 · Cuando algo sale mal:* sin conexión se abre el remedio guardado. Desde el párrafo citado, "Avisar que se leyó mal" cambia la respuesta por el texto del prospecto. Hablar dos veces seguidas lleva a "No te entendí".
-- **53 marcos:** 43 pantallas y 10 hojas, con los flujos 4 y 5 que se sumaron en UX-12 (la caja sin código y el nombre que no aparece), el párrafo citado de los efectos (1.21), "¿Puedo tomarlo?" con su párrafo (1.22 y 1.23), "Tomé de más" con el suyo (1.24 y 1.25), la hoja que se ve mientras lee en voz alta las de elegir el remedio y las pantallas que faltaban (están abajo). Son 221 conexiones y ninguna pantalla queda sin salida.
-- **Al día con la pasada de control:** el guardado era una hoja que se abría al volver del índice. Ahora sigue el flujo de la Extra 6, y el Inicio recién guardado pasa al estado sin halo con Smart Animate, así el remedio late una vez.
+- **57 marcos:** 44 pantallas y 13 hojas, con los flujos 4 y 5 que se sumaron en UX-12 (la caja sin código y el nombre que no aparece), el párrafo citado de los efectos (1.21), "¿Puedo tomarlo?" con su párrafo (1.22 y 1.23), "Tomé de más" con el suyo (1.24 y 1.25), la hoja que se ve mientras lee en voz alta, las de elegir el remedio y las pantallas que faltaban (están abajo). Son 245 conexiones y ninguna pantalla queda sin salida.
+- **Al día con la pasada de control:** el guardado era una hoja que se abría al volver del índice. Ahora sigue el flujo de la Extra 6, y el Inicio recién guardado pasa al estado sin halo con Smart Animate, así el remedio late una vez. En la app late dos: es un límite del prototipo.
 - **Respuestas corregidas contra el prospecto:** al comparar cada respuesta con el texto de ANMAT aparecieron advertencias que se habían perdido al acortarlas. La dosis ahora avisa a los mayores de 65 y dice el máximo en comprimidos; "¿Con qué no lo mezclo?" nombra los anticoagulantes; "¿Qué efectos vigilar?", las señales de alergia, y "¿Cuándo consulto al médico?", las cuatro señales de guardia y los 2 o 3 días. Las citas muestran las oraciones completas y se deslizan.
 - **"¿Puedo tomarlo?" (1.22):** el prospecto tiene una sección de personas que no pueden recibir este remedio y la app no la mostraba. Ahora es la primera fila del índice, arriba de la dosis, y responde con una lista para revisar de a un punto. No cuenta en el "1 de 5". Se eligió la lista sobre una sola frase, que dejaba afuera la coagulación y el embarazo, y sobre dos tarjetas, que escondían parte abajo.
 - **Volver al Inicio:** desde el índice, "Inicio" volvía a la última respuesta leída, y desde la ficha, "Escanear" volvía a la carga. Los dos daban vueltas en círculo. Ahora cada botón va a la pantalla que nombra.
@@ -35,17 +35,20 @@ El prototipo está en la sección *Prototype · UX-08*, página 2 del [archivo d
   - *Aviso completo* (2.6): qué hace la app y qué no, que puede equivocarse y qué pasa con los datos y con la voz.
   - *Ajustes* (4.1): letra, voz, las personas que cuidás y borrar todos los datos. Borrar es lo único que pide confirmación, porque no se puede deshacer.
   - *Agregar una persona* (4.2) y, en el primer uso, "Para otra persona" con cómo le decís (2.4b y 2.4c). Antes "Mamá" aparecía sin que nadie la cargara.
+  - *El menú de cada remedio:* tres puntos arriba a la derecha, con prospecto completo, escuchar lo esencial, cambiar para quién es y quitar. Quitar no pregunta antes: en el Inicio (1.1d) queda un aviso con "Deshacer". Se descartó poner los tres puntos en cada fila del Inicio, porque es fácil tocarlos queriendo abrir el remedio.
+- **Elegir una opción apaga la otra:** en la ficha, en la dosis y en "¿Qué se leyó mal?" quedaban las dos marcadas.
+- **"No te entendí":** las sugerencias y "Escribir la pregunta" llevan a su pantalla.
 
 ![La ficha del remedio y el Inicio con el remedio recién guardado](img/guardado.png)
 
-- **Interacciones avanzadas:** las hojas de voz y "¿Qué se leyó mal?" se abren como ventanas superpuestas sobre la pantalla, y se cierran tocando afuera o con Cancelar. El paso de "Te escucho…" a "¿Preguntaste esto?" usa Smart Animate, y la cámara y la carga avanzan solas a los 2 segundos.
+- **Interacciones avanzadas:** las hojas de voz y "¿Qué se leyó mal?" se abren como ventanas superpuestas sobre la pantalla, y se cierran tocando afuera o con Cancelar. El paso de "Te escucho…" a "¿Preguntaste esto?" usa Smart Animate, y la cámara y la carga avanzan solas: la cámara a los 4 segundos, para dar tiempo a tocar "¿La caja no tiene código?", y la carga a los 2.
 - **Prueba:** recorrí los tres flujos en el modo presentación, con el dispositivo configurado como iPhone 14 (390 × 844, el tamaño de las pantallas). Faltaba la vuelta atrás en "Abriendo el prospecto" y se agregó. En la revisión, la barra de progreso no dejaba ver en cuál de las 5 preguntas se estaba: ahora la actual es más larga y va en ámbar con borde de tinta, y el componente suma los pasos 2 y 4. El archivo está compartido como "cualquier persona con el link puede ver".
 
 ## Decisiones
 
 - **Hojas como pantallas completas transparentes:** en el plan gratis, la API de Figma no deja elegir dónde aparece una superposición. Cada hoja es un marco del tamaño del teléfono con un velo y la hoja abajo, así se ve igual que en el diseño.
 - **Simular lo que no se puede tocar:** la cámara y la carga avanzan solas porque en un prototipo no se puede escanear de verdad.
-- **Solo dos respuestas armadas:** dosis y "si me olvido una toma". Las otras 3 preguntas vuelven al índice; armarlas no cambia la prueba de UX-09.
+- **Solo dos respuestas armadas, al entregar:** dosis y "si me olvido una toma". La prueba de UX-09 mostró que las otras 3 hacían falta y se armaron ahí.
 
 ## Claves de la tarea
 

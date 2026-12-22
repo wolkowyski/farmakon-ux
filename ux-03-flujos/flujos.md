@@ -49,8 +49,7 @@ flowchart LR
     L3 --> P5
     D3 -- Es para mí --> P5[P5 Permiso de cámara, paso 3 de 3 5]
     P5 --> D4{¿Permite la cámara?}
-    D4 -- No --> X5[Inicio sin cámara: buscar por nombre]
-    X5 --> F
+    D4 -- No --> E4[E4 Buscar por nombre]
     D4 -- Sí --> F([Inicio listo para escanear 6])
 ```
 
@@ -59,7 +58,7 @@ flowchart LR
 3. **Efecto del gradiente de meta:** cada pantalla dice cuánto falta.
 4. **Ley de Tesler:** se pregunta una sola vez si cuida a alguien.
 5. **Modelo mental:** antes del pedido del sistema se explica que la cámara solo lee el código de la caja.
-6. **Efecto pico-final:** el primer uso termina en el inicio listo, con o sin cámara.
+6. **Efecto pico-final:** el primer uso termina con la persona lista para escanear o, sin cámara, para buscar su remedio por el nombre.
 
 ## Flujo 3 · Cuando algo sale mal
 
@@ -82,8 +81,8 @@ flowchart LR
     DL -- No --> L2[L2 Lista vacía 4]
     L2 -- Escanear --> E1([Cámara E1])
     DL -- Sí --> L1[L1 Lista]
-    L1 -- Quitar --> L4[L4 Quitado, deshacer 10 s 5]
-    L4 --> DU{¿Toca Deshacer?}
+    L1 -- Quitar --> L4[L4 Quitado, con Deshacer 5]
+    L4 --> DU{¿Toca Deshacer antes de salir?}
     DU -- Sí --> U[Vuelve a la lista como estaba]
     DU -- No --> B([Se borra del teléfono])
 ```
@@ -92,5 +91,5 @@ flowchart LR
 2. **Efecto pico-final:** cada error termina con una acción concreta.
 3. **Sesgo cognitivo:** cuando la app duda, lo dice y muestra el párrafo original.
 4. **Ley de Hick:** la lista vacía tiene una sola acción.
-5. **Paradoja del usuario activo:** quitar no pide confirmación; se puede deshacer durante 10 segundos.
+5. **Paradoja del usuario activo:** quitar no pide confirmación; queda un aviso con "Deshacer" hasta que la persona sale del Inicio.
 6. **Umbral de Doherty:** Reintentar muestra enseguida que la app está intentando.

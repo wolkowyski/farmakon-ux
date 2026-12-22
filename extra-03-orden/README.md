@@ -52,5 +52,5 @@ Dupliqué el archivo a mis borradores, como indica el foro, y lo limpié con scr
 
 ## Entrega
 
-- Entregada en FlyRank el 21 de diciembre de 2026, con dos links: el archivo ordenado en Figma (cualquiera con el link puede verlo) y esta carpeta.
+- Entregada en FlyRank el 21 de diciembre de 2026, con dos links: el [archivo ordenado en Figma](https://www.figma.com/design/l3eKQD2fPWEv9cMWcIO23N) (cualquiera con el link puede verlo) y esta carpeta.
 - Sin el video de Loom; la nota de la entrega lo aclara y remite a este README.

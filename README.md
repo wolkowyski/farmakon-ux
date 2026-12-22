@@ -6,7 +6,7 @@ Fármakon es una app de celular que explica el prospecto de un medicamento en pa
 
 El nombre viene del griego *phármakon*, que significaba a la vez remedio y veneno: lo que decide entre uno y otro es la dosis.
 
-> Fármakon no reemplaza al médico ni al farmacéutico. No da indicaciones sobre interacciones ni cambios de dosis: en esos casos te ayuda a armar la pregunta para hacérsela a un profesional.
+> Fármakon no reemplaza al médico ni al farmacéutico. Explica lo que dice el prospecto de cada remedio, pero no cruza tus remedios entre sí ni cambia dosis: para eso te manda a consultar.
 
 ## Qué hay en este repositorio
 

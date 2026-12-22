@@ -12,7 +12,7 @@ Armar la base visual de la app como sistema: una escala de texto de al menos 6 e
 
 Todo está en la sección *Design System · UX-05*, página 2 del [archivo de Figma](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy?node-id=1-186). Lo elegido queda a la izquierda y el sistema completo, en el cuadro *Sistema de diseño · Fármakon*, a la derecha.
 
-- **Variables:** 32 primitivos (crema, piedra, tinta, carbón, ámbar, rojo, verde de éxito), dos colecciones de tema con los mismos 20 tokens (`color/texto/principal`, `color/accion/principal`, `color/acento/suave`...), 16 de espacio y forma y 6 tamaños de texto. Detalle en [`tokens.md`](tokens.md).
+- **Variables:** 32 primitivos (crema, piedra, tinta, carbón, ámbar, rojo, verde de éxito), dos colecciones de tema con los mismos 20 tokens (`color/texto/principal`, `color/accion/principal`, `color/acento/suave`...), 16 de espacio y forma y 6 tamaños de texto. Hoy son 34 primitivos, 24 colores por tema y 20 medidas: lo que se sumó después está en [`tokens.md`](tokens.md).
 - **Tipografía:** 10 estilos sobre seis tamaños (15, 18, 22, 28, 35 y 44), cada uno 1,25 veces el anterior. Títulos en Fraunces y el resto en Atkinson Hyperlegible Next.
 - **9 componentes:** botón (12 variantes), campo, tarjeta, ventana, cita del prospecto, fila de remedio, progreso de preguntas, reproductor e interruptor. Cada uno con su nota de uso.
 - **Claro y oscuro:** la pantalla de respuestas armada con los componentes, en los dos temas.
