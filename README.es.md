@@ -62,7 +62,7 @@ Desde mayo de 2026, [una norma argentina](https://www.argentina.gob.ar/noticias/
 
 El prospecto se ordena en seis preguntas: si podés tomarlo, cuánto y cada cuánto, qué hacer si te olvidás una toma, con qué no mezclarlo, qué efectos vigilar y cuándo consultar al médico. Cada respuesta es corta, avisa que la explicó una IA y tiene un botón que abre el párrafo original, sin cambios. Cuando el prospecto no dice nada sobre una pregunta, la app lo dice y te manda a tu farmacéutico.
 
-El nombre viene del griego *phármakon*, que significaba a la vez remedio y veneno. Lo que decide entre uno y otro es la dosis, y por eso la cápsula tiene dos mitades.
+La dosis hace la diferencia: es el lema de la app y también su nombre. En griego, *phármakon* significaba a la vez remedio y veneno, y lo que decide entre uno y otro es la dosis. Las dos mitades de la cápsula son esas dos.
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/icons/install-dark.svg"><img src="docs/img/icons/install-light.svg" alt="" width="26" align="absmiddle"></picture> Probalo
 
@@ -148,7 +148,7 @@ El texto arranca en 18 px, nada baja de 15, y las pantallas están rehechas para
   <img src="docs/img/es/path-light.svg" alt="Seis pasos, de la investigación a la entrega. Debajo de los cuatro primeros, lo que le corregí a la IA: 9 afirmaciones, 9 rasgos inventados, 4 respuestas escondidas y 7 pares de color" width="100%">
 </picture>
 
-Es mi trabajo para el recorrido UI/UX Design de la pasantía de FlyRank: 18 tareas y un proyecto final, aprobado el 26 de diciembre de 2026. Un asistente de IA hizo borradores y armó buena parte, y cada carpeta cuenta qué le pedí, qué descarté y por qué. El resto está en el [archivo de Figma](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy), con las opciones que no quedaron.
+Es mi trabajo para el recorrido UI/UX Design de la pasantía de FlyRank: 18 tareas y un proyecto final, aprobado el 26 de diciembre de 2026. Un asistente de IA hizo borradores y armó buena parte, y cada carpeta tiene lo que pedía la consigna, qué hice, qué descarté y por qué. El resto está en el [archivo de Figma](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy), con las opciones que no quedaron.
 
 | Tarea | Qué hay adentro |
 |---|---|

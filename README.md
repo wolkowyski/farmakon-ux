@@ -62,7 +62,7 @@ Since May 2026, [a rule in Argentina](https://www.argentina.gob.ar/noticias/actu
 
 The leaflet is sorted into six questions: whether you can take it, how much and how often, what to do about a missed dose, what not to mix it with, which effects to watch for and when to see a doctor. Each answer is short, says that an AI explained it, and has a button that opens the original paragraph, unchanged. When the leaflet has nothing on a question, the app says that and sends you to your pharmacist. The sentences above are translated.
 
-The name comes from the Greek *phármakon*, which meant both remedy and poison. The dose decides which one it is, and that is why the capsule has two halves.
+The dose makes the difference: that is the motto of the app, and its name. In Greek, *phármakon* meant both remedy and poison, and the dose decides which one it is. The two halves of the capsule are those two.
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/icons/install-dark.svg"><img src="docs/img/icons/install-light.svg" alt="" width="26" align="absmiddle"></picture> Try it
 
@@ -148,7 +148,7 @@ The text starts at 18 px, nothing goes under 15, and the screens are drawn again
   <img src="docs/img/en/path-light.svg" alt="Six steps, from research to hand-off. Under the first four, what I corrected in the AI's work: 9 claims, 9 made-up traits, 4 hidden answers and 7 color pairs" width="100%">
 </picture>
 
-This is my work for the UI/UX Design track of the FlyRank AI internship: 18 assignments and a capstone, accepted on December 26, 2026. An AI assistant drafted and built a good part of it, and each folder tells what I asked, what I threw away and why. Everything else is in the [Figma file](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy), including the options that lost. The folders are in Spanish.
+This is my work for the UI/UX Design track of the FlyRank AI internship: 18 assignments and a capstone, accepted on December 26, 2026. An AI assistant drafted and built a good part of it, and each folder has what the assignment asked for, what I did, what I threw away and why. Everything else is in the [Figma file](https://www.figma.com/design/OXyT5jvDEa2y368cwPCgvy), including the options that lost. The folders are in Spanish.
 
 | Task | What is inside |
 |---|---|
