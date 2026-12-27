@@ -152,24 +152,24 @@ Es mi trabajo para el recorrido UI/UX Design de la pasantía de FlyRank: 18 tare
 
 | Tarea | Qué hay adentro |
 |---|---|
-| [UX-01](ux-01-inicio/) | La idea en cinco frases, y cómo saber si funciona |
-| [UX-02](ux-02-investigacion/) | 5 estudios, 3 productos y 30 reseñas reales, con cada afirmación de la IA revisada |
-| [UX-03](ux-03-flujos/) | Dos tipos de usuario, un mapa de 26 pantallas y 3 flujos |
-| [UX-04](ux-04-wireframes/) | 15 pantallas en borrador, y la versión de la IA al lado de la mía |
-| [UX-05](ux-05-sistema-de-diseno/) | Colores, letra y componentes, en claro y oscuro |
-| [UX-06](ux-06-alta-fidelidad/) | 21 pantallas terminadas, con sus estados vacío, de carga y de error |
-| [UX-07](ux-07-superficie-ia/) | Por qué respuestas guiadas y no un chat, y qué pasa cuando la IA falla |
-| [UX-08](ux-08-prototipo/) | El prototipo: 5 recorridos, 54 pantallas y 17 hojas |
-| [UX-09](ux-09-prueba-usabilidad/) | El plan de prueba, 3 sesiones simuladas, 7 hallazgos y 3 arreglos |
-| [UX-10](ux-10-accesibilidad/) | Contraste, tamaño de los toques, foco y campos |
-| [UX-11](ux-11-caso-de-estudio/) | Cómo se armó el caso de estudio |
-| [UX-12](ux-12-handoff/) | Lo que necesita quien programe: notas, estados, lector de pantalla y 21 íconos |
-| [Extra 1](extra-01-personas/) | Tres personas y un mapa emocional, de entrevistas simuladas |
-| [Extra 2](extra-02-recorte/) | Sacar 17 de 40 elementos, cada uno con su motivo |
-| [Extra 3](extra-03-orden/) | Ordenar un archivo de Figma ajeno, de 25.966 capas |
-| [Extra 4](extra-04-matriz/) | 88 variantes de tres componentes, y cómo llamarlas en el código |
-| [Extra 5](extra-05-sistema-ia/) | El sistema de diseño con una IA: cada pedido, y qué volvió mal |
-| [Extra 6](extra-06-casos-limite/) | Diez formas de romper la app, y la pantalla de cada una |
+| [UX‑01](ux-01-inicio/) | La idea en cinco frases, y cómo saber si funciona |
+| [UX‑02](ux-02-investigacion/) | 5 estudios, 3 productos y 30 reseñas reales, con cada afirmación de la IA revisada |
+| [UX‑03](ux-03-flujos/) | Dos tipos de usuario, un mapa de 26 pantallas y 3 flujos |
+| [UX‑04](ux-04-wireframes/) | 15 pantallas en borrador, y la versión de la IA al lado de la mía |
+| [UX‑05](ux-05-sistema-de-diseno/) | Colores, letra y componentes, en claro y oscuro |
+| [UX‑06](ux-06-alta-fidelidad/) | 21 pantallas terminadas, con sus estados vacío, de carga y de error |
+| [UX‑07](ux-07-superficie-ia/) | Por qué respuestas guiadas y no un chat, y qué pasa cuando la IA falla |
+| [UX‑08](ux-08-prototipo/) | El prototipo: 5 recorridos, 54 pantallas y 17 hojas |
+| [UX‑09](ux-09-prueba-usabilidad/) | El plan de prueba, 3 sesiones simuladas, 7 hallazgos y 3 arreglos |
+| [UX‑10](ux-10-accesibilidad/) | Contraste, tamaño de los toques, foco y campos |
+| [UX‑11](ux-11-caso-de-estudio/) | Cómo se armó el caso de estudio |
+| [UX‑12](ux-12-handoff/) | Lo que necesita quien programe: notas, estados, lector de pantalla y 21 íconos |
+| [Extra 1](extra-01-personas/) | Tres personas y un mapa emocional, de entrevistas simuladas |
+| [Extra 2](extra-02-recorte/) | Sacar 17 de 40 elementos, cada uno con su motivo |
+| [Extra 3](extra-03-orden/) | Ordenar un archivo de Figma ajeno, de 25.966 capas |
+| [Extra 4](extra-04-matriz/) | 88 variantes de tres componentes, y cómo llamarlas en el código |
+| [Extra 5](extra-05-sistema-ia/) | El sistema de diseño con una IA: cada pedido, y qué volvió mal |
+| [Extra 6](extra-06-casos-limite/) | Diez formas de romper la app, y la pantalla de cada una |
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/icons/check-dark.svg"><img src="docs/img/icons/check-light.svg" alt="" width="26" align="absmiddle"></picture> Cómo se controló
 

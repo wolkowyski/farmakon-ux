@@ -152,24 +152,24 @@ This is my work for the UI/UX Design track of the FlyRank AI internship: 18 assi
 
 | Task | What is inside |
 |---|---|
-| [UX-01](ux-01-inicio/) | The idea in five sentences, and how to tell if it works |
-| [UX-02](ux-02-investigacion/) | 5 studies, 3 products and 30 real reviews, with every claim of the AI checked |
-| [UX-03](ux-03-flujos/) | Two kinds of user, a map of 26 screens and 3 flows |
-| [UX-04](ux-04-wireframes/) | 15 rough screens, and the AI's version next to mine |
-| [UX-05](ux-05-sistema-de-diseno/) | Colors, type and components, in light and dark |
-| [UX-06](ux-06-alta-fidelidad/) | 21 finished screens, with their empty, loading and error states |
-| [UX-07](ux-07-superficie-ia/) | Why guided answers and no chat, and what happens when the AI fails |
-| [UX-08](ux-08-prototipo/) | The prototype: 5 flows, 54 screens and 17 sheets |
-| [UX-09](ux-09-prueba-usabilidad/) | The test plan, 3 simulated sessions, 7 findings and 3 fixes |
-| [UX-10](ux-10-accesibilidad/) | Contrast, tap size, focus and forms |
-| [UX-11](ux-11-caso-de-estudio/) | How the case study was put together |
-| [UX-12](ux-12-handoff/) | What a developer needs: notes, states, screen reader and 21 icons |
-| [Extra 1](extra-01-personas/) | Three personas and an emotional map, from simulated interviews |
-| [Extra 2](extra-02-recorte/) | Taking out 17 of 40 elements, each with its reason |
-| [Extra 3](extra-03-orden/) | Tidying up a Figma file that is not mine, with 25,966 layers |
-| [Extra 4](extra-04-matriz/) | 88 variants of three components, and what to call them in code |
-| [Extra 5](extra-05-sistema-ia/) | The design system with an AI: every prompt, and what came back wrong |
-| [Extra 6](extra-06-casos-limite/) | Ten ways to break the app, and the screen for each one |
+| [UX‑01](ux-01-inicio/) | The idea in five sentences, and how to tell if it works |
+| [UX‑02](ux-02-investigacion/) | 5 studies, 3 products and 30 real reviews, with every claim of the AI checked |
+| [UX‑03](ux-03-flujos/) | Two kinds of user, a map of 26 screens and 3 flows |
+| [UX‑04](ux-04-wireframes/) | 15 rough screens, and the AI's version next to mine |
+| [UX‑05](ux-05-sistema-de-diseno/) | Colors, type and components, in light and dark |
+| [UX‑06](ux-06-alta-fidelidad/) | 21 finished screens, with their empty, loading and error states |
+| [UX‑07](ux-07-superficie-ia/) | Why guided answers and no chat, and what happens when the AI fails |
+| [UX‑08](ux-08-prototipo/) | The prototype: 5 flows, 54 screens and 17 sheets |
+| [UX‑09](ux-09-prueba-usabilidad/) | The test plan, 3 simulated sessions, 7 findings and 3 fixes |
+| [UX‑10](ux-10-accesibilidad/) | Contrast, tap size, focus and forms |
+| [UX‑11](ux-11-caso-de-estudio/) | How the case study was put together |
+| [UX‑12](ux-12-handoff/) | What a developer needs: notes, states, screen reader and 21 icons |
+| [Extra 1](extra-01-personas/) | Three personas and an emotional map, from simulated interviews |
+| [Extra 2](extra-02-recorte/) | Taking out 17 of 40 elements, each with its reason |
+| [Extra 3](extra-03-orden/) | Tidying up a Figma file that is not mine, with 25,966 layers |
+| [Extra 4](extra-04-matriz/) | 88 variants of three components, and what to call them in code |
+| [Extra 5](extra-05-sistema-ia/) | The design system with an AI: every prompt, and what came back wrong |
+| [Extra 6](extra-06-casos-limite/) | Ten ways to break the app, and the screen for each one |
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/img/icons/check-dark.svg"><img src="docs/img/icons/check-light.svg" alt="" width="26" align="absmiddle"></picture> How it was checked
 
