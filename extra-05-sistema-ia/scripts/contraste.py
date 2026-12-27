@@ -1,77 +1,34 @@
-"""Mide el contraste WCAG de los tokens de color y guarda contraste-resultados.json al lado de este archivo."""
+"""Mide el contraste WCAG de los tokens de color y guarda contraste-resultados.json al lado de este archivo.
+
+Los colores salen de ux-05-sistema-de-diseno/tokens.md. Termina con error si algún par no llega a su mínimo."""
 import json
+import re
+import sys
 from pathlib import Path
 
 RESULTADOS = Path(__file__).with_name('contraste-resultados.json')
-
-CLARO = {
-    'fondo': '#f7f5f0',
-    'superficie': '#ffffff',
-    'sutil': '#eeeae2',
-    'principal': '#1a1a1a',
-    'secundario': '#57534c',
-    'sobre_accion': '#ffffff',
-    'deshab': '#5f5a53',
-    'sobre_acento_suave': '#1a1a1a',
-    'accion': '#1a1a1a',
-    'presionada': '#3a3630',
-    'accion_deshab': '#e2ddd3',
-    'borde_suave': '#d9d4ca',
-    'borde_fuerte': '#807a70',
-    'acento': '#f2b33d',
-    'acento_suave': '#fbe9c2',
-    'foco': '#1a1a1a',
-    'error': '#b3261e',
-    'error_suave': '#fbe4e1',
-    'exito': '#1e7a46',
-    'exito_suave': '#e3f1e6',
-    'sobre_acento': '#1a1a1a',
-}
-
-OSCURO = {
-    'fondo': '#141311',
-    'superficie': '#1e1c19',
-    'sutil': '#29261f',
-    'principal': '#f2efe8',
-    'secundario': '#b9b2a6',
-    'sobre_accion': '#1a1a1a',
-    'deshab': '#a19a8e',
-    'sobre_acento_suave': '#f7e3b5',
-    'accion': '#f2efe8',
-    'presionada': '#b9b2a6',
-    'accion_deshab': '#33302a',
-    'borde_suave': '#3a3631',
-    'borde_fuerte': '#8a8378',
-    'acento': '#f2b33d',
-    'acento_suave': '#3b3117',
-    'foco': '#f2b33d',
-    'error': '#ff8a80',
-    'error_suave': '#3a1b18',
-    'exito': '#7fd3a1',
-    'exito_suave': '#173226',
-    'sobre_acento': '#141311',
-}
+TOKENS = Path(__file__).parents[2] / 'ux-05-sistema-de-diseno' / 'tokens.md'
 
 # (texto, fondo, mínimo, uso)
 PARES = [
-    ('principal', 'fondo', 4.5, 'Texto principal sobre fondo'),
-    ('principal', 'superficie', 4.5, 'Texto principal sobre superficie'),
-    ('secundario', 'fondo', 4.5, 'Texto secundario sobre fondo'),
-    ('secundario', 'superficie', 4.5, 'Texto secundario sobre superficie'),
-    ('secundario', 'sutil', 4.5, 'Texto secundario sobre superficie sutil'),
-    ('deshab', 'accion_deshab', 4.5, 'Texto deshabilitado sobre botón deshabilitado'),
-    ('deshab', 'fondo', 4.5, 'Texto deshabilitado sobre fondo'),
-    ('sobre_accion', 'accion', 4.5, 'Texto del botón principal'),
-    ('sobre_accion', 'presionada', 4.5, 'Texto del botón presionado'),
-    ('sobre_acento_suave', 'acento_suave', 4.5, 'Texto sobre ámbar suave'),
-    ('sobre_acento', 'acento', 4.5, 'Texto sobre ámbar fuerte'),
-    ('error', 'superficie', 4.5, 'Texto de error sobre superficie'),
-    ('error', 'error_suave', 4.5, 'Texto de error sobre fondo de error'),
-    ('exito', 'superficie', 4.5, 'Texto de éxito sobre superficie'),
-    ('exito', 'exito_suave', 4.5, 'Texto de éxito sobre fondo de éxito'),
-    ('borde_fuerte', 'superficie', 3, 'Borde de campo sobre superficie'),
+    ('texto/principal', 'fondo', 4.5, 'Texto principal sobre fondo'),
+    ('texto/principal', 'superficie', 4.5, 'Texto principal sobre superficie'),
+    ('texto/secundario', 'fondo', 4.5, 'Texto secundario sobre fondo'),
+    ('texto/secundario', 'superficie', 4.5, 'Texto secundario sobre superficie'),
+    ('texto/secundario', 'superficie-sutil', 4.5, 'Texto secundario sobre superficie sutil'),
+    ('texto/deshabilitado', 'accion/deshabilitada', 4.5, 'Texto deshabilitado sobre botón deshabilitado'),
+    ('texto/deshabilitado', 'fondo', 4.5, 'Texto deshabilitado sobre fondo'),
+    ('texto/sobre-accion', 'accion/principal', 4.5, 'Texto del botón principal'),
+    ('texto/sobre-accion', 'accion/presionada', 4.5, 'Texto del botón presionado'),
+    ('texto/sobre-acento-suave', 'acento/suave', 4.5, 'Texto sobre ámbar suave'),
+    ('texto/sobre-acento', 'acento/base', 4.5, 'Texto sobre ámbar fuerte'),
+    ('estado/error', 'superficie', 4.5, 'Texto de error sobre superficie'),
+    ('estado/error', 'estado/error-suave', 4.5, 'Texto de error sobre fondo de error'),
+    ('estado/exito', 'superficie', 4.5, 'Texto de éxito sobre superficie'),
+    ('estado/exito', 'estado/exito-suave', 4.5, 'Texto de éxito sobre fondo de éxito'),
+    ('borde/fuerte', 'superficie', 3, 'Borde de campo sobre superficie'),
     ('foco', 'fondo', 3, 'Anillo de foco sobre fondo'),
-    ('accion', 'superficie', 3, 'Contorno del segmento actual de la barra de progreso (borde) sobre superficie'),
+    ('accion/principal', 'superficie', 3, 'Contorno del segmento actual de la barra de progreso (borde) sobre superficie'),
 ]
 
 # Paleta genérica que devolvió la IA con el primer prompt (ver registro-de-prompts.md)
@@ -105,6 +62,15 @@ PARES_V1 = [
 ]
 
 
+def leer_tokens():
+    """Los colores de la tabla de tokens.md: {tema: {token: color}}."""
+    filas = re.findall(r'^\| `color/(\S+)` \|.*?`(#\w{6})`.*?`(#\w{6})` \|$', TOKENS.read_text(encoding='utf-8'), re.M)
+    return {
+        'Claro': {token: claro.lower() for token, claro, _ in filas},
+        'Oscuro': {token: oscuro.lower() for token, _, oscuro in filas},
+    }
+
+
 def canal_lineal(valor):
     c = valor / 255
     return c / 12.92 if c <= 0.03928 else ((c + 0.055) / 1.055) ** 2.4
@@ -121,9 +87,9 @@ def contraste(a, b):
     return (clara + 0.05) / (oscura + 0.05)
 
 
-def medir_tokens():
+def medir_tokens(temas):
     filas = []
-    for tema, tokens in (('Claro', CLARO), ('Oscuro', OSCURO)):
+    for tema, tokens in temas.items():
         for texto, fondo, minimo, uso in PARES:
             ratio = contraste(tokens[texto], tokens[fondo])
             filas.append({
@@ -139,12 +105,13 @@ def medir_tokens():
 
 
 def main():
-    filas = medir_tokens()
+    temas = leer_tokens()
+    filas = medir_tokens(temas)
     with RESULTADOS.open('w', encoding='utf-8') as archivo:
         json.dump(filas, archivo, ensure_ascii=False, indent=1)
 
     # Solo informativo: el relleno ámbar del segmento, sin su borde
-    relleno = round(contraste(CLARO['acento'], CLARO['superficie']), 2)
+    relleno = round(contraste(temas['Claro']['acento/base'], temas['Claro']['superficie']), 2)
     print('Relleno ambar del segmento sobre superficie clara (sin borde):', relleno)
     for fila in filas:
         print(fila['tema'], fila['uso'], fila['ratio'], 'OK' if fila['ok'] else 'FALLA')
@@ -152,6 +119,9 @@ def main():
     print('--v1')
     for texto, fondo in PARES_V1:
         print(texto, fondo, round(contraste(PALETA_V1[texto], PALETA_V1[fondo]), 2))
+
+    if not all(fila['ok'] for fila in filas):
+        sys.exit('Hay pares que no llegan al mínimo.')
 
 
 if __name__ == '__main__':
